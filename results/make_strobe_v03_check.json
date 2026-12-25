@@ -1,0 +1,26 @@
+{
+  "source": "STROBE_checklist_v0.2.md",
+  "output": "STROBE_checklist_v0.3.md",
+  "replacements": 15,
+  "log": [
+    "title_v03",
+    "header_v03",
+    "6a_P2-3",
+    "13b_P2-3_wording",
+    "12c_P2-2",
+    "13b_P2-2",
+    "14a_P2-2",
+    "14b_P2-2",
+    "16a_P2-2",
+    "16c_P2-2",
+    "12b_P2-1",
+    "17_P2-1",
+    "16b_P2-4",
+    "summary_v03",
+    "next_steps_v03"
+  ],
+  "status": "ok",
+  "chars": 17742,
+  "bytes": 29385,
+  "lines": 68
+}
