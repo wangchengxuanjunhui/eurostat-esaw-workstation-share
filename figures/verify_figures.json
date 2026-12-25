@@ -1,0 +1,136 @@
+{
+ "generated_by": "make_figures.py",
+ "source": "results_stage2.json",
+ "checks": [
+  {
+   "name": "Figure1_sample_flow width > 1200 px",
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main 22",
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main 23",
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main 19",
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main 19",
+   "ok": true
+  },
+  {
+   "name": "Figure2_composition_2024_2014 width > 1200 px",
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 mob median 0.2356",
+   "ok": true
+  },
+  {
+   "name": "2024 FAT mob median 0.5833",
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 mob median 0.2136",
+   "ok": true
+  },
+  {
+   "name": "2014 FAT mob median 0.40",
+   "ok": true
+  },
+  {
+   "name": "Figure3_paired_diff width > 1200 px",
+   "ok": true
+  },
+  {
+   "name": "2024 paired diff 0.2877",
+   "ok": true
+  },
+  {
+   "name": "2014 paired diff 0.17",
+   "ok": true
+  },
+  {
+   "name": "2024 paired diff 19 pos",
+   "ok": true
+  },
+  {
+   "name": "2014 paired diff 17 pos",
+   "ok": true
+  },
+  {
+   "name": "Figure4_paired_change width > 1200 px",
+   "ok": true
+  },
+  {
+   "name": "D_GE4 change -0.0068",
+   "ok": true
+  },
+  {
+   "name": "FAT change 0.0645",
+   "ok": true
+  },
+  {
+   "name": "D_GE4 change n 19",
+   "ok": true
+  },
+  {
+   "name": "FAT change n 19",
+   "ok": true
+  },
+  {
+   "name": "Figure4_trajectory width > 1200 px",
+   "ok": true
+  },
+  {
+   "name": "traj 2024 D_GE4",
+   "ok": true
+  },
+  {
+   "name": "traj 2024 FAT",
+   "ok": true
+  },
+  {
+   "name": "2020 b flags 29",
+   "ok": true
+  },
+  {
+   "name": "Figure5_subgroups width > 1200 px",
+   "ok": true
+  },
+  {
+   "name": "nace eligible >= 15",
+   "ok": true
+  },
+  {
+   "name": "FAT sex F n_main 18",
+   "ok": true
+  }
+ ],
+ "passed": true,
+ "files": [
+  "Figure1_sample_flow.png",
+  "Figure1_sample_flow.tif",
+  "Figure1_source.csv",
+  "Figure2_composition_2024_2014.png",
+  "Figure2_composition_2024_2014.tif",
+  "Figure2_source.csv",
+  "Figure3_paired_diff.png",
+  "Figure3_paired_diff.tif",
+  "Figure3_source.csv",
+  "Figure4_paired_change.png",
+  "Figure4_paired_change.tif",
+  "Figure4_source.csv",
+  "Figure4_trajectory.png",
+  "Figure4_trajectory.tif",
+  "Figure4_trajectory_source.csv",
+  "Figure5_source.csv",
+  "Figure5_subgroups.png",
+  "Figure5_subgroups.tif",
+  "figure_captions.md"
+ ]
+}
