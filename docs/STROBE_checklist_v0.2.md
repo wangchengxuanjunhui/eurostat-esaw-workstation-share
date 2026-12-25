@@ -59,5 +59,5 @@
 
 ## 后续步骤
 
-- 公开仓库同步 v0.2（含 v0.2 稿件、补充表 S1 至 S4、分析计划与门禁核验），随后门 B 复评 v0.2（二厂商），按 Journal of Safety Research 双匿名排版，门 A 逐页目检，门 C，投稿前复核在投锁与投稿。
+- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-workstation-share 已同步 v0.2（2026-12-25 18:50 轮次，66 个文件 blob 一致，含 Manuscript v0.1 与 v0.2、STROBE v0.2、门禁核验 v0.1 与 v0.2、补充表 S1 至 S4、带日期分析计划、代码、结果、图件与数据缓存）。随后门 B 复评 v0.2（二厂商），按 Journal of Safety Research 双匿名排版，门 A 逐页目检，门 C，投稿前复核在投锁与投稿。
 - Eurostat Statistics Explained 站点 2026-12-23 至 2027-01-04 停机，Workstation 节原文与欧盟具体数值留待恢复后补核。
