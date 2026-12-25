@@ -1,0 +1,1844 @@
+{
+ "dataset": "hsw_ph3_01",
+ "stage": "stage2_build",
+ "checks_total": 400,
+ "checks_failed": 0,
+ "checks": [
+  {
+   "ok": true,
+   "msg": "31 country codes"
+  },
+  {
+   "ok": true,
+   "msg": "years 2014-2024"
+  },
+  {
+   "ok": true,
+   "msg": "3 EU aggregate codes"
+  },
+  {
+   "ok": true,
+   "msg": "countries equal stage1 geo_codes"
+  },
+  {
+   "ok": true,
+   "msg": "years equal stage1"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2014 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2015 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2016 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2017 count 3 == stage1 3"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2018 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2019 count 1 == stage1 1"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2020 count 29 == stage1 29"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2021 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2022 count 1 == stage1 1"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2023 count 1 == stage1 1"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b D_GE4 2024 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2014 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2015 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2016 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2017 count 3 == stage1 3"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2018 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2019 count 1 == stage1 1"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2020 count 29 == stage1 29"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2021 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2022 count 1 == stage1 1"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2023 count 2 == stage1 2"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b FAT 2024 count 0 == stage1 0"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b_ge4 total 35 == stage1 35"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b_fat total 36 == stage1 36"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b_pair count 36 equals union of per-severity b flags"
+  },
+  {
+   "ok": true,
+   "msg": "flag_b_pair 36 <= sum of per-severity counts"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 countries match stage1 (n=19 vs 19)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 mob median 0.2136 == 0.2136"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 mob iqr [0.1345, 0.2816] == [0.1345, 0.2816]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 nonreporting set match (11 vs 11)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 D_GE4 mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT countries match stage1 (n=19 vs 19)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT mob median 0.4 == 0.4"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT mob iqr [0.2708, 0.5714] == [0.2708, 0.5714]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT nonreporting set match (11 vs 11)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2014 FAT mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 median diff 0.17 == 0.17"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 n_pos match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 n_neg match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2014 n_zero match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 countries match stage1 (n=22 vs 22)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 mob median 0.2356 == 0.2356"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 mob iqr [0.1343, 0.3104] == [0.1343, 0.3104]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 nonreporting set match (7 vs 7)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 D_GE4 mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT countries match stage1 (n=23 vs 23)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT mob median 0.5833 == 0.5833"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT mob iqr [0.2609, 0.6875] == [0.2609, 0.6875]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT nonreporting set match (7 vs 7)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 2024 FAT mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 median diff 0.2877 == 0.2877"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 n_pos match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 n_neg match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 paired 2024 n_zero match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change D_GE4 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change D_GE4 median -0.0068 == -0.0068"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change D_GE4 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change D_GE4 n_up match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change D_GE4 n_down match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change FAT countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change FAT median 0.0645 == 0.0645"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change FAT iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change FAT n_up match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change FAT n_down match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_20 change FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 countries match stage1 (n=17 vs 17)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 mob median 0.2136 == 0.2136"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 mob iqr [0.1344, 0.298] == [0.1344, 0.298]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 nonreporting set match (11 vs 11)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 D_GE4 mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT countries match stage1 (n=19 vs 19)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT mob median 0.4 == 0.4"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT mob iqr [0.2708, 0.5714] == [0.2708, 0.5714]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT nonreporting set match (11 vs 11)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2014 FAT mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 median diff 0.1781 == 0.1781"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 n_pos match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 n_neg match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2014 n_zero match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 countries match stage1 (n=21 vs 21)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 mob median 0.2386 == 0.2386"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 mob iqr [0.1306, 0.3138] == [0.1306, 0.3138]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 nonreporting set match (7 vs 7)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 D_GE4 mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT countries match stage1 (n=22 vs 22)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT mob median 0.5417 == 0.5417"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT mob iqr [0.2609, 0.6505] == [0.2609, 0.6505]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT nonreporting set match (7 vs 7)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 2024 FAT mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 median diff 0.2877 == 0.2877"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 n_pos match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 n_neg match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 paired 2024 n_zero match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change D_GE4 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change D_GE4 median -0.0068 == -0.0068"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change D_GE4 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change D_GE4 n_up match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change D_GE4 n_down match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change FAT countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change FAT median 0.0645 == 0.0645"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change FAT iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change FAT n_up match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change FAT n_down match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_10 change FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 countries match stage1 (n=17 vs 17)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 mob median 0.2136 == 0.2136"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 mob iqr [0.1344, 0.298] == [0.1344, 0.298]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 nonreporting set match (11 vs 11)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 D_GE4 mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT countries match stage1 (n=18 vs 18)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT mob median 0.4188 == 0.4188"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT mob iqr [0.275, 0.5714] == [0.275, 0.5714]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT nonreporting set match (11 vs 11)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2014 FAT mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 median diff 0.1964 == 0.1964"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 n_pos match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 n_neg match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2014 n_zero match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 countries match stage1 (n=20 vs 20)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 mob median 0.2356 == 0.2356"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 mob iqr [0.1306, 0.2882] == [0.1306, 0.2882]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 nonreporting set match (7 vs 7)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 D_GE4 mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT countries match stage1 (n=20 vs 20)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT mob median 0.5885 == 0.5885"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT mob iqr [0.2538, 0.669] == [0.2538, 0.669]"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT oth median match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT valid set == main + excluded"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT nonreporting set match (7 vs 7)"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT valid + no_spec + no_row covers 31 countries"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT total_lt20 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT total_lt10 match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 2024 FAT mob zero reporting match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 median diff 0.2877 == 0.2877"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 n_pos match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 n_neg match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 paired 2024 n_zero match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change D_GE4 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change D_GE4 median -0.0068 == -0.0068"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change D_GE4 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change D_GE4 n_up match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change D_GE4 n_down match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change D_GE4 n match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change FAT countries match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change FAT median 0.0645 == 0.0645"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change FAT iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change FAT n_up match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change FAT n_down match"
+  },
+  {
+   "ok": true,
+   "msg": "nsp_le_05 change FAT n match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 D_GE4 n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 FAT n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2014 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 D_GE4 n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 FAT n 18 == 18"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2015 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 D_GE4 n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 FAT n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2016 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 D_GE4 n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 FAT n 17 == 17"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2017 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 D_GE4 n 20 == 20"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 FAT n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2018 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 D_GE4 n 20 == 20"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 FAT n 19 == 19"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2019 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 D_GE4 n 21 == 21"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 FAT n 20 == 20"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2020 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 D_GE4 n 21 == 21"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 FAT n 21 == 21"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2021 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 D_GE4 n 20 == 20"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 FAT n 21 == 21"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2022 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 D_GE4 n 22 == 22"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 FAT n 21 == 21"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2023 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 D_GE4 n 22 == 22"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 D_GE4 mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 D_GE4 mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 D_GE4 excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 D_GE4 usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 FAT n 23 == 23"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 FAT mob median match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 FAT mob iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 FAT excluded nsp>20 match"
+  },
+  {
+   "ok": true,
+   "msg": "yearly 2024 FAT usu median match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2014 fat_n 18 == 18"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2014 fat median match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2014 fat iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2014 paired_n match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2014 paired median match"
+  },
+  {
+   "ok": true,
+   "msg": "main_fat_ge10 flag matches main_fat & total>=10 2014"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 flag matches valid_fat & total>=10 2014"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2014 fat_n 16 == 16"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2014 fat median match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2014 fat iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2014 paired_n match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2014 paired median match"
+  },
+  {
+   "ok": true,
+   "msg": "main_fat_ge20 flag matches main_fat & total>=20 2014"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 flag matches valid_fat & total>=20 2014"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2024 fat_n 20 == 20"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2024 fat median match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2024 fat iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2024 paired_n match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 2024 paired median match"
+  },
+  {
+   "ok": true,
+   "msg": "main_fat_ge10 flag matches main_fat & total>=10 2024"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge10 flag matches valid_fat & total>=10 2024"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2024 fat_n 18 == 18"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2024 fat median match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2024 fat iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2024 paired_n match"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 2024 paired median match"
+  },
+  {
+   "ok": true,
+   "msg": "main_fat_ge20 flag matches main_fat & total>=20 2024"
+  },
+  {
+   "ok": true,
+   "msg": "fat_ge20 flag matches valid_fat & total>=20 2024"
+  },
+  {
+   "ok": true,
+   "msg": "FAT change thr20 countries match"
+  },
+  {
+   "ok": true,
+   "msg": "FAT change thr20 median match"
+  },
+  {
+   "ok": true,
+   "msg": "FAT change thr20 iqr match"
+  },
+  {
+   "ok": true,
+   "msg": "all columns present"
+  },
+  {
+   "ok": true,
+   "msg": "panel rows 341 (got 341)"
+  },
+  {
+   "ok": true,
+   "msg": "csv reload median 2014 D_GE4 0.2136 == 0.2136"
+  },
+  {
+   "ok": true,
+   "msg": "csv reload median 2014 FAT 0.4 == 0.4"
+  },
+  {
+   "ok": true,
+   "msg": "csv reload median 2024 D_GE4 0.2356 == 0.2356"
+  },
+  {
+   "ok": true,
+   "msg": "csv reload median 2024 FAT 0.5833 == 0.5833"
+  }
+ ],
+ "panel_file": "wrkstat_panel.csv",
+ "panel_rows": 341,
+ "panel_columns": 53,
+ "counts_by_year": {
+  "2014": {
+   "valid_ge4": 20,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 19,
+   "nsp10_ge4": 17,
+   "nsp10_fat": 19,
+   "nsp05_ge4": 17,
+   "nsp05_fat": 18,
+   "main_pair": 18,
+   "nsp10_pair": 17,
+   "nsp05_pair": 16,
+   "fat_ge20": 17,
+   "fat_ge10": 19,
+   "main_fat_ge20": 16,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2015": {
+   "valid_ge4": 20,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 18,
+   "nsp10_ge4": 18,
+   "nsp10_fat": 18,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 17,
+   "main_pair": 18,
+   "nsp10_pair": 18,
+   "nsp05_pair": 17,
+   "fat_ge20": 17,
+   "fat_ge10": 19,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 17,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2016": {
+   "valid_ge4": 20,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 19,
+   "nsp10_ge4": 18,
+   "nsp10_fat": 19,
+   "nsp05_ge4": 17,
+   "nsp05_fat": 18,
+   "main_pair": 18,
+   "nsp10_pair": 18,
+   "nsp05_pair": 17,
+   "fat_ge20": 18,
+   "fat_ge10": 19,
+   "main_fat_ge20": 17,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2017": {
+   "valid_ge4": 21,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 17,
+   "nsp10_ge4": 18,
+   "nsp10_fat": 16,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 15,
+   "main_pair": 17,
+   "nsp10_pair": 16,
+   "nsp05_pair": 15,
+   "fat_ge20": 16,
+   "fat_ge10": 18,
+   "main_fat_ge20": 14,
+   "main_fat_ge10": 16,
+   "flag_b_ge4": 3,
+   "flag_b_fat": 3,
+   "flag_b_pair": 3,
+   "no_data": 0
+  },
+  "2018": {
+   "valid_ge4": 21,
+   "valid_fat": 21,
+   "main_ge4": 20,
+   "main_fat": 19,
+   "nsp10_ge4": 19,
+   "nsp10_fat": 18,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 18,
+   "main_pair": 19,
+   "nsp10_pair": 18,
+   "nsp05_pair": 18,
+   "fat_ge20": 17,
+   "fat_ge10": 20,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2019": {
+   "valid_ge4": 22,
+   "valid_fat": 22,
+   "main_ge4": 20,
+   "main_fat": 19,
+   "nsp10_ge4": 19,
+   "nsp10_fat": 18,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 17,
+   "main_pair": 19,
+   "nsp10_pair": 18,
+   "nsp05_pair": 17,
+   "fat_ge20": 18,
+   "fat_ge10": 22,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 19,
+   "flag_b_ge4": 1,
+   "flag_b_fat": 1,
+   "flag_b_pair": 1,
+   "no_data": 1
+  },
+  "2020": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 21,
+   "main_fat": 20,
+   "nsp10_ge4": 20,
+   "nsp10_fat": 20,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 18,
+   "main_pair": 20,
+   "nsp10_pair": 19,
+   "nsp05_pair": 18,
+   "fat_ge20": 18,
+   "fat_ge10": 21,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 29,
+   "flag_b_fat": 29,
+   "flag_b_pair": 29,
+   "no_data": 1
+  },
+  "2021": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 21,
+   "main_fat": 21,
+   "nsp10_ge4": 20,
+   "nsp10_fat": 20,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 18,
+   "main_pair": 21,
+   "nsp10_pair": 19,
+   "nsp05_pair": 18,
+   "fat_ge20": 18,
+   "fat_ge10": 20,
+   "main_fat_ge20": 16,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 1
+  },
+  "2022": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 20,
+   "main_fat": 21,
+   "nsp10_ge4": 20,
+   "nsp10_fat": 20,
+   "nsp05_ge4": 19,
+   "nsp05_fat": 17,
+   "main_pair": 20,
+   "nsp10_pair": 19,
+   "nsp05_pair": 17,
+   "fat_ge20": 18,
+   "fat_ge10": 21,
+   "main_fat_ge20": 16,
+   "main_fat_ge10": 19,
+   "flag_b_ge4": 1,
+   "flag_b_fat": 1,
+   "flag_b_pair": 1,
+   "no_data": 1
+  },
+  "2023": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 22,
+   "main_fat": 21,
+   "nsp10_ge4": 22,
+   "nsp10_fat": 21,
+   "nsp05_ge4": 20,
+   "nsp05_fat": 19,
+   "main_pair": 21,
+   "nsp10_pair": 21,
+   "nsp05_pair": 19,
+   "fat_ge20": 19,
+   "fat_ge10": 22,
+   "main_fat_ge20": 17,
+   "main_fat_ge10": 20,
+   "flag_b_ge4": 1,
+   "flag_b_fat": 2,
+   "flag_b_pair": 2,
+   "no_data": 1
+  },
+  "2024": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 22,
+   "main_fat": 23,
+   "nsp10_ge4": 21,
+   "nsp10_fat": 22,
+   "nsp05_ge4": 20,
+   "nsp05_fat": 20,
+   "main_pair": 22,
+   "nsp10_pair": 20,
+   "nsp05_pair": 20,
+   "fat_ge20": 18,
+   "fat_ge10": 20,
+   "main_fat_ge20": 18,
+   "main_fat_ge10": 20,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 1
+  }
+ }
+}
