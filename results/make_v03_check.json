@@ -1,0 +1,15 @@
+{
+  "source": "Manuscript_draft_v0.2.md",
+  "output": "Manuscript_draft_v0.3.md",
+  "replacements": 7,
+  "log": [
+    "header_v03",
+    "footer_v03",
+    "P2-3_Table1_wording",
+    "P2-2_s31_reported_total_denominator",
+    "P2-2_s33_reported_total_denominator",
+    "P2-1_sectorJ_S3_pointer",
+    "P2-4_rank_correction_note"
+  ],
+  "status": "ok"
+}
