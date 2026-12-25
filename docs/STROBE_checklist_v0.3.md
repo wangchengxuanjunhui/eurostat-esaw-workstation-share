@@ -64,5 +64,5 @@
 
 ## 后续步骤
 
-- STROBE_checklist_v0.3.md 已完成 v0.3 对齐（2026-12-25 本轮，34 子项 Reported 32、Pending 1、N/A 1，`verify_strobe_v03.py` 断言通过）。公开仓库已同步至 v0.2（2026-12-25 18:50 轮次，66 个文件 blob 一致，含 Manuscript v0.1 与 v0.2、STROBE v0.2、门禁核验 v0.1 与 v0.2、补充表 S1 至 S4、带日期分析计划、代码、结果、图件与数据缓存）。下一步按 Journal of Safety Research 双匿名要求排版（匿名稿 DOCX/PDF、Title page、Cover Letter 含同源披露与 P2-4 说明），同步公开仓库 v0.3，门 A 逐页目检，门 C，投稿前复核在投锁与投稿。
+- STROBE_checklist_v0.3.md 已完成 v0.3 对齐（2026-12-25 本轮，34 子项 Reported 32、Pending 1、N/A 1，`verify_strobe_v03.py` 断言通过）。公开仓库已同步至 v0.3（2026-12-25 本轮，76 个文件 blob 一致，含 Manuscript v0.1 至 v0.3、STROBE v0.3、门禁核验 v0.1 至 v0.3、对抗自审 v0.1 与 v0.2、补充表 S1 至 S4、带日期分析计划、代码、结果、图件与数据缓存）。下一步按 Journal of Safety Research 双匿名要求排版（匿名稿 DOCX/PDF、Title page、Cover Letter 含同源披露与 P2-4 说明），同步公开仓库 v0.3，门 A 逐页目检，门 C，投稿前复核在投锁与投稿。
 - Eurostat Statistics Explained 站点 2026-12-23 至 2027-01-04 停机，Workstation 节原文与欧盟具体数值留待恢复后补核。
