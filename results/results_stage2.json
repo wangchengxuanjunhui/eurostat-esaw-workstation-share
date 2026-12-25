@@ -1,0 +1,10367 @@
+{
+ "dataset": "hsw_ph3_01",
+ "stage": "stage2_analysis",
+ "seed": 20261225,
+ "bootstrap_B": 2000,
+ "perm_BP": 20000,
+ "panel_rows": 341,
+ "countries": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EL",
+  "ES",
+  "FI",
+  "FR",
+  "HR",
+  "HU",
+  "IE",
+  "IS",
+  "IT",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK",
+  "UK"
+ ],
+ "years": [
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "table1_sample_flow": {
+  "grid": {
+   "country_years": 341,
+   "countries": 31,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "counts_by_year": {
+   "2014": {
+    "valid_ge4": 20,
+    "valid_fat": 20,
+    "main_ge4": 19,
+    "main_fat": 19,
+    "nsp10_ge4": 17,
+    "nsp10_fat": 19,
+    "nsp05_ge4": 17,
+    "nsp05_fat": 18,
+    "main_pair": 18,
+    "nsp10_pair": 17,
+    "nsp05_pair": 16,
+    "fat_ge20": 17,
+    "fat_ge10": 19,
+    "main_fat_ge20": 16,
+    "main_fat_ge10": 18,
+    "flag_b_ge4": 0,
+    "flag_b_fat": 0,
+    "flag_b_pair": 0,
+    "no_data": 0
+   },
+   "2015": {
+    "valid_ge4": 20,
+    "valid_fat": 20,
+    "main_ge4": 19,
+    "main_fat": 18,
+    "nsp10_ge4": 18,
+    "nsp10_fat": 18,
+    "nsp05_ge4": 18,
+    "nsp05_fat": 17,
+    "main_pair": 18,
+    "nsp10_pair": 18,
+    "nsp05_pair": 17,
+    "fat_ge20": 17,
+    "fat_ge10": 19,
+    "main_fat_ge20": 15,
+    "main_fat_ge10": 17,
+    "flag_b_ge4": 0,
+    "flag_b_fat": 0,
+    "flag_b_pair": 0,
+    "no_data": 0
+   },
+   "2016": {
+    "valid_ge4": 20,
+    "valid_fat": 20,
+    "main_ge4": 19,
+    "main_fat": 19,
+    "nsp10_ge4": 18,
+    "nsp10_fat": 19,
+    "nsp05_ge4": 17,
+    "nsp05_fat": 18,
+    "main_pair": 18,
+    "nsp10_pair": 18,
+    "nsp05_pair": 17,
+    "fat_ge20": 18,
+    "fat_ge10": 19,
+    "main_fat_ge20": 17,
+    "main_fat_ge10": 18,
+    "flag_b_ge4": 0,
+    "flag_b_fat": 0,
+    "flag_b_pair": 0,
+    "no_data": 0
+   },
+   "2017": {
+    "valid_ge4": 21,
+    "valid_fat": 20,
+    "main_ge4": 19,
+    "main_fat": 17,
+    "nsp10_ge4": 18,
+    "nsp10_fat": 16,
+    "nsp05_ge4": 18,
+    "nsp05_fat": 15,
+    "main_pair": 17,
+    "nsp10_pair": 16,
+    "nsp05_pair": 15,
+    "fat_ge20": 16,
+    "fat_ge10": 18,
+    "main_fat_ge20": 14,
+    "main_fat_ge10": 16,
+    "flag_b_ge4": 3,
+    "flag_b_fat": 3,
+    "flag_b_pair": 3,
+    "no_data": 0
+   },
+   "2018": {
+    "valid_ge4": 21,
+    "valid_fat": 21,
+    "main_ge4": 20,
+    "main_fat": 19,
+    "nsp10_ge4": 19,
+    "nsp10_fat": 18,
+    "nsp05_ge4": 18,
+    "nsp05_fat": 18,
+    "main_pair": 19,
+    "nsp10_pair": 18,
+    "nsp05_pair": 18,
+    "fat_ge20": 17,
+    "fat_ge10": 20,
+    "main_fat_ge20": 15,
+    "main_fat_ge10": 18,
+    "flag_b_ge4": 0,
+    "flag_b_fat": 0,
+    "flag_b_pair": 0,
+    "no_data": 0
+   },
+   "2019": {
+    "valid_ge4": 22,
+    "valid_fat": 22,
+    "main_ge4": 20,
+    "main_fat": 19,
+    "nsp10_ge4": 19,
+    "nsp10_fat": 18,
+    "nsp05_ge4": 18,
+    "nsp05_fat": 17,
+    "main_pair": 19,
+    "nsp10_pair": 18,
+    "nsp05_pair": 17,
+    "fat_ge20": 18,
+    "fat_ge10": 22,
+    "main_fat_ge20": 15,
+    "main_fat_ge10": 19,
+    "flag_b_ge4": 1,
+    "flag_b_fat": 1,
+    "flag_b_pair": 1,
+    "no_data": 1
+   },
+   "2020": {
+    "valid_ge4": 23,
+    "valid_fat": 23,
+    "main_ge4": 21,
+    "main_fat": 20,
+    "nsp10_ge4": 20,
+    "nsp10_fat": 20,
+    "nsp05_ge4": 18,
+    "nsp05_fat": 18,
+    "main_pair": 20,
+    "nsp10_pair": 19,
+    "nsp05_pair": 18,
+    "fat_ge20": 18,
+    "fat_ge10": 21,
+    "main_fat_ge20": 15,
+    "main_fat_ge10": 18,
+    "flag_b_ge4": 29,
+    "flag_b_fat": 29,
+    "flag_b_pair": 29,
+    "no_data": 1
+   },
+   "2021": {
+    "valid_ge4": 23,
+    "valid_fat": 23,
+    "main_ge4": 21,
+    "main_fat": 21,
+    "nsp10_ge4": 20,
+    "nsp10_fat": 20,
+    "nsp05_ge4": 18,
+    "nsp05_fat": 18,
+    "main_pair": 21,
+    "nsp10_pair": 19,
+    "nsp05_pair": 18,
+    "fat_ge20": 18,
+    "fat_ge10": 20,
+    "main_fat_ge20": 16,
+    "main_fat_ge10": 18,
+    "flag_b_ge4": 0,
+    "flag_b_fat": 0,
+    "flag_b_pair": 0,
+    "no_data": 1
+   },
+   "2022": {
+    "valid_ge4": 23,
+    "valid_fat": 23,
+    "main_ge4": 20,
+    "main_fat": 21,
+    "nsp10_ge4": 20,
+    "nsp10_fat": 20,
+    "nsp05_ge4": 19,
+    "nsp05_fat": 17,
+    "main_pair": 20,
+    "nsp10_pair": 19,
+    "nsp05_pair": 17,
+    "fat_ge20": 18,
+    "fat_ge10": 21,
+    "main_fat_ge20": 16,
+    "main_fat_ge10": 19,
+    "flag_b_ge4": 1,
+    "flag_b_fat": 1,
+    "flag_b_pair": 1,
+    "no_data": 1
+   },
+   "2023": {
+    "valid_ge4": 23,
+    "valid_fat": 23,
+    "main_ge4": 22,
+    "main_fat": 21,
+    "nsp10_ge4": 22,
+    "nsp10_fat": 21,
+    "nsp05_ge4": 20,
+    "nsp05_fat": 19,
+    "main_pair": 21,
+    "nsp10_pair": 21,
+    "nsp05_pair": 19,
+    "fat_ge20": 19,
+    "fat_ge10": 22,
+    "main_fat_ge20": 17,
+    "main_fat_ge10": 20,
+    "flag_b_ge4": 1,
+    "flag_b_fat": 2,
+    "flag_b_pair": 2,
+    "no_data": 1
+   },
+   "2024": {
+    "valid_ge4": 23,
+    "valid_fat": 23,
+    "main_ge4": 22,
+    "main_fat": 23,
+    "nsp10_ge4": 21,
+    "nsp10_fat": 22,
+    "nsp05_ge4": 20,
+    "nsp05_fat": 20,
+    "main_pair": 22,
+    "nsp10_pair": 20,
+    "nsp05_pair": 20,
+    "fat_ge20": 18,
+    "fat_ge10": 20,
+    "main_fat_ge20": 18,
+    "main_fat_ge10": 20,
+    "flag_b_ge4": 0,
+    "flag_b_fat": 0,
+    "flag_b_pair": 0,
+    "no_data": 1
+   }
+  },
+  "sample_2014_2024": {
+   "2014": {
+    "D_GE4": {
+     "valid": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "main": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp10": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp05": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "nonreporting_or_zero": [
+      "CH",
+      "DE",
+      "FI",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "MT",
+      "PT",
+      "SE",
+      "UK"
+     ],
+     "no_row": []
+    },
+    "FAT": {
+     "valid": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "main": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp10": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp05": [
+      "AT",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "excluded_nsp_gt20": [
+      "FR"
+     ],
+     "nonreporting_or_zero": [
+      "CH",
+      "DE",
+      "FI",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "MT",
+      "PT",
+      "SE",
+      "UK"
+     ],
+     "no_row": []
+    },
+    "main_pair": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "nsp10_pair": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "nsp05_pair": [
+     "AT",
+     "BG",
+     "CY",
+     "CZ",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "main_fat_ge20": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DK",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LV",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "main_fat_ge10": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "flag_b_pair": []
+   },
+   "2024": {
+    "D_GE4": {
+     "valid": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "main": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp10": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp05": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "nonreporting_or_zero": [
+      "CH",
+      "FI",
+      "IE",
+      "LT",
+      "MT",
+      "PT",
+      "SE"
+     ],
+     "no_row": [
+      "UK"
+     ]
+    },
+    "FAT": {
+     "valid": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "main": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp10": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "nsp05": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "excluded_nsp_gt20": [],
+     "nonreporting_or_zero": [
+      "CH",
+      "FI",
+      "IE",
+      "LT",
+      "MT",
+      "PT",
+      "SE"
+     ],
+     "no_row": [
+      "UK"
+     ]
+    },
+    "main_pair": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FR",
+     "HR",
+     "HU",
+     "IS",
+     "IT",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "nsp10_pair": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "IS",
+     "IT",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "nsp05_pair": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "IS",
+     "IT",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "main_fat_ge20": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DE",
+     "DK",
+     "EL",
+     "ES",
+     "FR",
+     "HR",
+     "HU",
+     "IT",
+     "LV",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SK"
+    ],
+    "main_fat_ge10": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FR",
+     "HR",
+     "HU",
+     "IT",
+     "LV",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "flag_b_pair": []
+   }
+  },
+  "completeness": {
+   "valid_all": {
+    "D_GE4": {
+     "n_country_years": 239,
+     "n_countries": 23,
+     "cov_median": 0.9976,
+     "cov_q1": 0.9797,
+     "cov_q3": 1.0,
+     "cov_min": 0.0002,
+     "cov_min_country": "DE 2017",
+     "cov_ge_095_share": 0.841,
+     "nsp_median": 0.0024,
+     "nsp_q1": 0.0,
+     "nsp_q3": 0.0204,
+     "nsp_max": 0.9998,
+     "nsp_max_country": "DE 2017",
+     "nsp_gt20_n": 17,
+     "nsp_gt20_share": 0.0711,
+     "resid_median": 0.0,
+     "resid_q1": 0.0,
+     "resid_q3": 0.0,
+     "resid_le_020_share": 1.0
+    },
+    "FAT": {
+     "n_country_years": 238,
+     "n_countries": 23,
+     "cov_median": 1.0,
+     "cov_q1": 0.9688,
+     "cov_q3": 1.0,
+     "cov_min": 0.1136,
+     "cov_min_country": "NO 2017",
+     "cov_ge_095_share": 0.8193,
+     "nsp_median": 0.0,
+     "nsp_q1": 0.0,
+     "nsp_q3": 0.0303,
+     "nsp_max": 0.8864,
+     "nsp_max_country": "NO 2017",
+     "nsp_gt20_n": 21,
+     "nsp_gt20_share": 0.0882,
+     "resid_median": 0.0,
+     "resid_q1": 0.0,
+     "resid_q3": 0.0,
+     "resid_le_020_share": 1.0
+    }
+   },
+   "main_all": {
+    "D_GE4": {
+     "n_country_years": 222,
+     "n_countries": 22,
+     "cov_median": 0.9985,
+     "cov_q1": 0.984,
+     "cov_q3": 1.0,
+     "cov_min": 0.8092,
+     "cov_min_country": "FR 2024",
+     "cov_ge_095_share": 0.9054,
+     "nsp_median": 0.0015,
+     "nsp_q1": 0.0,
+     "nsp_q3": 0.016,
+     "nsp_max": 0.1908,
+     "nsp_max_country": "FR 2024",
+     "nsp_gt20_n": 0,
+     "nsp_gt20_share": 0.0,
+     "resid_median": 0.0,
+     "resid_q1": 0.0,
+     "resid_q3": 0.0,
+     "resid_le_020_share": 1.0
+    },
+    "FAT": {
+     "n_country_years": 217,
+     "n_countries": 23,
+     "cov_median": 1.0,
+     "cov_q1": 0.98,
+     "cov_q3": 1.0,
+     "cov_min": 0.8116,
+     "cov_min_country": "DE 2024",
+     "cov_ge_095_share": 0.8986,
+     "nsp_median": 0.0,
+     "nsp_q1": 0.0,
+     "nsp_q3": 0.0188,
+     "nsp_max": 0.1884,
+     "nsp_max_country": "DE 2024",
+     "nsp_gt20_n": 0,
+     "nsp_gt20_share": 0.0,
+     "resid_median": 0.0,
+     "resid_q1": 0.0,
+     "resid_q3": 0.0,
+     "resid_le_020_share": 1.0
+    }
+   }
+  },
+  "by_year": {
+   "2014": {
+    "D_GE4": {
+     "n_valid": 20,
+     "n_main": 19,
+     "cov_median_valid": 0.9972,
+     "nsp_median_valid": 0.0027,
+     "nsp_max_valid": 0.6008,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.2136,
+     "excluded_nsp_gt20": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 19,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.4194,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.4,
+     "excluded_nsp_gt20": [
+      "FR"
+     ]
+    }
+   },
+   "2015": {
+    "D_GE4": {
+     "n_valid": 20,
+     "n_main": 19,
+     "cov_median_valid": 0.9985,
+     "nsp_median_valid": 0.0016,
+     "nsp_max_valid": 0.4226,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.2148,
+     "excluded_nsp_gt20": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 18,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.8,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.3964,
+     "excluded_nsp_gt20": [
+      "FR",
+      "NO"
+     ]
+    }
+   },
+   "2016": {
+    "D_GE4": {
+     "n_valid": 20,
+     "n_main": 19,
+     "cov_median_valid": 0.9964,
+     "nsp_median_valid": 0.0037,
+     "nsp_max_valid": 0.313,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.2077,
+     "excluded_nsp_gt20": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 19,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.3322,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.515,
+     "excluded_nsp_gt20": [
+      "FR"
+     ]
+    }
+   },
+   "2017": {
+    "D_GE4": {
+     "n_valid": 21,
+     "n_main": 19,
+     "cov_median_valid": 0.9959,
+     "nsp_median_valid": 0.0041,
+     "nsp_max_valid": 0.9998,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.2282,
+     "excluded_nsp_gt20": [
+      "DE",
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 17,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.8864,
+     "nsp_gt20_valid": 3,
+     "mob_median_main": 0.4477,
+     "excluded_nsp_gt20": [
+      "EE",
+      "HR",
+      "NO"
+     ]
+    }
+   },
+   "2018": {
+    "D_GE4": {
+     "n_valid": 21,
+     "n_main": 20,
+     "cov_median_valid": 0.9983,
+     "nsp_median_valid": 0.0017,
+     "nsp_max_valid": 0.276,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.2283,
+     "excluded_nsp_gt20": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 21,
+     "n_main": 19,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.7838,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.4185,
+     "excluded_nsp_gt20": [
+      "DE",
+      "NO"
+     ]
+    }
+   },
+   "2019": {
+    "D_GE4": {
+     "n_valid": 22,
+     "n_main": 20,
+     "cov_median_valid": 0.9976,
+     "nsp_median_valid": 0.0024,
+     "nsp_max_valid": 0.9472,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.2307,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 22,
+     "n_main": 19,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.8788,
+     "nsp_gt20_valid": 3,
+     "mob_median_main": 0.4872,
+     "excluded_nsp_gt20": [
+      "DE",
+      "IT",
+      "NO"
+     ]
+    }
+   },
+   "2020": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 21,
+     "cov_median_valid": 0.9976,
+     "nsp_median_valid": 0.0024,
+     "nsp_max_valid": 0.9671,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.2317,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 20,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.7874,
+     "nsp_gt20_valid": 3,
+     "mob_median_main": 0.4762,
+     "excluded_nsp_gt20": [
+      "DE",
+      "IT",
+      "NO"
+     ]
+    }
+   },
+   "2021": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 21,
+     "cov_median_valid": 0.998,
+     "nsp_median_valid": 0.002,
+     "nsp_max_valid": 0.9535,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.2232,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 21,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.7949,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.5353,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ]
+    }
+   },
+   "2022": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 20,
+     "cov_median_valid": 0.9974,
+     "nsp_median_valid": 0.0026,
+     "nsp_max_valid": 0.9603,
+     "nsp_gt20_valid": 3,
+     "mob_median_main": 0.2203,
+     "excluded_nsp_gt20": [
+      "FR",
+      "IT",
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 21,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.871,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.45,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ]
+    }
+   },
+   "2023": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 22,
+     "cov_median_valid": 0.9996,
+     "nsp_median_valid": 0.0004,
+     "nsp_max_valid": 0.7044,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.2266,
+     "excluded_nsp_gt20": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 21,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.8056,
+     "nsp_gt20_valid": 2,
+     "mob_median_main": 0.4545,
+     "excluded_nsp_gt20": [
+      "DE",
+      "NO"
+     ]
+    }
+   },
+   "2024": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 22,
+     "cov_median_valid": 0.9996,
+     "nsp_median_valid": 0.0004,
+     "nsp_max_valid": 0.8541,
+     "nsp_gt20_valid": 1,
+     "mob_median_main": 0.2356,
+     "excluded_nsp_gt20": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 23,
+     "cov_median_valid": 1.0,
+     "nsp_median_valid": 0.0,
+     "nsp_max_valid": 0.1884,
+     "nsp_gt20_valid": 0,
+     "mob_median_main": 0.5833,
+     "excluded_nsp_gt20": []
+    }
+   }
+  },
+  "fat_small_counts": {
+   "2014": {
+    "n_main": 19,
+    "total_median": 45.0,
+    "total_min": 5.0,
+    "total_min_country": "CY",
+    "total_max": 280.0,
+    "total_max_country": "ES",
+    "lt20": [
+     "CY",
+     "EE",
+     "LU"
+    ],
+    "lt10": [
+     "CY"
+    ]
+   },
+   "2024": {
+    "n_main": 23,
+    "total_median": 48.0,
+    "total_min": 4.0,
+    "total_min_country": "LU",
+    "total_max": 830.0,
+    "total_max_country": "FR",
+    "lt20": [
+     "CY",
+     "EE",
+     "IS",
+     "LU",
+     "SI"
+    ],
+    "lt10": [
+     "CY",
+     "IS",
+     "LU"
+    ]
+   }
+  }
+ },
+ "table2_composition": {
+  "2014": {
+   "D_GE4": {
+    "src": {
+     "denominator": "src",
+     "n_country_years": 19,
+     "n_countries": 19,
+     "categories": {
+      "USU_IN": {
+       "median": 0.7688,
+       "q1": 0.6948,
+       "q3": 0.8452,
+       "mean": 0.7698,
+       "boot_ci": [
+        0.7035,
+        0.8393
+       ],
+       "min": 0.5901,
+       "min_country": "EL",
+       "max": 0.959,
+       "max_country": "AT",
+       "n": 19,
+       "by_country": {
+        "AT": 0.959,
+        "BE": 0.7688,
+        "BG": 0.6069,
+        "CY": 0.6824,
+        "CZ": 0.9559,
+        "DK": 0.7892,
+        "EE": 0.7771,
+        "EL": 0.5901,
+        "ES": 0.8524,
+        "FR": 0.7139,
+        "HR": 0.8452,
+        "HU": 0.7265,
+        "LU": 0.8375,
+        "LV": 0.6678,
+        "NL": 0.7035,
+        "PL": 0.7184,
+        "RO": 0.6948,
+        "SI": 0.8393,
+        "SK": 0.8964
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.2136,
+       "q1": 0.1345,
+       "q3": 0.2816,
+       "mean": 0.2118,
+       "boot_ci": [
+        0.1476,
+        0.2671
+       ],
+       "min": 0.0403,
+       "min_country": "AT",
+       "max": 0.4096,
+       "max_country": "EL",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0403,
+        "BE": 0.1638,
+        "BG": 0.3718,
+        "CY": 0.3145,
+        "CZ": 0.0441,
+        "DK": 0.2108,
+        "EE": 0.2229,
+        "EL": 0.4096,
+        "ES": 0.1476,
+        "FR": 0.2224,
+        "HR": 0.1345,
+        "HU": 0.255,
+        "LU": 0.1614,
+        "LV": 0.3322,
+        "NL": 0.2136,
+        "PL": 0.2816,
+        "RO": 0.2671,
+        "SI": 0.1344,
+        "SK": 0.0969
+       }
+      },
+      "OTH": {
+       "median": 0.0031,
+       "q1": 0.0,
+       "q3": 0.0263,
+       "mean": 0.0184,
+       "boot_ci": [
+        0.0,
+        0.0214
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.083,
+       "max_country": "NL",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0007,
+        "BE": 0.0674,
+        "BG": 0.0214,
+        "CY": 0.0031,
+        "CZ": 0.0,
+        "DK": 0.0,
+        "EE": 0.0,
+        "EL": 0.0003,
+        "ES": 0.0,
+        "FR": 0.0637,
+        "HR": 0.0203,
+        "HU": 0.0184,
+        "LU": 0.0011,
+        "LV": 0.0,
+        "NL": 0.083,
+        "PL": 0.0,
+        "RO": 0.0381,
+        "SI": 0.0263,
+        "SK": 0.0067
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "share": {
+     "denominator": "share",
+     "n_country_years": 19,
+     "n_countries": 19,
+     "categories": {
+      "USU_IN": {
+       "median": 0.7255,
+       "q1": 0.6763,
+       "q3": 0.8385,
+       "mean": 0.7533,
+       "boot_ci": [
+        0.6807,
+        0.8353
+       ],
+       "min": 0.5886,
+       "min_country": "EL",
+       "max": 0.959,
+       "max_country": "AT",
+       "n": 19,
+       "by_country": {
+        "AT": 0.959,
+        "BE": 0.7469,
+        "BG": 0.6069,
+        "CY": 0.6807,
+        "CZ": 0.9559,
+        "DK": 0.6814,
+        "EE": 0.7769,
+        "EL": 0.5886,
+        "ES": 0.8467,
+        "FR": 0.5986,
+        "HR": 0.8353,
+        "HU": 0.7255,
+        "LU": 0.8338,
+        "LV": 0.6678,
+        "NL": 0.6763,
+        "PL": 0.7184,
+        "RO": 0.6817,
+        "SI": 0.8385,
+        "SK": 0.8938
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.1865,
+       "q1": 0.1342,
+       "q3": 0.2816,
+       "mean": 0.2071,
+       "boot_ci": [
+        0.1466,
+        0.2621
+       ],
+       "min": 0.0403,
+       "min_country": "AT",
+       "max": 0.4085,
+       "max_country": "EL",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0403,
+        "BE": 0.1591,
+        "BG": 0.3718,
+        "CY": 0.3137,
+        "CZ": 0.0441,
+        "DK": 0.182,
+        "EE": 0.2228,
+        "EL": 0.4085,
+        "ES": 0.1466,
+        "FR": 0.1865,
+        "HR": 0.1329,
+        "HU": 0.2547,
+        "LU": 0.1607,
+        "LV": 0.3322,
+        "NL": 0.2053,
+        "PL": 0.2816,
+        "RO": 0.2621,
+        "SI": 0.1342,
+        "SK": 0.0966
+       }
+      },
+      "OTH": {
+       "median": 0.0031,
+       "q1": 0.0,
+       "q3": 0.0263,
+       "mean": 0.0176,
+       "boot_ci": [
+        0.0,
+        0.0214
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.0798,
+       "max_country": "NL",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0007,
+        "BE": 0.0655,
+        "BG": 0.0214,
+        "CY": 0.0031,
+        "CZ": 0.0,
+        "DK": 0.0,
+        "EE": 0.0,
+        "EL": 0.0003,
+        "ES": 0.0,
+        "FR": 0.0534,
+        "HR": 0.0201,
+        "HU": 0.0184,
+        "LU": 0.0011,
+        "LV": 0.0,
+        "NL": 0.0798,
+        "PL": 0.0,
+        "RO": 0.0374,
+        "SI": 0.0263,
+        "SK": 0.0067
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "rank_rho_2014_2024_src": 1.0,
+    "rank_rho_2014_2024_share": 1.0
+   },
+   "FAT": {
+    "src": {
+     "denominator": "src",
+     "n_country_years": 19,
+     "n_countries": 19,
+     "categories": {
+      "USU_IN": {
+       "median": 0.52,
+       "q1": 0.3415,
+       "q3": 0.725,
+       "mean": 0.5341,
+       "boot_ci": [
+        0.4,
+        0.7
+       ],
+       "min": 0.0,
+       "min_country": "PL",
+       "max": 0.9836,
+       "max_country": "NO",
+       "n": 19,
+       "by_country": {
+        "AT": 0.9524,
+        "BE": 0.7292,
+        "BG": 0.4615,
+        "CY": 0.2,
+        "CZ": 0.7966,
+        "DK": 0.6486,
+        "EE": 0.5625,
+        "EL": 0.4286,
+        "ES": 0.3357,
+        "HR": 0.48,
+        "HU": 0.2469,
+        "LU": 0.7,
+        "LV": 0.3415,
+        "NL": 0.6364,
+        "NO": 0.9836,
+        "PL": 0.0,
+        "RO": 0.4,
+        "SI": 0.52,
+        "SK": 0.725
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.4,
+       "q1": 0.2708,
+       "q3": 0.5714,
+       "mean": 0.3973,
+       "boot_ci": [
+        0.275,
+        0.5333
+       ],
+       "min": 0.0,
+       "min_country": "PL",
+       "max": 0.8,
+       "max_country": "CY",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0476,
+        "BE": 0.2708,
+        "BG": 0.5128,
+        "CY": 0.8,
+        "CZ": 0.2034,
+        "DK": 0.3514,
+        "EE": 0.4375,
+        "EL": 0.5714,
+        "ES": 0.6643,
+        "HR": 0.52,
+        "HU": 0.6914,
+        "LU": 0.3,
+        "LV": 0.6585,
+        "NL": 0.2955,
+        "NO": 0.0164,
+        "PL": 0.0,
+        "RO": 0.5333,
+        "SI": 0.4,
+        "SK": 0.275
+       }
+      },
+      "OTH": {
+       "median": 0.0,
+       "q1": 0.0,
+       "q3": 0.0617,
+       "mean": 0.0685,
+       "boot_ci": [
+        0.0,
+        0.0256
+       ],
+       "min": 0.0,
+       "min_country": "AT",
+       "max": 1.0,
+       "max_country": "PL",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0,
+        "BE": 0.0,
+        "BG": 0.0256,
+        "CY": 0.0,
+        "CZ": 0.0,
+        "DK": 0.0,
+        "EE": 0.0,
+        "EL": 0.0,
+        "ES": 0.0,
+        "HR": 0.0,
+        "HU": 0.0617,
+        "LU": 0.0,
+        "LV": 0.0,
+        "NL": 0.0682,
+        "NO": 0.0,
+        "PL": 1.0,
+        "RO": 0.0667,
+        "SI": 0.08,
+        "SK": 0.0
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "share": {
+     "denominator": "share",
+     "n_country_years": 19,
+     "n_countries": 19,
+     "categories": {
+      "USU_IN": {
+       "median": 0.52,
+       "q1": 0.3415,
+       "q3": 0.7,
+       "mean": 0.5284,
+       "boot_ci": [
+        0.3971,
+        0.6731
+       ],
+       "min": 0.0,
+       "min_country": "PL",
+       "max": 0.9836,
+       "max_country": "NO",
+       "n": 19,
+       "by_country": {
+        "AT": 0.9524,
+        "BE": 0.6731,
+        "BG": 0.4615,
+        "CY": 0.2,
+        "CZ": 0.7966,
+        "DK": 0.6316,
+        "EE": 0.5625,
+        "EL": 0.4286,
+        "ES": 0.3357,
+        "HR": 0.4615,
+        "HU": 0.2469,
+        "LU": 0.7,
+        "LV": 0.3415,
+        "NL": 0.6222,
+        "NO": 0.9836,
+        "PL": 0.0,
+        "RO": 0.3971,
+        "SI": 0.52,
+        "SK": 0.725
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.4,
+       "q1": 0.25,
+       "q3": 0.5714,
+       "mean": 0.3941,
+       "boot_ci": [
+        0.275,
+        0.5294
+       ],
+       "min": 0.0,
+       "min_country": "PL",
+       "max": 0.8,
+       "max_country": "CY",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0476,
+        "BE": 0.25,
+        "BG": 0.5128,
+        "CY": 0.8,
+        "CZ": 0.2034,
+        "DK": 0.3421,
+        "EE": 0.4375,
+        "EL": 0.5714,
+        "ES": 0.6643,
+        "HR": 0.5,
+        "HU": 0.6914,
+        "LU": 0.3,
+        "LV": 0.6585,
+        "NL": 0.2889,
+        "NO": 0.0164,
+        "PL": 0.0,
+        "RO": 0.5294,
+        "SI": 0.4,
+        "SK": 0.275
+       }
+      },
+      "OTH": {
+       "median": 0.0,
+       "q1": 0.0,
+       "q3": 0.0617,
+       "mean": 0.0684,
+       "boot_ci": [
+        0.0,
+        0.0256
+       ],
+       "min": 0.0,
+       "min_country": "AT",
+       "max": 1.0,
+       "max_country": "PL",
+       "n": 19,
+       "by_country": {
+        "AT": 0.0,
+        "BE": 0.0,
+        "BG": 0.0256,
+        "CY": 0.0,
+        "CZ": 0.0,
+        "DK": 0.0,
+        "EE": 0.0,
+        "EL": 0.0,
+        "ES": 0.0,
+        "HR": 0.0,
+        "HU": 0.0617,
+        "LU": 0.0,
+        "LV": 0.0,
+        "NL": 0.0667,
+        "NO": 0.0,
+        "PL": 1.0,
+        "RO": 0.0662,
+        "SI": 0.08,
+        "SK": 0.0
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "rank_rho_2014_2024_src": 0.5,
+    "rank_rho_2014_2024_share": 0.5
+   }
+  },
+  "2024": {
+   "D_GE4": {
+    "src": {
+     "denominator": "src",
+     "n_country_years": 22,
+     "n_countries": 22,
+     "categories": {
+      "USU_IN": {
+       "median": 0.7391,
+       "q1": 0.6796,
+       "q3": 0.8131,
+       "mean": 0.7454,
+       "boot_ci": [
+        0.6933,
+        0.7975
+       ],
+       "min": 0.5596,
+       "min_country": "LU",
+       "max": 0.9502,
+       "max_country": "CZ",
+       "n": 22,
+       "by_country": {
+        "AT": 0.5887,
+        "BE": 0.7821,
+        "BG": 0.5824,
+        "CY": 0.7576,
+        "CZ": 0.9502,
+        "DE": 0.6796,
+        "DK": 0.6369,
+        "EE": 0.7394,
+        "EL": 0.5841,
+        "ES": 0.8131,
+        "FR": 0.7388,
+        "HR": 0.8629,
+        "HU": 0.7381,
+        "IS": 0.8129,
+        "IT": 0.9493,
+        "LU": 0.5596,
+        "LV": 0.7674,
+        "NL": 0.6933,
+        "PL": 0.7341,
+        "RO": 0.7124,
+        "SI": 0.8468,
+        "SK": 0.8682
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.2356,
+       "q1": 0.1343,
+       "q3": 0.3104,
+       "mean": 0.2328,
+       "boot_ci": [
+        0.1502,
+        0.2659
+       ],
+       "min": 0.0498,
+       "min_country": "CZ",
+       "max": 0.4368,
+       "max_country": "LU",
+       "n": 22,
+       "by_country": {
+        "AT": 0.4109,
+        "BE": 0.1502,
+        "BG": 0.3955,
+        "CY": 0.2386,
+        "CZ": 0.0498,
+        "DE": 0.3171,
+        "DK": 0.3104,
+        "EE": 0.2602,
+        "EL": 0.4159,
+        "ES": 0.1869,
+        "FR": 0.1912,
+        "HR": 0.1247,
+        "HU": 0.2483,
+        "IS": 0.1343,
+        "IT": 0.0507,
+        "LU": 0.4368,
+        "LV": 0.2326,
+        "NL": 0.2019,
+        "PL": 0.2659,
+        "RO": 0.256,
+        "SI": 0.1181,
+        "SK": 0.1268
+       }
+      },
+      "OTH": {
+       "median": 0.0044,
+       "q1": 0.0,
+       "q3": 0.0351,
+       "mean": 0.0218,
+       "boot_ci": [
+        0.0004,
+        0.0269
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.1049,
+       "max_country": "NL",
+       "n": 22,
+       "by_country": {
+        "AT": 0.0004,
+        "BE": 0.0677,
+        "BG": 0.0221,
+        "CY": 0.0038,
+        "CZ": 0.0,
+        "DE": 0.0033,
+        "DK": 0.0527,
+        "EE": 0.0004,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.07,
+        "HR": 0.0124,
+        "HU": 0.0137,
+        "IS": 0.0528,
+        "IT": 0.0,
+        "LU": 0.0036,
+        "LV": 0.0,
+        "NL": 0.1049,
+        "PL": 0.0,
+        "RO": 0.0317,
+        "SI": 0.0351,
+        "SK": 0.005
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "share": {
+     "denominator": "share",
+     "n_country_years": 22,
+     "n_countries": 22,
+     "categories": {
+      "USU_IN": {
+       "median": 0.7385,
+       "q1": 0.6239,
+       "q3": 0.8129,
+       "mean": 0.7316,
+       "boot_ci": [
+        0.6486,
+        0.8083
+       ],
+       "min": 0.5595,
+       "min_country": "LU",
+       "max": 0.9493,
+       "max_country": "IT",
+       "n": 22,
+       "by_country": {
+        "AT": 0.5887,
+        "BE": 0.7497,
+        "BG": 0.5824,
+        "CY": 0.7576,
+        "CZ": 0.9392,
+        "DE": 0.6298,
+        "DK": 0.6239,
+        "EE": 0.7392,
+        "EL": 0.5841,
+        "ES": 0.8083,
+        "FR": 0.5978,
+        "HR": 0.8469,
+        "HU": 0.7379,
+        "IS": 0.8129,
+        "IT": 0.9493,
+        "LU": 0.5595,
+        "LV": 0.7674,
+        "NL": 0.6675,
+        "PL": 0.7341,
+        "RO": 0.7057,
+        "SI": 0.8468,
+        "SK": 0.8669
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.2356,
+       "q1": 0.1343,
+       "q3": 0.2939,
+       "mean": 0.2289,
+       "boot_ci": [
+        0.1493,
+        0.2659
+       ],
+       "min": 0.0492,
+       "min_country": "CZ",
+       "max": 0.4367,
+       "max_country": "LU",
+       "n": 22,
+       "by_country": {
+        "AT": 0.4109,
+        "BE": 0.144,
+        "BG": 0.3955,
+        "CY": 0.2386,
+        "CZ": 0.0492,
+        "DE": 0.2939,
+        "DK": 0.3041,
+        "EE": 0.2601,
+        "EL": 0.4159,
+        "ES": 0.1857,
+        "FR": 0.1547,
+        "HR": 0.1224,
+        "HU": 0.2482,
+        "IS": 0.1343,
+        "IT": 0.0507,
+        "LU": 0.4367,
+        "LV": 0.2326,
+        "NL": 0.1944,
+        "PL": 0.2659,
+        "RO": 0.2536,
+        "SI": 0.1181,
+        "SK": 0.1266
+       }
+      },
+      "OTH": {
+       "median": 0.0044,
+       "q1": 0.0,
+       "q3": 0.0351,
+       "mean": 0.0208,
+       "boot_ci": [
+        0.0004,
+        0.0286
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.101,
+       "max_country": "NL",
+       "n": 22,
+       "by_country": {
+        "AT": 0.0004,
+        "BE": 0.0649,
+        "BG": 0.0221,
+        "CY": 0.0038,
+        "CZ": 0.0,
+        "DE": 0.003,
+        "DK": 0.0516,
+        "EE": 0.0004,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.0567,
+        "HR": 0.0121,
+        "HU": 0.0137,
+        "IS": 0.0528,
+        "IT": 0.0,
+        "LU": 0.0036,
+        "LV": 0.0,
+        "NL": 0.101,
+        "PL": 0.0,
+        "RO": 0.0314,
+        "SI": 0.0351,
+        "SK": 0.005
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "rank_rho_2014_2024_src": 1.0,
+    "rank_rho_2014_2024_share": 1.0
+   },
+   "FAT": {
+    "src": {
+     "denominator": "src",
+     "n_country_years": 23,
+     "n_countries": 23,
+     "categories": {
+      "USU_IN": {
+       "median": 0.4,
+       "q1": 0.2969,
+       "q3": 0.6923,
+       "mean": 0.4814,
+       "boot_ci": [
+        0.3395,
+        0.6369
+       ],
+       "min": 0.0909,
+       "min_country": "EL",
+       "max": 0.9565,
+       "max_country": "HR",
+       "n": 23,
+       "by_country": {
+        "AT": 0.3495,
+        "BE": 0.6923,
+        "BG": 0.2625,
+        "CY": 0.8,
+        "CZ": 0.9,
+        "DE": 0.2969,
+        "DK": 0.2188,
+        "EE": 0.5,
+        "EL": 0.0909,
+        "ES": 0.3784,
+        "FR": 0.5351,
+        "HR": 0.9565,
+        "HU": 0.2785,
+        "IS": 0.6,
+        "IT": 0.6369,
+        "LU": 0.25,
+        "LV": 0.4,
+        "NL": 0.48,
+        "NO": 0.7391,
+        "PL": 0.3,
+        "RO": 0.3395,
+        "SI": 0.6923,
+        "SK": 0.375
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.5833,
+       "q1": 0.2609,
+       "q3": 0.6875,
+       "mean": 0.4766,
+       "boot_ci": [
+        0.36,
+        0.6216
+       ],
+       "min": 0.0435,
+       "min_country": "HR",
+       "max": 0.9091,
+       "max_country": "EL",
+       "n": 23,
+       "by_country": {
+        "AT": 0.6505,
+        "BE": 0.1282,
+        "BG": 0.6875,
+        "CY": 0.2,
+        "CZ": 0.1,
+        "DE": 0.6928,
+        "DK": 0.5938,
+        "EE": 0.5,
+        "EL": 0.9091,
+        "ES": 0.6216,
+        "FR": 0.3908,
+        "HR": 0.0435,
+        "HU": 0.7089,
+        "IS": 0.2,
+        "IT": 0.3631,
+        "LU": 0.75,
+        "LV": 0.6,
+        "NL": 0.36,
+        "NO": 0.2609,
+        "PL": 0.7,
+        "RO": 0.6111,
+        "SI": 0.3077,
+        "SK": 0.5833
+       }
+      },
+      "OTH": {
+       "median": 0.0,
+       "q1": 0.0,
+       "q3": 0.05,
+       "mean": 0.042,
+       "boot_ci": [
+        0.0,
+        0.0417
+       ],
+       "min": 0.0,
+       "min_country": "AT",
+       "max": 0.2,
+       "max_country": "IS",
+       "n": 23,
+       "by_country": {
+        "AT": 0.0,
+        "BE": 0.1795,
+        "BG": 0.05,
+        "CY": 0.0,
+        "CZ": 0.0,
+        "DE": 0.0102,
+        "DK": 0.1875,
+        "EE": 0.0,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.0741,
+        "HR": 0.0,
+        "HU": 0.0127,
+        "IS": 0.2,
+        "IT": 0.0,
+        "LU": 0.0,
+        "LV": 0.0,
+        "NL": 0.16,
+        "NO": 0.0,
+        "PL": 0.0,
+        "RO": 0.0494,
+        "SI": 0.0,
+        "SK": 0.0417
+       }
+      }
+     },
+     "order_by_median": [
+      "OCC_MOB_JRNY",
+      "USU_IN",
+      "OTH"
+     ]
+    },
+    "share": {
+     "denominator": "share",
+     "n_country_years": 23,
+     "n_countries": 23,
+     "categories": {
+      "USU_IN": {
+       "median": 0.4,
+       "q1": 0.2785,
+       "q3": 0.675,
+       "mean": 0.4709,
+       "boot_ci": [
+        0.3374,
+        0.6
+       ],
+       "min": 0.0909,
+       "min_country": "EL",
+       "max": 0.9167,
+       "max_country": "HR",
+       "n": 23,
+       "by_country": {
+        "AT": 0.3495,
+        "BE": 0.675,
+        "BG": 0.2625,
+        "CY": 0.8,
+        "CZ": 0.9,
+        "DE": 0.241,
+        "DK": 0.2188,
+        "EE": 0.5,
+        "EL": 0.0909,
+        "ES": 0.3756,
+        "FR": 0.5048,
+        "HR": 0.9167,
+        "HU": 0.2785,
+        "IS": 0.6,
+        "IT": 0.6369,
+        "LU": 0.25,
+        "LV": 0.4,
+        "NL": 0.4615,
+        "NO": 0.68,
+        "PL": 0.3,
+        "RO": 0.3374,
+        "SI": 0.6923,
+        "SK": 0.36
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.56,
+       "q1": 0.24,
+       "q3": 0.6505,
+       "mean": 0.4669,
+       "boot_ci": [
+        0.3462,
+        0.6169
+       ],
+       "min": 0.0417,
+       "min_country": "HR",
+       "max": 0.9091,
+       "max_country": "EL",
+       "n": 23,
+       "by_country": {
+        "AT": 0.6505,
+        "BE": 0.125,
+        "BG": 0.6875,
+        "CY": 0.2,
+        "CZ": 0.1,
+        "DE": 0.5623,
+        "DK": 0.5938,
+        "EE": 0.5,
+        "EL": 0.9091,
+        "ES": 0.6169,
+        "FR": 0.3687,
+        "HR": 0.0417,
+        "HU": 0.7089,
+        "IS": 0.2,
+        "IT": 0.3631,
+        "LU": 0.75,
+        "LV": 0.6,
+        "NL": 0.3462,
+        "NO": 0.24,
+        "PL": 0.7,
+        "RO": 0.6074,
+        "SI": 0.3077,
+        "SK": 0.56
+       }
+      },
+      "OTH": {
+       "median": 0.0,
+       "q1": 0.0,
+       "q3": 0.05,
+       "mean": 0.0411,
+       "boot_ci": [
+        0.0,
+        0.04
+       ],
+       "min": 0.0,
+       "min_country": "AT",
+       "max": 0.2,
+       "max_country": "IS",
+       "n": 23,
+       "by_country": {
+        "AT": 0.0,
+        "BE": 0.175,
+        "BG": 0.05,
+        "CY": 0.0,
+        "CZ": 0.0,
+        "DE": 0.0083,
+        "DK": 0.1875,
+        "EE": 0.0,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.0699,
+        "HR": 0.0,
+        "HU": 0.0127,
+        "IS": 0.2,
+        "IT": 0.0,
+        "LU": 0.0,
+        "LV": 0.0,
+        "NL": 0.1538,
+        "NO": 0.0,
+        "PL": 0.0,
+        "RO": 0.0491,
+        "SI": 0.0,
+        "SK": 0.04
+       }
+      }
+     },
+     "order_by_median": [
+      "OCC_MOB_JRNY",
+      "USU_IN",
+      "OTH"
+     ]
+    },
+    "rank_rho_2014_2024_src": 0.5,
+    "rank_rho_2014_2024_share": 0.5
+   }
+  },
+  "pooled_main_2014_2024": {
+   "D_GE4": {
+    "src": {
+     "denominator": "src",
+     "n_country_years": 222,
+     "n_countries": 22,
+     "categories": {
+      "USU_IN": {
+       "median": 0.7366,
+       "q1": 0.6762,
+       "q3": 0.8393,
+       "mean": 0.7537,
+       "boot_ci": [
+        0.7119,
+        0.8159
+       ],
+       "min": 0.5189,
+       "min_country": "EL",
+       "max": 0.9968,
+       "max_country": "CZ",
+       "n": 222,
+       "by_country": {
+        "AT": 0.5887,
+        "BE": 0.7821,
+        "BG": 0.5824,
+        "CY": 0.7576,
+        "CZ": 0.9502,
+        "DE": 0.6796,
+        "DK": 0.6369,
+        "EE": 0.7394,
+        "EL": 0.5841,
+        "ES": 0.8131,
+        "FR": 0.7388,
+        "HR": 0.8629,
+        "HU": 0.7381,
+        "IS": 0.8129,
+        "IT": 0.9493,
+        "LU": 0.5596,
+        "LV": 0.7674,
+        "NL": 0.6933,
+        "PL": 0.7341,
+        "RO": 0.7124,
+        "SI": 0.8468,
+        "SK": 0.8682
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.2243,
+       "q1": 0.1439,
+       "q3": 0.2911,
+       "mean": 0.2244,
+       "boot_ci": [
+        0.1584,
+        0.2603
+       ],
+       "min": 0.0027,
+       "min_country": "CZ",
+       "max": 0.4811,
+       "max_country": "EL",
+       "n": 222,
+       "by_country": {
+        "AT": 0.4109,
+        "BE": 0.1502,
+        "BG": 0.3955,
+        "CY": 0.2386,
+        "CZ": 0.0498,
+        "DE": 0.3171,
+        "DK": 0.3104,
+        "EE": 0.2602,
+        "EL": 0.4159,
+        "ES": 0.1869,
+        "FR": 0.1912,
+        "HR": 0.1247,
+        "HU": 0.2483,
+        "IS": 0.1343,
+        "IT": 0.0507,
+        "LU": 0.4368,
+        "LV": 0.2326,
+        "NL": 0.2019,
+        "PL": 0.2659,
+        "RO": 0.256,
+        "SI": 0.1181,
+        "SK": 0.1268
+       }
+      },
+      "OTH": {
+       "median": 0.0059,
+       "q1": 0.0002,
+       "q3": 0.0317,
+       "mean": 0.0219,
+       "boot_ci": [
+        0.0006,
+        0.0247
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.1401,
+       "max_country": "NL",
+       "n": 222,
+       "by_country": {
+        "AT": 0.0004,
+        "BE": 0.0677,
+        "BG": 0.0221,
+        "CY": 0.0038,
+        "CZ": 0.0,
+        "DE": 0.0033,
+        "DK": 0.0527,
+        "EE": 0.0004,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.07,
+        "HR": 0.0124,
+        "HU": 0.0137,
+        "IS": 0.0528,
+        "IT": 0.0,
+        "LU": 0.0036,
+        "LV": 0.0,
+        "NL": 0.1049,
+        "PL": 0.0,
+        "RO": 0.0317,
+        "SI": 0.0351,
+        "SK": 0.005
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "share": {
+     "denominator": "share",
+     "n_country_years": 222,
+     "n_countries": 22,
+     "categories": {
+      "USU_IN": {
+       "median": 0.7358,
+       "q1": 0.6419,
+       "q3": 0.8353,
+       "mean": 0.7412,
+       "boot_ci": [
+        0.6807,
+        0.8083
+       ],
+       "min": 0.5189,
+       "min_country": "EL",
+       "max": 0.9967,
+       "max_country": "CZ",
+       "n": 222,
+       "by_country": {
+        "AT": 0.5887,
+        "BE": 0.7497,
+        "BG": 0.5824,
+        "CY": 0.7576,
+        "CZ": 0.9392,
+        "DE": 0.6298,
+        "DK": 0.6239,
+        "EE": 0.7392,
+        "EL": 0.5841,
+        "ES": 0.8083,
+        "FR": 0.5978,
+        "HR": 0.8469,
+        "HU": 0.7379,
+        "IS": 0.8129,
+        "IT": 0.9493,
+        "LU": 0.5595,
+        "LV": 0.7674,
+        "NL": 0.6675,
+        "PL": 0.7341,
+        "RO": 0.7057,
+        "SI": 0.8468,
+        "SK": 0.8669
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.2105,
+       "q1": 0.1361,
+       "q3": 0.2874,
+       "mean": 0.2207,
+       "boot_ci": [
+        0.1527,
+        0.2602
+       ],
+       "min": 0.0027,
+       "min_country": "CZ",
+       "max": 0.4811,
+       "max_country": "EL",
+       "n": 222,
+       "by_country": {
+        "AT": 0.4109,
+        "BE": 0.144,
+        "BG": 0.3955,
+        "CY": 0.2386,
+        "CZ": 0.0492,
+        "DE": 0.2939,
+        "DK": 0.3041,
+        "EE": 0.2601,
+        "EL": 0.4159,
+        "ES": 0.1857,
+        "FR": 0.1547,
+        "HR": 0.1224,
+        "HU": 0.2482,
+        "IS": 0.1343,
+        "IT": 0.0507,
+        "LU": 0.4367,
+        "LV": 0.2326,
+        "NL": 0.1944,
+        "PL": 0.2659,
+        "RO": 0.2536,
+        "SI": 0.1181,
+        "SK": 0.1266
+       }
+      },
+      "OTH": {
+       "median": 0.0059,
+       "q1": 0.0002,
+       "q3": 0.0314,
+       "mean": 0.0211,
+       "boot_ci": [
+        0.0006,
+        0.0243
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.1371,
+       "max_country": "NL",
+       "n": 222,
+       "by_country": {
+        "AT": 0.0004,
+        "BE": 0.0649,
+        "BG": 0.0221,
+        "CY": 0.0038,
+        "CZ": 0.0,
+        "DE": 0.003,
+        "DK": 0.0516,
+        "EE": 0.0004,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.0567,
+        "HR": 0.0121,
+        "HU": 0.0137,
+        "IS": 0.0528,
+        "IT": 0.0,
+        "LU": 0.0036,
+        "LV": 0.0,
+        "NL": 0.101,
+        "PL": 0.0,
+        "RO": 0.0314,
+        "SI": 0.0351,
+        "SK": 0.005
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    }
+   },
+   "FAT": {
+    "src": {
+     "denominator": "src",
+     "n_country_years": 217,
+     "n_countries": 23,
+     "categories": {
+      "USU_IN": {
+       "median": 0.4762,
+       "q1": 0.3411,
+       "q3": 0.6923,
+       "mean": 0.5179,
+       "boot_ci": [
+        0.3809,
+        0.6106
+       ],
+       "min": 0.0,
+       "min_country": "PL",
+       "max": 1.0,
+       "max_country": "IS",
+       "n": 217,
+       "by_country": {
+        "AT": 0.3495,
+        "BE": 0.6923,
+        "BG": 0.2625,
+        "CY": 0.8,
+        "CZ": 0.9,
+        "DE": 0.2969,
+        "DK": 0.2188,
+        "EE": 0.5,
+        "EL": 0.0909,
+        "ES": 0.3784,
+        "FR": 0.5351,
+        "HR": 0.9565,
+        "HU": 0.2785,
+        "IS": 0.6,
+        "IT": 0.6369,
+        "LU": 0.25,
+        "LV": 0.4,
+        "NL": 0.48,
+        "NO": 0.7391,
+        "PL": 0.3,
+        "RO": 0.3395,
+        "SI": 0.6923,
+        "SK": 0.375
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.4545,
+       "q1": 0.2604,
+       "q3": 0.6437,
+       "mean": 0.4431,
+       "boot_ci": [
+        0.3256,
+        0.5833
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.9091,
+       "max_country": "EL",
+       "n": 217,
+       "by_country": {
+        "AT": 0.6505,
+        "BE": 0.1282,
+        "BG": 0.6875,
+        "CY": 0.2,
+        "CZ": 0.1,
+        "DE": 0.6928,
+        "DK": 0.5938,
+        "EE": 0.5,
+        "EL": 0.9091,
+        "ES": 0.6216,
+        "FR": 0.3908,
+        "HR": 0.0435,
+        "HU": 0.7089,
+        "IS": 0.2,
+        "IT": 0.3631,
+        "LU": 0.75,
+        "LV": 0.6,
+        "NL": 0.36,
+        "NO": 0.2609,
+        "PL": 0.7,
+        "RO": 0.6111,
+        "SI": 0.3077,
+        "SK": 0.5833
+       }
+      },
+      "OTH": {
+       "median": 0.0,
+       "q1": 0.0,
+       "q3": 0.0661,
+       "mean": 0.039,
+       "boot_ci": [
+        0.0,
+        0.0357
+       ],
+       "min": 0.0,
+       "min_country": "AT",
+       "max": 1.0,
+       "max_country": "PL",
+       "n": 217,
+       "by_country": {
+        "AT": 0.0,
+        "BE": 0.1795,
+        "BG": 0.05,
+        "CY": 0.0,
+        "CZ": 0.0,
+        "DE": 0.0102,
+        "DK": 0.1875,
+        "EE": 0.0,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.0741,
+        "HR": 0.0,
+        "HU": 0.0127,
+        "IS": 0.2,
+        "IT": 0.0,
+        "LU": 0.0,
+        "LV": 0.0,
+        "NL": 0.16,
+        "NO": 0.0,
+        "PL": 0.0,
+        "RO": 0.0494,
+        "SI": 0.0,
+        "SK": 0.0417
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    },
+    "share": {
+     "denominator": "share",
+     "n_country_years": 217,
+     "n_countries": 23,
+     "categories": {
+      "USU_IN": {
+       "median": 0.4615,
+       "q1": 0.34,
+       "q3": 0.675,
+       "mean": 0.5098,
+       "boot_ci": [
+        0.3772,
+        0.5973
+       ],
+       "min": 0.0,
+       "min_country": "PL",
+       "max": 1.0,
+       "max_country": "IS",
+       "n": 217,
+       "by_country": {
+        "AT": 0.3495,
+        "BE": 0.675,
+        "BG": 0.2625,
+        "CY": 0.8,
+        "CZ": 0.9,
+        "DE": 0.241,
+        "DK": 0.2188,
+        "EE": 0.5,
+        "EL": 0.0909,
+        "ES": 0.3756,
+        "FR": 0.5048,
+        "HR": 0.9167,
+        "HU": 0.2785,
+        "IS": 0.6,
+        "IT": 0.6369,
+        "LU": 0.25,
+        "LV": 0.4,
+        "NL": 0.4615,
+        "NO": 0.68,
+        "PL": 0.3,
+        "RO": 0.3374,
+        "SI": 0.6923,
+        "SK": 0.36
+       }
+      },
+      "OCC_MOB_JRNY": {
+       "median": 0.444,
+       "q1": 0.25,
+       "q3": 0.638,
+       "mean": 0.437,
+       "boot_ci": [
+        0.3077,
+        0.5714
+       ],
+       "min": 0.0,
+       "min_country": "CZ",
+       "max": 0.9091,
+       "max_country": "EL",
+       "n": 217,
+       "by_country": {
+        "AT": 0.6505,
+        "BE": 0.125,
+        "BG": 0.6875,
+        "CY": 0.2,
+        "CZ": 0.1,
+        "DE": 0.5623,
+        "DK": 0.5938,
+        "EE": 0.5,
+        "EL": 0.9091,
+        "ES": 0.6169,
+        "FR": 0.3687,
+        "HR": 0.0417,
+        "HU": 0.7089,
+        "IS": 0.2,
+        "IT": 0.3631,
+        "LU": 0.75,
+        "LV": 0.6,
+        "NL": 0.3462,
+        "NO": 0.24,
+        "PL": 0.7,
+        "RO": 0.6074,
+        "SI": 0.3077,
+        "SK": 0.56
+       }
+      },
+      "OTH": {
+       "median": 0.0,
+       "q1": 0.0,
+       "q3": 0.0659,
+       "mean": 0.0381,
+       "boot_ci": [
+        0.0,
+        0.0361
+       ],
+       "min": 0.0,
+       "min_country": "AT",
+       "max": 1.0,
+       "max_country": "PL",
+       "n": 217,
+       "by_country": {
+        "AT": 0.0,
+        "BE": 0.175,
+        "BG": 0.05,
+        "CY": 0.0,
+        "CZ": 0.0,
+        "DE": 0.0083,
+        "DK": 0.1875,
+        "EE": 0.0,
+        "EL": 0.0,
+        "ES": 0.0,
+        "FR": 0.0699,
+        "HR": 0.0,
+        "HU": 0.0127,
+        "IS": 0.2,
+        "IT": 0.0,
+        "LU": 0.0,
+        "LV": 0.0,
+        "NL": 0.1538,
+        "NO": 0.0,
+        "PL": 0.0,
+        "RO": 0.0491,
+        "SI": 0.0,
+        "SK": 0.04
+       }
+      }
+     },
+     "order_by_median": [
+      "USU_IN",
+      "OCC_MOB_JRNY",
+      "OTH"
+     ]
+    }
+   }
+  }
+ },
+ "table3_paired_diff": {
+  "2014": {
+   "n_pairs": 18,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "HR",
+    "HU",
+    "LU",
+    "LV",
+    "NL",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "by_cat": {
+    "USU_IN": {
+     "n": 18,
+     "median": -0.193,
+     "q1": -0.3652,
+     "q3": -0.1406,
+     "mean": -0.2637,
+     "n_pos": 0,
+     "n_neg": 18,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.3458,
+      -0.1429
+     ],
+     "wilcoxon": {
+      "n_nonzero": 18,
+      "W_plus": 0,
+      "z": -3.7236,
+      "p": 0.000196
+     },
+     "signflip_perm_mean": {
+      "obs": -0.2637,
+      "p": 5e-05
+     },
+     "signflip_perm_median": {
+      "obs": -0.193,
+      "p": 0.00195
+     },
+     "sign_test_p": 8e-06,
+     "per_country": {
+      "AT": -0.0066,
+      "BE": -0.0397,
+      "BG": -0.1453,
+      "CY": -0.4824,
+      "CZ": -0.1593,
+      "DK": -0.1406,
+      "EE": -0.2146,
+      "EL": -0.1615,
+      "ES": -0.5167,
+      "HR": -0.3652,
+      "HU": -0.4796,
+      "LU": -0.1375,
+      "LV": -0.3264,
+      "NL": -0.0671,
+      "PL": -0.7184,
+      "RO": -0.2948,
+      "SI": -0.3193,
+      "SK": -0.1714
+     }
+    },
+    "OCC_MOB_JRNY": {
+     "n": 18,
+     "median": 0.17,
+     "q1": 0.1386,
+     "q3": 0.3264,
+     "mean": 0.2073,
+     "n_pos": 17,
+     "n_neg": 1,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1398,
+      0.2963
+     ],
+     "wilcoxon": {
+      "n_nonzero": 18,
+      "W_plus": 158.0,
+      "z": 3.1574,
+      "p": 0.001592
+     },
+     "signflip_perm_mean": {
+      "obs": 0.2073,
+      "p": 0.00035
+     },
+     "signflip_perm_median": {
+      "obs": 0.17,
+      "p": 0.012849
+     },
+     "sign_test_p": 0.000145,
+     "per_country": {
+      "AT": 0.0073,
+      "BE": 0.107,
+      "BG": 0.141,
+      "CY": 0.4855,
+      "CZ": 0.1593,
+      "DK": 0.1406,
+      "EE": 0.2146,
+      "EL": 0.1618,
+      "ES": 0.5167,
+      "HR": 0.3855,
+      "HU": 0.4363,
+      "LU": 0.1386,
+      "LV": 0.3264,
+      "NL": 0.0819,
+      "PL": -0.2816,
+      "RO": 0.2662,
+      "SI": 0.2656,
+      "SK": 0.1781
+     }
+    },
+    "OTH": {
+     "n": 18,
+     "median": 0.0,
+     "q1": -0.0031,
+     "q3": 0.0043,
+     "mean": 0.0564,
+     "n_pos": 5,
+     "n_neg": 8,
+     "n_zero": 5,
+     "boot_ci": [
+      -0.0021,
+      0.0021
+     ],
+     "wilcoxon": {
+      "n_nonzero": 13,
+      "W_plus": 48.0,
+      "z": 0.1747,
+      "p": 0.861304
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0564,
+      "p": 0.440978
+     },
+     "signflip_perm_median": {
+      "obs": 0.0,
+      "p": 1.0
+     },
+     "sign_test_p": 0.581055,
+     "per_country": {
+      "AT": -0.0007,
+      "BE": -0.0674,
+      "BG": 0.0043,
+      "CY": -0.0031,
+      "CZ": 0.0,
+      "DK": 0.0,
+      "EE": 0.0,
+      "EL": -0.0003,
+      "ES": 0.0,
+      "HR": -0.0203,
+      "HU": 0.0433,
+      "LU": -0.0011,
+      "LV": 0.0,
+      "NL": -0.0148,
+      "PL": 1.0,
+      "RO": 0.0286,
+      "SI": 0.0537,
+      "SK": -0.0067
+     }
+    }
+   }
+  },
+  "2024": {
+   "n_pairs": 22,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "HU",
+    "IS",
+    "IT",
+    "LU",
+    "LV",
+    "NL",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "by_cat": {
+    "USU_IN": {
+     "n": 22,
+     "median": -0.311,
+     "q1": -0.4182,
+     "q3": -0.2037,
+     "mean": -0.2757,
+     "n_pos": 2,
+     "n_neg": 20,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.3827,
+      -0.2131
+     ],
+     "wilcoxon": {
+      "n_nonzero": 22,
+      "W_plus": 5.0,
+      "z": -3.9446,
+      "p": 8e-05
+     },
+     "signflip_perm_mean": {
+      "obs": -0.2757,
+      "p": 5e-05
+     },
+     "signflip_perm_median": {
+      "obs": -0.311,
+      "p": 0.0005
+     },
+     "sign_test_p": 0.000121,
+     "per_country": {
+      "AT": -0.2392,
+      "BE": -0.0898,
+      "BG": -0.3199,
+      "CY": 0.0424,
+      "CZ": -0.0502,
+      "DE": -0.3827,
+      "DK": -0.4182,
+      "EE": -0.2394,
+      "EL": -0.4932,
+      "ES": -0.4347,
+      "FR": -0.2037,
+      "HR": 0.0936,
+      "HU": -0.4596,
+      "IS": -0.2129,
+      "IT": -0.3124,
+      "LU": -0.3096,
+      "LV": -0.3674,
+      "NL": -0.2133,
+      "PL": -0.4341,
+      "RO": -0.3729,
+      "SI": -0.1545,
+      "SK": -0.4932
+     }
+    },
+    "OCC_MOB_JRNY": {
+     "n": 22,
+     "median": 0.2877,
+     "q1": 0.1581,
+     "q3": 0.3757,
+     "mean": 0.2536,
+     "n_pos": 19,
+     "n_neg": 3,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1945,
+      0.3612
+     ],
+     "wilcoxon": {
+      "n_nonzero": 22,
+      "W_plus": 245.0,
+      "z": 3.8472,
+      "p": 0.000119
+     },
+     "signflip_perm_mean": {
+      "obs": 0.2536,
+      "p": 5e-05
+     },
+     "signflip_perm_median": {
+      "obs": 0.2877,
+      "p": 0.0005
+     },
+     "sign_test_p": 0.000855,
+     "per_country": {
+      "AT": 0.2396,
+      "BE": -0.022,
+      "BG": 0.292,
+      "CY": -0.0386,
+      "CZ": 0.0502,
+      "DE": 0.3757,
+      "DK": 0.2834,
+      "EE": 0.2398,
+      "EL": 0.4932,
+      "ES": 0.4347,
+      "FR": 0.1996,
+      "HR": -0.0812,
+      "HU": 0.4606,
+      "IS": 0.0657,
+      "IT": 0.3124,
+      "LU": 0.3132,
+      "LV": 0.3674,
+      "NL": 0.1581,
+      "PL": 0.4341,
+      "RO": 0.3551,
+      "SI": 0.1896,
+      "SK": 0.4565
+     }
+    },
+    "OTH": {
+     "n": 22,
+     "median": 0.0,
+     "q1": -0.0004,
+     "q3": 0.0279,
+     "mean": 0.0221,
+     "n_pos": 9,
+     "n_neg": 7,
+     "n_zero": 6,
+     "boot_ci": [
+      -0.0002,
+      0.0177
+     ],
+     "wilcoxon": {
+      "n_nonzero": 16,
+      "W_plus": 102.0,
+      "z": 1.7581,
+      "p": 0.078731
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0221,
+      "p": 0.037598
+     },
+     "signflip_perm_median": {
+      "obs": 0.0,
+      "p": 1.0
+     },
+     "sign_test_p": 0.803619,
+     "per_country": {
+      "AT": -0.0004,
+      "BE": 0.1117,
+      "BG": 0.0279,
+      "CY": -0.0038,
+      "CZ": 0.0,
+      "DE": 0.007,
+      "DK": 0.1348,
+      "EE": -0.0004,
+      "EL": 0.0,
+      "ES": 0.0,
+      "FR": 0.004,
+      "HR": -0.0124,
+      "HU": -0.001,
+      "IS": 0.1472,
+      "IT": 0.0,
+      "LU": -0.0036,
+      "LV": 0.0,
+      "NL": 0.0551,
+      "PL": 0.0,
+      "RO": 0.0177,
+      "SI": -0.0351,
+      "SK": 0.0366
+     }
+    }
+   }
+  },
+  "pooled_non_b_country_mean": {
+   "n_country_years": 190,
+   "n_countries": 22,
+   "excluded_2020": true,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "HU",
+    "IS",
+    "IT",
+    "LU",
+    "LV",
+    "NL",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "country_means": {
+    "AT": 0.1115,
+    "BE": 0.0919,
+    "BG": 0.2348,
+    "CY": 0.2766,
+    "CZ": 0.0692,
+    "DE": 0.3306,
+    "DK": 0.206,
+    "EE": 0.2039,
+    "EL": 0.32,
+    "ES": 0.4703,
+    "FR": 0.2053,
+    "HR": 0.1234,
+    "HU": 0.4611,
+    "IS": -0.0823,
+    "IT": 0.3157,
+    "LU": 0.0898,
+    "LV": 0.3372,
+    "NL": 0.1092,
+    "PL": 0.3353,
+    "RO": 0.2673,
+    "SI": 0.1321,
+    "SK": 0.2241
+   },
+   "tests": {
+    "n": 22,
+    "median": 0.215,
+    "q1": 0.1115,
+    "q3": 0.32,
+    "mean": 0.2197,
+    "n_pos": 21,
+    "n_neg": 1,
+    "n_zero": 0,
+    "boot_ci": [
+     0.1234,
+     0.2962
+    ],
+    "wilcoxon": {
+     "n_nonzero": 22,
+     "W_plus": 251.0,
+     "z": 4.042,
+     "p": 5.3e-05
+    },
+    "signflip_perm_mean": {
+     "obs": 0.2197,
+     "p": 5e-05
+    },
+    "signflip_perm_median": {
+     "obs": 0.215,
+     "p": 0.0004
+    },
+    "sign_test_p": 1.1e-05,
+    "per_country": {
+     "AT": 0.1115,
+     "BE": 0.0919,
+     "BG": 0.2348,
+     "CY": 0.2766,
+     "CZ": 0.0692,
+     "DE": 0.3306,
+     "DK": 0.206,
+     "EE": 0.2039,
+     "EL": 0.32,
+     "ES": 0.4703,
+     "FR": 0.2053,
+     "HR": 0.1234,
+     "HU": 0.4611,
+     "IS": -0.0823,
+     "IT": 0.3157,
+     "LU": 0.0898,
+     "LV": 0.3372,
+     "NL": 0.1092,
+     "PL": 0.3353,
+     "RO": 0.2673,
+     "SI": 0.1321,
+     "SK": 0.2241
+    }
+   }
+  },
+  "fat_small_count_wilson": {
+   "2014": {
+    "AT": {
+     "mob_count": 6,
+     "total": 126,
+     "share": 0.0476,
+     "wilson_95": [
+      0.022,
+      0.1
+     ]
+    },
+    "BE": {
+     "mob_count": 13,
+     "total": 52,
+     "share": 0.25,
+     "wilson_95": [
+      0.1523,
+      0.3821
+     ]
+    },
+    "BG": {
+     "mob_count": 60,
+     "total": 117,
+     "share": 0.5128,
+     "wilson_95": [
+      0.4233,
+      0.6015
+     ]
+    },
+    "CY": {
+     "mob_count": 4,
+     "total": 5,
+     "share": 0.8,
+     "wilson_95": [
+      0.3755,
+      0.9638
+     ]
+    },
+    "CZ": {
+     "mob_count": 24,
+     "total": 118,
+     "share": 0.2034,
+     "wilson_95": [
+      0.1407,
+      0.2848
+     ]
+    },
+    "DK": {
+     "mob_count": 13,
+     "total": 38,
+     "share": 0.3421,
+     "wilson_95": [
+      0.2121,
+      0.5011
+     ]
+    },
+    "EE": {
+     "mob_count": 7,
+     "total": 16,
+     "share": 0.4375,
+     "wilson_95": [
+      0.231,
+      0.6682
+     ]
+    },
+    "EL": {
+     "mob_count": 16,
+     "total": 28,
+     "share": 0.5714,
+     "wilson_95": [
+      0.3907,
+      0.7349
+     ]
+    },
+    "ES": {
+     "mob_count": 186,
+     "total": 280,
+     "share": 0.6643,
+     "wilson_95": [
+      0.6071,
+      0.717
+     ]
+    },
+    "HR": {
+     "mob_count": 13,
+     "total": 26,
+     "share": 0.5,
+     "wilson_95": [
+      0.3206,
+      0.6794
+     ]
+    },
+    "HU": {
+     "mob_count": 56,
+     "total": 81,
+     "share": 0.6914,
+     "wilson_95": [
+      0.584,
+      0.7814
+     ]
+    },
+    "LU": {
+     "mob_count": 3,
+     "total": 10,
+     "share": 0.3,
+     "wilson_95": [
+      0.1078,
+      0.6032
+     ]
+    },
+    "LV": {
+     "mob_count": 27,
+     "total": 41,
+     "share": 0.6585,
+     "wilson_95": [
+      0.5055,
+      0.7844
+     ]
+    },
+    "NL": {
+     "mob_count": 13,
+     "total": 45,
+     "share": 0.2889,
+     "wilson_95": [
+      0.1773,
+      0.4337
+     ]
+    },
+    "NO": {
+     "mob_count": 1,
+     "total": 61,
+     "share": 0.0164,
+     "wilson_95": [
+      0.0029,
+      0.0872
+     ]
+    },
+    "PL": {
+     "mob_count": 0,
+     "total": 263,
+     "share": 0.0,
+     "wilson_95": [
+      0.0,
+      0.0144
+     ]
+    },
+    "RO": {
+     "mob_count": 144,
+     "total": 272,
+     "share": 0.5294,
+     "wilson_95": [
+      0.4701,
+      0.5879
+     ]
+    },
+    "SI": {
+     "mob_count": 10,
+     "total": 25,
+     "share": 0.4,
+     "wilson_95": [
+      0.234,
+      0.5926
+     ]
+    },
+    "SK": {
+     "mob_count": 11,
+     "total": 40,
+     "share": 0.275,
+     "wilson_95": [
+      0.1611,
+      0.4283
+     ]
+    }
+   },
+   "2024": {
+    "AT": {
+     "mob_count": 67,
+     "total": 103,
+     "share": 0.6505,
+     "wilson_95": [
+      0.5545,
+      0.7356
+     ]
+    },
+    "BE": {
+     "mob_count": 5,
+     "total": 40,
+     "share": 0.125,
+     "wilson_95": [
+      0.0546,
+      0.2611
+     ]
+    },
+    "BG": {
+     "mob_count": 55,
+     "total": 80,
+     "share": 0.6875,
+     "wilson_95": [
+      0.5793,
+      0.7785
+     ]
+    },
+    "CY": {
+     "mob_count": 1,
+     "total": 5,
+     "share": 0.2,
+     "wilson_95": [
+      0.0362,
+      0.6245
+     ]
+    },
+    "CZ": {
+     "mob_count": 7,
+     "total": 70,
+     "share": 0.1,
+     "wilson_95": [
+      0.0493,
+      0.1923
+     ]
+    },
+    "DE": {
+     "mob_count": 203,
+     "total": 361,
+     "share": 0.5623,
+     "wilson_95": [
+      0.5108,
+      0.6126
+     ]
+    },
+    "DK": {
+     "mob_count": 19,
+     "total": 32,
+     "share": 0.5938,
+     "wilson_95": [
+      0.4226,
+      0.7448
+     ]
+    },
+    "EE": {
+     "mob_count": 7,
+     "total": 14,
+     "share": 0.5,
+     "wilson_95": [
+      0.268,
+      0.732
+     ]
+    },
+    "EL": {
+     "mob_count": 50,
+     "total": 55,
+     "share": 0.9091,
+     "wilson_95": [
+      0.8042,
+      0.9605
+     ]
+    },
+    "ES": {
+     "mob_count": 248,
+     "total": 402,
+     "share": 0.6169,
+     "wilson_95": [
+      0.5685,
+      0.6631
+     ]
+    },
+    "FR": {
+     "mob_count": 306,
+     "total": 830,
+     "share": 0.3687,
+     "wilson_95": [
+      0.3365,
+      0.402
+     ]
+    },
+    "HR": {
+     "mob_count": 2,
+     "total": 48,
+     "share": 0.0417,
+     "wilson_95": [
+      0.0115,
+      0.1398
+     ]
+    },
+    "HU": {
+     "mob_count": 56,
+     "total": 79,
+     "share": 0.7089,
+     "wilson_95": [
+      0.6009,
+      0.7975
+     ]
+    },
+    "IS": {
+     "mob_count": 1,
+     "total": 5,
+     "share": 0.2,
+     "wilson_95": [
+      0.0362,
+      0.6245
+     ]
+    },
+    "IT": {
+     "mob_count": 175,
+     "total": 482,
+     "share": 0.3631,
+     "wilson_95": [
+      0.3214,
+      0.4069
+     ]
+    },
+    "LU": {
+     "mob_count": 3,
+     "total": 4,
+     "share": 0.75,
+     "wilson_95": [
+      0.3006,
+      0.9544
+     ]
+    },
+    "LV": {
+     "mob_count": 15,
+     "total": 25,
+     "share": 0.6,
+     "wilson_95": [
+      0.4074,
+      0.766
+     ]
+    },
+    "NL": {
+     "mob_count": 9,
+     "total": 26,
+     "share": 0.3462,
+     "wilson_95": [
+      0.1941,
+      0.5378
+     ]
+    },
+    "NO": {
+     "mob_count": 6,
+     "total": 25,
+     "share": 0.24,
+     "wilson_95": [
+      0.115,
+      0.4343
+     ]
+    },
+    "PL": {
+     "mob_count": 175,
+     "total": 250,
+     "share": 0.7,
+     "wilson_95": [
+      0.6405,
+      0.7534
+     ]
+    },
+    "RO": {
+     "mob_count": 99,
+     "total": 163,
+     "share": 0.6074,
+     "wilson_95": [
+      0.5307,
+      0.679
+     ]
+    },
+    "SI": {
+     "mob_count": 4,
+     "total": 13,
+     "share": 0.3077,
+     "wilson_95": [
+      0.1268,
+      0.5763
+     ]
+    },
+    "SK": {
+     "mob_count": 14,
+     "total": 25,
+     "share": 0.56,
+     "wilson_95": [
+      0.3707,
+      0.7333
+     ]
+    }
+   }
+  }
+ },
+ "table4_paired_change": {
+  "D_GE4": {
+   "by_cat": {
+    "USU_IN": {
+     "n": 19,
+     "median": -0.0057,
+     "q1": -0.0377,
+     "q3": 0.0176,
+     "mean": -0.0352,
+     "n_pos": 9,
+     "n_neg": 10,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0283,
+      0.0156
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 80.0,
+      "z": -0.6036,
+      "p": 0.546088
+     },
+     "signflip_perm_mean": {
+      "obs": -0.0352,
+      "p": 0.226839
+     },
+     "signflip_perm_median": {
+      "obs": -0.0057,
+      "p": 1.0
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": -0.3703,
+      "BE": 0.0132,
+      "BG": -0.0244,
+      "CY": 0.0752,
+      "CZ": -0.0057,
+      "DK": -0.1523,
+      "EE": -0.0377,
+      "EL": -0.006,
+      "ES": -0.0393,
+      "FR": 0.0248,
+      "HR": 0.0177,
+      "HU": 0.0115,
+      "LU": -0.2779,
+      "LV": 0.0995,
+      "NL": -0.0102,
+      "PL": 0.0156,
+      "RO": 0.0176,
+      "SI": 0.0075,
+      "SK": -0.0283
+     }
+    },
+    "OCC_MOB_JRNY": {
+     "n": 19,
+     "median": -0.0068,
+     "q1": -0.0156,
+     "q3": 0.0373,
+     "mean": 0.0314,
+     "n_pos": 9,
+     "n_neg": 10,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0136,
+      0.0299
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 105.0,
+      "z": 0.4024,
+      "p": 0.687374
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0314,
+      "p": 0.303435
+     },
+     "signflip_perm_median": {
+      "obs": -0.0068,
+      "p": 0.624469
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": 0.3705,
+      "BE": -0.0136,
+      "BG": 0.0237,
+      "CY": -0.0758,
+      "CZ": 0.0057,
+      "DK": 0.0996,
+      "EE": 0.0373,
+      "EL": 0.0063,
+      "ES": 0.0393,
+      "FR": -0.0312,
+      "HR": -0.0098,
+      "HU": -0.0068,
+      "LU": 0.2754,
+      "LV": -0.0995,
+      "NL": -0.0117,
+      "PL": -0.0156,
+      "RO": -0.0111,
+      "SI": -0.0163,
+      "SK": 0.0299
+     }
+    },
+    "OTH": {
+     "n": 19,
+     "median": 0.0,
+     "q1": -0.0003,
+     "q3": 0.0025,
+     "mean": 0.0038,
+     "n_pos": 9,
+     "n_neg": 6,
+     "n_zero": 4,
+     "boot_ci": [
+      -0.0002,
+      0.0007
+     ],
+     "wilcoxon": {
+      "n_nonzero": 15,
+      "W_plus": 78.0,
+      "z": 1.0223,
+      "p": 0.306624
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0038,
+      "p": 0.267387
+     },
+     "signflip_perm_median": {
+      "obs": 0.0,
+      "p": 1.0
+     },
+     "sign_test_p": 0.607239,
+     "per_country": {
+      "AT": -0.0002,
+      "BE": 0.0004,
+      "BG": 0.0007,
+      "CY": 0.0007,
+      "CZ": 0.0,
+      "DK": 0.0527,
+      "EE": 0.0004,
+      "EL": -0.0003,
+      "ES": 0.0,
+      "FR": 0.0064,
+      "HR": -0.0079,
+      "HU": -0.0048,
+      "LU": 0.0025,
+      "LV": 0.0,
+      "NL": 0.0219,
+      "PL": 0.0,
+      "RO": -0.0065,
+      "SI": 0.0088,
+      "SK": -0.0016
+     }
+    }
+   },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "HU",
+    "LU",
+    "LV",
+    "NL",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "n_countries": 19
+  },
+  "FAT": {
+   "by_cat": {
+    "USU_IN": {
+     "n": 19,
+     "median": -0.0605,
+     "q1": -0.3377,
+     "q3": 0.1034,
+     "mean": -0.0603,
+     "n_pos": 8,
+     "n_neg": 11,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.2445,
+      0.0585
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 71.0,
+      "z": -0.9658,
+      "p": 0.334138
+     },
+     "signflip_perm_mean": {
+      "obs": -0.0603,
+      "p": 0.40453
+     },
+     "signflip_perm_median": {
+      "obs": -0.0605,
+      "p": 0.294685
+     },
+     "sign_test_p": 0.647606,
+     "per_country": {
+      "AT": -0.6029,
+      "BE": -0.0369,
+      "BG": -0.199,
+      "CY": 0.6,
+      "CZ": 0.1034,
+      "DK": -0.4299,
+      "EE": -0.0625,
+      "EL": -0.3377,
+      "ES": 0.0427,
+      "HR": 0.4765,
+      "HU": 0.0316,
+      "LU": -0.45,
+      "LV": 0.0585,
+      "NL": -0.1564,
+      "NO": -0.2445,
+      "PL": 0.3,
+      "RO": -0.0605,
+      "SI": 0.1723,
+      "SK": -0.35
+     }
+    },
+    "OCC_MOB_JRNY": {
+     "n": 19,
+     "median": 0.0645,
+     "q1": -0.0923,
+     "q3": 0.3083,
+     "mean": 0.093,
+     "n_pos": 12,
+     "n_neg": 7,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0585,
+      0.2445
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 128.0,
+      "z": 1.328,
+      "p": 0.184181
+     },
+     "signflip_perm_mean": {
+      "obs": 0.093,
+      "p": 0.230038
+     },
+     "signflip_perm_median": {
+      "obs": 0.0645,
+      "p": 0.295335
+     },
+     "sign_test_p": 0.359283,
+     "per_country": {
+      "AT": 0.6029,
+      "BE": -0.1426,
+      "BG": 0.1747,
+      "CY": -0.6,
+      "CZ": -0.1034,
+      "DK": 0.2424,
+      "EE": 0.0625,
+      "EL": 0.3377,
+      "ES": -0.0427,
+      "HR": -0.4765,
+      "HU": 0.0175,
+      "LU": 0.45,
+      "LV": -0.0585,
+      "NL": 0.0645,
+      "NO": 0.2445,
+      "PL": 0.7,
+      "RO": 0.0778,
+      "SI": -0.0923,
+      "SK": 0.3083
+     }
+    },
+    "OTH": {
+     "n": 19,
+     "median": 0.0,
+     "q1": 0.0,
+     "q3": 0.0244,
+     "mean": -0.0327,
+     "n_pos": 5,
+     "n_neg": 4,
+     "n_zero": 10,
+     "boot_ci": [
+      0.0,
+      0.0
+     ],
+     "wilcoxon": {
+      "n_nonzero": 9,
+      "W_plus": 26.0,
+      "z": 0.4146,
+      "p": 0.678402
+     },
+     "signflip_perm_mean": {
+      "obs": -0.0327,
+      "p": 0.884006
+     },
+     "signflip_perm_median": {
+      "obs": 0.0,
+      "p": 1.0
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": 0.0,
+      "BE": 0.1795,
+      "BG": 0.0244,
+      "CY": 0.0,
+      "CZ": 0.0,
+      "DK": 0.1875,
+      "EE": 0.0,
+      "EL": 0.0,
+      "ES": 0.0,
+      "HR": 0.0,
+      "HU": -0.0491,
+      "LU": 0.0,
+      "LV": 0.0,
+      "NL": 0.0918,
+      "NO": 0.0,
+      "PL": -1.0,
+      "RO": -0.0173,
+      "SI": -0.08,
+      "SK": 0.0417
+     }
+    }
+   },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "HR",
+    "HU",
+    "LU",
+    "LV",
+    "NL",
+    "NO",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "n_countries": 19
+  }
+ },
+ "table5_trajectory": {
+  "years": {
+   "2014": {
+    "D_GE4": {
+     "n_valid": 20,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.7688,
+     "src_usu_q1": 0.6948,
+     "src_usu_q3": 0.8452,
+     "src_mob_median": 0.2136,
+     "src_mob_q1": 0.1345,
+     "src_mob_q3": 0.2816,
+     "src_oth_median": 0.0031,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0263,
+     "share_mob_median": 0.1865
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "FR"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.52,
+     "src_usu_q1": 0.3415,
+     "src_usu_q3": 0.725,
+     "src_mob_median": 0.4,
+     "src_mob_q1": 0.2708,
+     "src_mob_q3": 0.5714,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0617,
+     "share_mob_median": 0.4
+    }
+   },
+   "2015": {
+    "D_GE4": {
+     "n_valid": 20,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.7269,
+     "src_usu_q1": 0.6748,
+     "src_usu_q3": 0.8506,
+     "src_mob_median": 0.2148,
+     "src_mob_q1": 0.1474,
+     "src_mob_q3": 0.275,
+     "src_oth_median": 0.0074,
+     "src_oth_q1": 0.0003,
+     "src_oth_q3": 0.041,
+     "share_mob_median": 0.193
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 18,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "FR",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.5036,
+     "src_usu_q1": 0.3462,
+     "src_usu_q3": 0.7059,
+     "src_mob_median": 0.3964,
+     "src_mob_q1": 0.2903,
+     "src_mob_q3": 0.6538,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0421,
+     "share_mob_median": 0.3964
+    }
+   },
+   "2016": {
+    "D_GE4": {
+     "n_valid": 20,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.7344,
+     "src_usu_q1": 0.6997,
+     "src_usu_q3": 0.8507,
+     "src_mob_median": 0.2077,
+     "src_mob_q1": 0.1436,
+     "src_mob_q3": 0.2675,
+     "src_oth_median": 0.0061,
+     "src_oth_q1": 0.0002,
+     "src_oth_q3": 0.0336,
+     "share_mob_median": 0.1948
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "FR"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.4211,
+     "src_usu_q1": 0.3041,
+     "src_usu_q3": 0.6562,
+     "src_mob_median": 0.515,
+     "src_mob_q1": 0.2414,
+     "src_mob_q3": 0.6959,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0526,
+     "share_mob_median": 0.5085
+    }
+   },
+   "2017": {
+    "D_GE4": {
+     "n_valid": 21,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "DE",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 10,
+     "n_no_row": 0,
+     "n_flag_b": 3,
+     "flag_b_countries": [
+      "DE",
+      "FR",
+      "IT"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.7338,
+     "src_usu_q1": 0.6987,
+     "src_usu_q3": 0.8464,
+     "src_mob_median": 0.2282,
+     "src_mob_q1": 0.1492,
+     "src_mob_q3": 0.2675,
+     "src_oth_median": 0.0073,
+     "src_oth_q1": 0.0003,
+     "src_oth_q3": 0.0388,
+     "share_mob_median": 0.2015
+    },
+    "FAT": {
+     "n_valid": 20,
+     "n_main": 17,
+     "n_excluded_nsp_gt20": 3,
+     "excluded_nsp_gt20": [
+      "EE",
+      "HR",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 11,
+     "n_no_row": 0,
+     "n_flag_b": 3,
+     "flag_b_countries": [
+      "DE",
+      "FR",
+      "IT"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.4623,
+     "src_usu_q1": 0.3453,
+     "src_usu_q3": 0.6549,
+     "src_mob_median": 0.4477,
+     "src_mob_q1": 0.2663,
+     "src_mob_q3": 0.6065,
+     "src_oth_median": 0.0244,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0831,
+     "share_mob_median": 0.444
+    }
+   },
+   "2018": {
+    "D_GE4": {
+     "n_valid": 21,
+     "n_main": 20,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 10,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.7292,
+     "src_usu_q1": 0.6857,
+     "src_usu_q3": 0.8475,
+     "src_mob_median": 0.2283,
+     "src_mob_q1": 0.1339,
+     "src_mob_q3": 0.2911,
+     "src_oth_median": 0.006,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0324,
+     "share_mob_median": 0.2218
+    },
+    "FAT": {
+     "n_valid": 21,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "DE",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 10,
+     "n_no_row": 0,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.4865,
+     "src_usu_q1": 0.3678,
+     "src_usu_q3": 0.675,
+     "src_mob_median": 0.4185,
+     "src_mob_q1": 0.2619,
+     "src_mob_q3": 0.6092,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0833,
+     "share_mob_median": 0.3821
+    }
+   },
+   "2019": {
+    "D_GE4": {
+     "n_valid": 22,
+     "n_main": 20,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 8,
+     "n_no_row": 1,
+     "n_flag_b": 1,
+     "flag_b_countries": [
+      "ES"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.7348,
+     "src_usu_q1": 0.6869,
+     "src_usu_q3": 0.8418,
+     "src_mob_median": 0.2307,
+     "src_mob_q1": 0.1292,
+     "src_mob_q3": 0.2885,
+     "src_oth_median": 0.0055,
+     "src_oth_q1": 0.0004,
+     "src_oth_q3": 0.0318,
+     "share_mob_median": 0.2233
+    },
+    "FAT": {
+     "n_valid": 22,
+     "n_main": 19,
+     "n_excluded_nsp_gt20": 3,
+     "excluded_nsp_gt20": [
+      "DE",
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 8,
+     "n_no_row": 1,
+     "n_flag_b": 1,
+     "flag_b_countries": [
+      "ES"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.5,
+     "src_usu_q1": 0.3207,
+     "src_usu_q3": 0.75,
+     "src_mob_median": 0.4872,
+     "src_mob_q1": 0.25,
+     "src_mob_q3": 0.6552,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0897,
+     "share_mob_median": 0.4872
+    }
+   },
+   "2020": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 21,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 29,
+     "flag_b_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.7369,
+     "src_usu_q1": 0.6457,
+     "src_usu_q3": 0.8159,
+     "src_mob_median": 0.2317,
+     "src_mob_q1": 0.1482,
+     "src_mob_q3": 0.3484,
+     "src_oth_median": 0.0033,
+     "src_oth_q1": 0.0003,
+     "src_oth_q3": 0.028,
+     "share_mob_median": 0.2317
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 20,
+     "n_excluded_nsp_gt20": 3,
+     "excluded_nsp_gt20": [
+      "DE",
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 29,
+     "flag_b_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.4884,
+     "src_usu_q1": 0.3117,
+     "src_usu_q3": 0.6265,
+     "src_mob_median": 0.4762,
+     "src_mob_q1": 0.2664,
+     "src_mob_q3": 0.6883,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0585,
+     "share_mob_median": 0.4744
+    }
+   },
+   "2021": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 21,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.7359,
+     "src_usu_q1": 0.6527,
+     "src_usu_q3": 0.8412,
+     "src_mob_median": 0.2232,
+     "src_mob_q1": 0.139,
+     "src_mob_q3": 0.344,
+     "src_oth_median": 0.0056,
+     "src_oth_q1": 0.0003,
+     "src_oth_q3": 0.0349,
+     "share_mob_median": 0.2232
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 21,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.4309,
+     "src_usu_q1": 0.3362,
+     "src_usu_q3": 0.7321,
+     "src_mob_median": 0.5353,
+     "src_mob_q1": 0.2165,
+     "src_mob_q3": 0.6583,
+     "src_oth_median": 0.0085,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0798,
+     "share_mob_median": 0.5291
+    }
+   },
+   "2022": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 20,
+     "n_excluded_nsp_gt20": 3,
+     "excluded_nsp_gt20": [
+      "FR",
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 1,
+     "flag_b_countries": [
+      "FR"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.748,
+     "src_usu_q1": 0.6671,
+     "src_usu_q3": 0.8307,
+     "src_mob_median": 0.2203,
+     "src_mob_q1": 0.1344,
+     "src_mob_q3": 0.3126,
+     "src_oth_median": 0.0072,
+     "src_oth_q1": 0.0004,
+     "src_oth_q3": 0.0285,
+     "share_mob_median": 0.22
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 21,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "IT",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 1,
+     "flag_b_countries": [
+      "FR"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.4088,
+     "src_usu_q1": 0.3563,
+     "src_usu_q3": 0.6856,
+     "src_mob_median": 0.45,
+     "src_mob_q1": 0.2407,
+     "src_mob_q3": 0.6433,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0638,
+     "share_mob_median": 0.439
+    }
+   },
+   "2023": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 22,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 1,
+     "flag_b_countries": [
+      "NO"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.7385,
+     "src_usu_q1": 0.6462,
+     "src_usu_q3": 0.8159,
+     "src_mob_median": 0.2266,
+     "src_mob_q1": 0.1579,
+     "src_mob_q3": 0.2927,
+     "src_oth_median": 0.0041,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0363,
+     "share_mob_median": 0.2237
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 21,
+     "n_excluded_nsp_gt20": 2,
+     "excluded_nsp_gt20": [
+      "DE",
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 2,
+     "flag_b_countries": [
+      "EL",
+      "NO"
+     ],
+     "b_flag_single_out": true,
+     "src_usu_median": 0.4333,
+     "src_usu_q1": 0.3482,
+     "src_usu_q3": 0.7363,
+     "src_mob_median": 0.4545,
+     "src_mob_q1": 0.2183,
+     "src_mob_q3": 0.6214,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0688,
+     "share_mob_median": 0.4348
+    }
+   },
+   "2024": {
+    "D_GE4": {
+     "n_valid": 23,
+     "n_main": 22,
+     "n_excluded_nsp_gt20": 1,
+     "excluded_nsp_gt20": [
+      "NO"
+     ],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.7391,
+     "src_usu_q1": 0.6796,
+     "src_usu_q3": 0.8131,
+     "src_mob_median": 0.2356,
+     "src_mob_q1": 0.1343,
+     "src_mob_q3": 0.3104,
+     "src_oth_median": 0.0044,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.0351,
+     "share_mob_median": 0.2356
+    },
+    "FAT": {
+     "n_valid": 23,
+     "n_main": 23,
+     "n_excluded_nsp_gt20": 0,
+     "excluded_nsp_gt20": [],
+     "n_nonreporting_or_zero": 7,
+     "n_no_row": 1,
+     "n_flag_b": 0,
+     "flag_b_countries": [],
+     "b_flag_single_out": false,
+     "src_usu_median": 0.4,
+     "src_usu_q1": 0.2969,
+     "src_usu_q3": 0.6923,
+     "src_mob_median": 0.5833,
+     "src_mob_q1": 0.2609,
+     "src_mob_q3": 0.6875,
+     "src_oth_median": 0.0,
+     "src_oth_q1": 0.0,
+     "src_oth_q3": 0.05,
+     "share_mob_median": 0.56
+    }
+   }
+  },
+  "note": "2020 年 29 个国年带 b 旗标，单列不进合并趋势"
+ },
+ "table6_subgroups": {
+  "D_GE4": {
+   "nace": {
+    "A": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.1176,
+     "mob_q1": 0.0544,
+     "mob_q3": 0.3266,
+     "mob_min": 0.0,
+     "mob_max": 0.875,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "B": {
+     "n_valid": 23,
+     "n_main": 20,
+     "mob_median": 0.1757,
+     "mob_q1": 0.067,
+     "mob_q3": 0.2864,
+     "mob_min": 0.011,
+     "mob_max": 0.9375,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "C": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.0811,
+     "mob_q1": 0.0517,
+     "mob_q3": 0.1288,
+     "mob_min": 0.0193,
+     "mob_max": 0.2129,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "D": {
+     "n_valid": 22,
+     "n_main": 20,
+     "mob_median": 0.3639,
+     "mob_q1": 0.197,
+     "mob_q3": 0.5753,
+     "mob_min": 0.11,
+     "mob_max": 0.7111,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "E": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.4489,
+     "mob_q1": 0.2174,
+     "mob_q3": 0.5502,
+     "mob_min": 0.0614,
+     "mob_max": 0.9415,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "F": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.5549,
+     "mob_q1": 0.3047,
+     "mob_q3": 0.7217,
+     "mob_min": 0.0487,
+     "mob_max": 0.9672,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "G": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.1133,
+     "mob_q1": 0.0684,
+     "mob_q3": 0.1677,
+     "mob_min": 0.029,
+     "mob_max": 0.2571,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "H": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.4478,
+     "mob_q1": 0.1734,
+     "mob_q3": 0.5543,
+     "mob_min": 0.075,
+     "mob_max": 0.8457,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "I": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.0549,
+     "mob_q1": 0.0206,
+     "mob_q3": 0.1142,
+     "mob_min": 0.0,
+     "mob_max": 0.2788,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "J": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.4122,
+     "mob_q1": 0.3111,
+     "mob_q3": 0.5688,
+     "mob_min": 0.1111,
+     "mob_max": 0.8293,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "K": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.2982,
+     "mob_q1": 0.1367,
+     "mob_q3": 0.4401,
+     "mob_min": 0.0,
+     "mob_max": 0.6364,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "L": {
+     "n_valid": 22,
+     "n_main": 20,
+     "mob_median": 0.2581,
+     "mob_q1": 0.1591,
+     "mob_q3": 0.4983,
+     "mob_min": 0.0,
+     "mob_max": 0.7037,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "M": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.3168,
+     "mob_q1": 0.2045,
+     "mob_q3": 0.4785,
+     "mob_min": 0.1084,
+     "mob_max": 0.6667,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "N": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.3412,
+     "mob_q1": 0.1952,
+     "mob_q3": 0.4328,
+     "mob_min": 0.0546,
+     "mob_max": 0.9255,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "O": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.3322,
+     "mob_q1": 0.2043,
+     "mob_q3": 0.3833,
+     "mob_min": 0.0366,
+     "mob_max": 0.6003,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "P": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.104,
+     "mob_q1": 0.0679,
+     "mob_q3": 0.1422,
+     "mob_min": 0.0417,
+     "mob_max": 0.2791,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "Q": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.1289,
+     "mob_q1": 0.0863,
+     "mob_q3": 0.2703,
+     "mob_min": 0.0303,
+     "mob_max": 0.4022,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "R": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.1446,
+     "mob_q1": 0.1,
+     "mob_q3": 0.2145,
+     "mob_min": 0.0,
+     "mob_max": 0.4474,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "S": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.25,
+     "mob_q1": 0.1781,
+     "mob_q3": 0.3155,
+     "mob_min": 0.0,
+     "mob_max": 0.5714,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "T": {
+     "n_valid": 12,
+     "n_main": 10,
+     "mob_median": 0.0446,
+     "mob_q1": 0.0,
+     "mob_q3": 0.25,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "CY",
+      "CZ",
+      "DE",
+      "ES",
+      "FR",
+      "HR",
+      "IT",
+      "LU",
+      "NL"
+     ]
+    },
+    "U": {
+     "n_valid": 11,
+     "n_main": 11,
+     "mob_median": 0.0,
+     "mob_q1": 0.0,
+     "mob_q3": 0.25,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU"
+     ]
+    },
+    "UNK": {
+     "n_valid": 12,
+     "n_main": 8,
+     "mob_median": 0.1145,
+     "mob_q1": 0.0397,
+     "mob_q3": 0.2901,
+     "mob_min": 0.0,
+     "mob_max": 0.7273,
+     "countries": [
+      "AT",
+      "BE",
+      "CZ",
+      "HR",
+      "IS",
+      "IT",
+      "LU",
+      "RO"
+     ]
+    }
+   },
+   "sex": {
+    "M": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.3008,
+     "mob_q1": 0.1714,
+     "mob_q3": 0.3683,
+     "mob_min": 0.0562,
+     "mob_max": 0.5426,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "F": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.1115,
+     "mob_q1": 0.0654,
+     "mob_q3": 0.1683,
+     "mob_min": 0.0294,
+     "mob_max": 0.2576,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   },
+   "age": {
+    "Y_LT25": {
+     "n_valid": 23,
+     "n_main": 21,
+     "mob_median": 0.1855,
+     "mob_q1": 0.1157,
+     "mob_q3": 0.2747,
+     "mob_min": 0.0362,
+     "mob_max": 0.3977,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "Y25-54": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.2457,
+     "mob_q1": 0.1364,
+     "mob_q3": 0.3202,
+     "mob_min": 0.0517,
+     "mob_max": 0.4369,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "Y_GE55": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.2348,
+     "mob_q1": 0.1314,
+     "mob_q3": 0.2927,
+     "mob_min": 0.043,
+     "mob_max": 0.4653,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   }
+  },
+  "FAT": {
+   "nace": {
+    "A": {
+     "n_valid": 19,
+     "n_main": 18,
+     "mob_median": 0.2775,
+     "mob_q1": 0.0,
+     "mob_q3": 0.6226,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LV",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "B": {
+     "n_valid": 9,
+     "n_main": 9,
+     "mob_median": 0.0,
+     "mob_q1": 0.0,
+     "mob_q3": 0.5,
+     "mob_min": 0.0,
+     "mob_max": 0.5,
+     "countries": [
+      "AT",
+      "DE",
+      "ES",
+      "FR",
+      "HR",
+      "IT",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "C": {
+     "n_valid": 21,
+     "n_main": 21,
+     "mob_median": 0.3333,
+     "mob_q1": 0.0385,
+     "mob_q3": 0.3979,
+     "mob_min": 0.0,
+     "mob_max": 0.7778,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "D": {
+     "n_valid": 10,
+     "n_main": 10,
+     "mob_median": 0.2778,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "CZ",
+      "DE",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "IT",
+      "PL",
+      "RO"
+     ]
+    },
+    "E": {
+     "n_valid": 13,
+     "n_main": 13,
+     "mob_median": 0.5,
+     "mob_q1": 0.2917,
+     "mob_q3": 0.875,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "EL",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "LV",
+      "PL",
+      "RO"
+     ]
+    },
+    "F": {
+     "n_valid": 23,
+     "n_main": 23,
+     "mob_median": 0.5,
+     "mob_q1": 0.2222,
+     "mob_q3": 0.8333,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "G": {
+     "n_valid": 21,
+     "n_main": 20,
+     "mob_median": 0.4808,
+     "mob_q1": 0.125,
+     "mob_q3": 0.6681,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "H": {
+     "n_valid": 22,
+     "n_main": 22,
+     "mob_median": 0.75,
+     "mob_q1": 0.4286,
+     "mob_q3": 0.9167,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "I": {
+     "n_valid": 14,
+     "n_main": 14,
+     "mob_median": 0.125,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BG",
+      "CZ",
+      "DE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "NL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "J": {
+     "n_valid": 8,
+     "n_main": 8,
+     "mob_median": 0.6778,
+     "mob_q1": 0.1667,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "BG",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "PL"
+     ]
+    },
+    "K": {
+     "n_valid": 6,
+     "n_main": 6,
+     "mob_median": 0.1538,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "CZ",
+      "DE",
+      "FR",
+      "IT",
+      "PL"
+     ]
+    },
+    "L": {
+     "n_valid": 8,
+     "n_main": 8,
+     "mob_median": 0.25,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "CZ",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "LV",
+      "PL",
+      "RO"
+     ]
+    },
+    "M": {
+     "n_valid": 12,
+     "n_main": 12,
+     "mob_median": 0.6515,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "CZ",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "LV",
+      "PL",
+      "RO"
+     ]
+    },
+    "N": {
+     "n_valid": 16,
+     "n_main": 16,
+     "mob_median": 0.597,
+     "mob_q1": 0.4881,
+     "mob_q3": 0.975,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "O": {
+     "n_valid": 18,
+     "n_main": 18,
+     "mob_median": 0.5,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "P": {
+     "n_valid": 12,
+     "n_main": 11,
+     "mob_median": 0.3333,
+     "mob_q1": 0.0,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BG",
+      "DE",
+      "ES",
+      "HR",
+      "HU",
+      "IT",
+      "NL",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "Q": {
+     "n_valid": 12,
+     "n_main": 12,
+     "mob_median": 0.2636,
+     "mob_q1": 0.0,
+     "mob_q3": 0.9091,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "DE",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LU",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "R": {
+     "n_valid": 9,
+     "n_main": 9,
+     "mob_median": 0.4545,
+     "mob_q1": 0.0,
+     "mob_q3": 0.8,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "BE",
+      "CZ",
+      "DE",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "NO",
+      "RO"
+     ]
+    },
+    "S": {
+     "n_valid": 7,
+     "n_main": 7,
+     "mob_median": 0.5,
+     "mob_q1": 0.3333,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "DE",
+      "ES",
+      "FR",
+      "IT",
+      "PL",
+      "RO"
+     ]
+    },
+    "T": {
+     "n_valid": 3,
+     "n_main": 3,
+     "mob_median": 0.0,
+     "mob_q1": null,
+     "mob_q3": null,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "DE",
+      "ES",
+      "FR"
+     ]
+    },
+    "U": {
+     "n_valid": 0,
+     "n_main": 0,
+     "mob_median": null,
+     "mob_q1": null,
+     "mob_q3": null,
+     "mob_min": null,
+     "mob_max": null,
+     "countries": []
+    },
+    "UNK": {
+     "n_valid": 4,
+     "n_main": 4,
+     "mob_median": 0.375,
+     "mob_q1": 0.1667,
+     "mob_q3": 0.5,
+     "mob_min": 0.0833,
+     "mob_max": 0.5,
+     "countries": [
+      "DK",
+      "FR",
+      "IT",
+      "RO"
+     ]
+    }
+   },
+   "sex": {
+    "M": {
+     "n_valid": 23,
+     "n_main": 23,
+     "mob_median": 0.5455,
+     "mob_q1": 0.2,
+     "mob_q3": 0.7011,
+     "mob_min": 0.0465,
+     "mob_max": 0.9245,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "F": {
+     "n_valid": 18,
+     "n_main": 18,
+     "mob_median": 0.5,
+     "mob_q1": 0.2524,
+     "mob_q3": 0.6667,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LV",
+      "NO",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    }
+   },
+   "age": {
+    "Y_LT25": {
+     "n_valid": 18,
+     "n_main": 18,
+     "mob_median": 0.6458,
+     "mob_q1": 0.3913,
+     "mob_q3": 1.0,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "Y25-54": {
+     "n_valid": 23,
+     "n_main": 23,
+     "mob_median": 0.5,
+     "mob_q1": 0.2857,
+     "mob_q3": 0.7095,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "Y_GE55": {
+     "n_valid": 23,
+     "n_main": 22,
+     "mob_median": 0.5,
+     "mob_q1": 0.2727,
+     "mob_q3": 0.6493,
+     "mob_min": 0.0,
+     "mob_max": 1.0,
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   }
+  },
+  "thresholds": {
+   "nsp": 0.2,
+   "year": 2024,
+   "note": "亚组按该亚组自身 NSP 占 TOTAL 不高于 20% 筛选"
+  }
+ },
+ "table7_sensitivity": {
+  "s1_total_denominator": {
+   "2014": {
+    "composition": {
+     "D_GE4": {
+      "denominator": "share",
+      "n_country_years": 19,
+      "n_countries": 19,
+      "categories": {
+       "USU_IN": {
+        "median": 0.7255,
+        "q1": 0.6763,
+        "q3": 0.8385,
+        "mean": 0.7533,
+        "boot_ci": [
+         0.6807,
+         0.8353
+        ],
+        "min": 0.5886,
+        "min_country": "EL",
+        "max": 0.959,
+        "max_country": "AT",
+        "n": 19,
+        "by_country": {
+         "AT": 0.959,
+         "BE": 0.7469,
+         "BG": 0.6069,
+         "CY": 0.6807,
+         "CZ": 0.9559,
+         "DK": 0.6814,
+         "EE": 0.7769,
+         "EL": 0.5886,
+         "ES": 0.8467,
+         "FR": 0.5986,
+         "HR": 0.8353,
+         "HU": 0.7255,
+         "LU": 0.8338,
+         "LV": 0.6678,
+         "NL": 0.6763,
+         "PL": 0.7184,
+         "RO": 0.6817,
+         "SI": 0.8385,
+         "SK": 0.8938
+        }
+       },
+       "OCC_MOB_JRNY": {
+        "median": 0.1865,
+        "q1": 0.1342,
+        "q3": 0.2816,
+        "mean": 0.2071,
+        "boot_ci": [
+         0.1466,
+         0.2621
+        ],
+        "min": 0.0403,
+        "min_country": "AT",
+        "max": 0.4085,
+        "max_country": "EL",
+        "n": 19,
+        "by_country": {
+         "AT": 0.0403,
+         "BE": 0.1591,
+         "BG": 0.3718,
+         "CY": 0.3137,
+         "CZ": 0.0441,
+         "DK": 0.182,
+         "EE": 0.2228,
+         "EL": 0.4085,
+         "ES": 0.1466,
+         "FR": 0.1865,
+         "HR": 0.1329,
+         "HU": 0.2547,
+         "LU": 0.1607,
+         "LV": 0.3322,
+         "NL": 0.2053,
+         "PL": 0.2816,
+         "RO": 0.2621,
+         "SI": 0.1342,
+         "SK": 0.0966
+        }
+       },
+       "OTH": {
+        "median": 0.0031,
+        "q1": 0.0,
+        "q3": 0.0263,
+        "mean": 0.0176,
+        "boot_ci": [
+         0.0,
+         0.0214
+        ],
+        "min": 0.0,
+        "min_country": "CZ",
+        "max": 0.0798,
+        "max_country": "NL",
+        "n": 19,
+        "by_country": {
+         "AT": 0.0007,
+         "BE": 0.0655,
+         "BG": 0.0214,
+         "CY": 0.0031,
+         "CZ": 0.0,
+         "DK": 0.0,
+         "EE": 0.0,
+         "EL": 0.0003,
+         "ES": 0.0,
+         "FR": 0.0534,
+         "HR": 0.0201,
+         "HU": 0.0184,
+         "LU": 0.0011,
+         "LV": 0.0,
+         "NL": 0.0798,
+         "PL": 0.0,
+         "RO": 0.0374,
+         "SI": 0.0263,
+         "SK": 0.0067
+        }
+       }
+      },
+      "order_by_median": [
+       "USU_IN",
+       "OCC_MOB_JRNY",
+       "OTH"
+      ]
+     },
+     "FAT": {
+      "denominator": "share",
+      "n_country_years": 19,
+      "n_countries": 19,
+      "categories": {
+       "USU_IN": {
+        "median": 0.52,
+        "q1": 0.3415,
+        "q3": 0.7,
+        "mean": 0.5284,
+        "boot_ci": [
+         0.3971,
+         0.6731
+        ],
+        "min": 0.0,
+        "min_country": "PL",
+        "max": 0.9836,
+        "max_country": "NO",
+        "n": 19,
+        "by_country": {
+         "AT": 0.9524,
+         "BE": 0.6731,
+         "BG": 0.4615,
+         "CY": 0.2,
+         "CZ": 0.7966,
+         "DK": 0.6316,
+         "EE": 0.5625,
+         "EL": 0.4286,
+         "ES": 0.3357,
+         "HR": 0.4615,
+         "HU": 0.2469,
+         "LU": 0.7,
+         "LV": 0.3415,
+         "NL": 0.6222,
+         "NO": 0.9836,
+         "PL": 0.0,
+         "RO": 0.3971,
+         "SI": 0.52,
+         "SK": 0.725
+        }
+       },
+       "OCC_MOB_JRNY": {
+        "median": 0.4,
+        "q1": 0.25,
+        "q3": 0.5714,
+        "mean": 0.3941,
+        "boot_ci": [
+         0.275,
+         0.5294
+        ],
+        "min": 0.0,
+        "min_country": "PL",
+        "max": 0.8,
+        "max_country": "CY",
+        "n": 19,
+        "by_country": {
+         "AT": 0.0476,
+         "BE": 0.25,
+         "BG": 0.5128,
+         "CY": 0.8,
+         "CZ": 0.2034,
+         "DK": 0.3421,
+         "EE": 0.4375,
+         "EL": 0.5714,
+         "ES": 0.6643,
+         "HR": 0.5,
+         "HU": 0.6914,
+         "LU": 0.3,
+         "LV": 0.6585,
+         "NL": 0.2889,
+         "NO": 0.0164,
+         "PL": 0.0,
+         "RO": 0.5294,
+         "SI": 0.4,
+         "SK": 0.275
+        }
+       },
+       "OTH": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0617,
+        "mean": 0.0684,
+        "boot_ci": [
+         0.0,
+         0.0256
+        ],
+        "min": 0.0,
+        "min_country": "AT",
+        "max": 1.0,
+        "max_country": "PL",
+        "n": 19,
+        "by_country": {
+         "AT": 0.0,
+         "BE": 0.0,
+         "BG": 0.0256,
+         "CY": 0.0,
+         "CZ": 0.0,
+         "DK": 0.0,
+         "EE": 0.0,
+         "EL": 0.0,
+         "ES": 0.0,
+         "HR": 0.0,
+         "HU": 0.0617,
+         "LU": 0.0,
+         "LV": 0.0,
+         "NL": 0.0667,
+         "NO": 0.0,
+         "PL": 1.0,
+         "RO": 0.0662,
+         "SI": 0.08,
+         "SK": 0.0
+        }
+       }
+      },
+      "order_by_median": [
+       "USU_IN",
+       "OCC_MOB_JRNY",
+       "OTH"
+      ]
+     }
+    },
+    "paired_diff_share": {
+     "USU_IN": {
+      "n": 18,
+      "median": -0.1916,
+      "q1": -0.3738,
+      "q3": -0.1338,
+      "mean": -0.2588,
+      "n_pos": 0,
+      "n_neg": 18,
+      "n_zero": 0,
+      "boot_ci": [
+       -0.3501,
+       -0.1395
+      ],
+      "wilcoxon": {
+       "n_nonzero": 18,
+       "W_plus": 0,
+       "z": -3.7236,
+       "p": 0.000196
+      },
+      "signflip_perm_mean": {
+       "obs": -0.2588,
+       "p": 5e-05
+      },
+      "signflip_perm_median": {
+       "obs": -0.1916,
+       "p": 0.00295
+      },
+      "sign_test_p": 8e-06,
+      "per_country": {
+       "AT": -0.0066,
+       "BE": -0.0738,
+       "BG": -0.1453,
+       "CY": -0.4807,
+       "CZ": -0.1593,
+       "DK": -0.0498,
+       "EE": -0.2144,
+       "EL": -0.16,
+       "ES": -0.511,
+       "HR": -0.3738,
+       "HU": -0.4785,
+       "LU": -0.1338,
+       "LV": -0.3264,
+       "NL": -0.0541,
+       "PL": -0.7184,
+       "RO": -0.2846,
+       "SI": -0.3185,
+       "SK": -0.1688
+      }
+     },
+     "OCC_MOB_JRNY": {
+      "n": 18,
+      "median": 0.1707,
+      "q1": 0.1393,
+      "q3": 0.3264,
+      "mean": 0.2068,
+      "n_pos": 17,
+      "n_neg": 1,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1402,
+       0.2961
+      ],
+      "wilcoxon": {
+       "n_nonzero": 18,
+       "W_plus": 158.0,
+       "z": 3.1574,
+       "p": 0.001592
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2068,
+       "p": 0.0004
+      },
+      "signflip_perm_median": {
+       "obs": 0.1707,
+       "p": 0.013349
+      },
+      "sign_test_p": 0.000145,
+      "per_country": {
+       "AT": 0.0073,
+       "BE": 0.0909,
+       "BG": 0.141,
+       "CY": 0.4863,
+       "CZ": 0.1593,
+       "DK": 0.1601,
+       "EE": 0.2147,
+       "EL": 0.1629,
+       "ES": 0.5177,
+       "HR": 0.3671,
+       "HU": 0.4367,
+       "LU": 0.1393,
+       "LV": 0.3264,
+       "NL": 0.0836,
+       "PL": -0.2816,
+       "RO": 0.2673,
+       "SI": 0.2658,
+       "SK": 0.1784
+      }
+     },
+     "OTH": {
+      "n": 18,
+      "median": 0.0,
+      "q1": -0.0031,
+      "q3": 0.0043,
+      "mean": 0.0566,
+      "n_pos": 5,
+      "n_neg": 8,
+      "n_zero": 5,
+      "boot_ci": [
+       -0.0021,
+       0.0021
+      ],
+      "wilcoxon": {
+       "n_nonzero": 13,
+       "W_plus": 48.0,
+       "z": 0.1747,
+       "p": 0.861304
+      },
+      "signflip_perm_mean": {
+       "obs": 0.0566,
+       "p": 0.432378
+      },
+      "signflip_perm_median": {
+       "obs": 0.0,
+       "p": 1.0
+      },
+      "sign_test_p": 0.581055,
+      "per_country": {
+       "AT": -0.0007,
+       "BE": -0.0655,
+       "BG": 0.0043,
+       "CY": -0.0031,
+       "CZ": 0.0,
+       "DK": 0.0,
+       "EE": 0.0,
+       "EL": -0.0003,
+       "ES": 0.0,
+       "HR": -0.0201,
+       "HU": 0.0433,
+       "LU": -0.0011,
+       "LV": 0.0,
+       "NL": -0.0131,
+       "PL": 1.0,
+       "RO": 0.0288,
+       "SI": 0.0537,
+       "SK": -0.0067
+      }
+     }
+    }
+   },
+   "2024": {
+    "composition": {
+     "D_GE4": {
+      "denominator": "share",
+      "n_country_years": 22,
+      "n_countries": 22,
+      "categories": {
+       "USU_IN": {
+        "median": 0.7385,
+        "q1": 0.6239,
+        "q3": 0.8129,
+        "mean": 0.7316,
+        "boot_ci": [
+         0.6457,
+         0.7901
+        ],
+        "min": 0.5595,
+        "min_country": "LU",
+        "max": 0.9493,
+        "max_country": "IT",
+        "n": 22,
+        "by_country": {
+         "AT": 0.5887,
+         "BE": 0.7497,
+         "BG": 0.5824,
+         "CY": 0.7576,
+         "CZ": 0.9392,
+         "DE": 0.6298,
+         "DK": 0.6239,
+         "EE": 0.7392,
+         "EL": 0.5841,
+         "ES": 0.8083,
+         "FR": 0.5978,
+         "HR": 0.8469,
+         "HU": 0.7379,
+         "IS": 0.8129,
+         "IT": 0.9493,
+         "LU": 0.5595,
+         "LV": 0.7674,
+         "NL": 0.6675,
+         "PL": 0.7341,
+         "RO": 0.7057,
+         "SI": 0.8468,
+         "SK": 0.8669
+        }
+       },
+       "OCC_MOB_JRNY": {
+        "median": 0.2356,
+        "q1": 0.1343,
+        "q3": 0.2939,
+        "mean": 0.2289,
+        "boot_ci": [
+         0.1445,
+         0.2737
+        ],
+        "min": 0.0492,
+        "min_country": "CZ",
+        "max": 0.4367,
+        "max_country": "LU",
+        "n": 22,
+        "by_country": {
+         "AT": 0.4109,
+         "BE": 0.144,
+         "BG": 0.3955,
+         "CY": 0.2386,
+         "CZ": 0.0492,
+         "DE": 0.2939,
+         "DK": 0.3041,
+         "EE": 0.2601,
+         "EL": 0.4159,
+         "ES": 0.1857,
+         "FR": 0.1547,
+         "HR": 0.1224,
+         "HU": 0.2482,
+         "IS": 0.1343,
+         "IT": 0.0507,
+         "LU": 0.4367,
+         "LV": 0.2326,
+         "NL": 0.1944,
+         "PL": 0.2659,
+         "RO": 0.2536,
+         "SI": 0.1181,
+         "SK": 0.1266
+        }
+       },
+       "OTH": {
+        "median": 0.0044,
+        "q1": 0.0,
+        "q3": 0.0351,
+        "mean": 0.0208,
+        "boot_ci": [
+         0.0004,
+         0.0286
+        ],
+        "min": 0.0,
+        "min_country": "CZ",
+        "max": 0.101,
+        "max_country": "NL",
+        "n": 22,
+        "by_country": {
+         "AT": 0.0004,
+         "BE": 0.0649,
+         "BG": 0.0221,
+         "CY": 0.0038,
+         "CZ": 0.0,
+         "DE": 0.003,
+         "DK": 0.0516,
+         "EE": 0.0004,
+         "EL": 0.0,
+         "ES": 0.0,
+         "FR": 0.0567,
+         "HR": 0.0121,
+         "HU": 0.0137,
+         "IS": 0.0528,
+         "IT": 0.0,
+         "LU": 0.0036,
+         "LV": 0.0,
+         "NL": 0.101,
+         "PL": 0.0,
+         "RO": 0.0314,
+         "SI": 0.0351,
+         "SK": 0.005
+        }
+       }
+      },
+      "order_by_median": [
+       "USU_IN",
+       "OCC_MOB_JRNY",
+       "OTH"
+      ]
+     },
+     "FAT": {
+      "denominator": "share",
+      "n_country_years": 23,
+      "n_countries": 23,
+      "categories": {
+       "USU_IN": {
+        "median": 0.4,
+        "q1": 0.2785,
+        "q3": 0.675,
+        "mean": 0.4709,
+        "boot_ci": [
+         0.3374,
+         0.6369
+        ],
+        "min": 0.0909,
+        "min_country": "EL",
+        "max": 0.9167,
+        "max_country": "HR",
+        "n": 23,
+        "by_country": {
+         "AT": 0.3495,
+         "BE": 0.675,
+         "BG": 0.2625,
+         "CY": 0.8,
+         "CZ": 0.9,
+         "DE": 0.241,
+         "DK": 0.2188,
+         "EE": 0.5,
+         "EL": 0.0909,
+         "ES": 0.3756,
+         "FR": 0.5048,
+         "HR": 0.9167,
+         "HU": 0.2785,
+         "IS": 0.6,
+         "IT": 0.6369,
+         "LU": 0.25,
+         "LV": 0.4,
+         "NL": 0.4615,
+         "NO": 0.68,
+         "PL": 0.3,
+         "RO": 0.3374,
+         "SI": 0.6923,
+         "SK": 0.36
+        }
+       },
+       "OCC_MOB_JRNY": {
+        "median": 0.56,
+        "q1": 0.24,
+        "q3": 0.6505,
+        "mean": 0.4669,
+        "boot_ci": [
+         0.3077,
+         0.6074
+        ],
+        "min": 0.0417,
+        "min_country": "HR",
+        "max": 0.9091,
+        "max_country": "EL",
+        "n": 23,
+        "by_country": {
+         "AT": 0.6505,
+         "BE": 0.125,
+         "BG": 0.6875,
+         "CY": 0.2,
+         "CZ": 0.1,
+         "DE": 0.5623,
+         "DK": 0.5938,
+         "EE": 0.5,
+         "EL": 0.9091,
+         "ES": 0.6169,
+         "FR": 0.3687,
+         "HR": 0.0417,
+         "HU": 0.7089,
+         "IS": 0.2,
+         "IT": 0.3631,
+         "LU": 0.75,
+         "LV": 0.6,
+         "NL": 0.3462,
+         "NO": 0.24,
+         "PL": 0.7,
+         "RO": 0.6074,
+         "SI": 0.3077,
+         "SK": 0.56
+        }
+       },
+       "OTH": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.05,
+        "mean": 0.0411,
+        "boot_ci": [
+         0.0,
+         0.0491
+        ],
+        "min": 0.0,
+        "min_country": "AT",
+        "max": 0.2,
+        "max_country": "IS",
+        "n": 23,
+        "by_country": {
+         "AT": 0.0,
+         "BE": 0.175,
+         "BG": 0.05,
+         "CY": 0.0,
+         "CZ": 0.0,
+         "DE": 0.0083,
+         "DK": 0.1875,
+         "EE": 0.0,
+         "EL": 0.0,
+         "ES": 0.0,
+         "FR": 0.0699,
+         "HR": 0.0,
+         "HU": 0.0127,
+         "IS": 0.2,
+         "IT": 0.0,
+         "LU": 0.0,
+         "LV": 0.0,
+         "NL": 0.1538,
+         "NO": 0.0,
+         "PL": 0.0,
+         "RO": 0.0491,
+         "SI": 0.0,
+         "SK": 0.04
+        }
+       }
+      },
+      "order_by_median": [
+       "OCC_MOB_JRNY",
+       "USU_IN",
+       "OTH"
+      ]
+     }
+    },
+    "paired_diff_share": {
+     "USU_IN": {
+      "n": 22,
+      "median": -0.311,
+      "q1": -0.4052,
+      "q3": -0.1545,
+      "mean": -0.2702,
+      "n_pos": 2,
+      "n_neg": 20,
+      "n_zero": 0,
+      "boot_ci": [
+       -0.3786,
+       -0.206
+      ],
+      "wilcoxon": {
+       "n_nonzero": 22,
+       "W_plus": 5.0,
+       "z": -3.9446,
+       "p": 8e-05
+      },
+      "signflip_perm_mean": {
+       "obs": -0.2702,
+       "p": 5e-05
+      },
+      "signflip_perm_median": {
+       "obs": -0.311,
+       "p": 0.00055
+      },
+      "sign_test_p": 0.000121,
+      "per_country": {
+       "AT": -0.2392,
+       "BE": -0.0747,
+       "BG": -0.3199,
+       "CY": 0.0424,
+       "CZ": -0.0392,
+       "DE": -0.3888,
+       "DK": -0.4052,
+       "EE": -0.2392,
+       "EL": -0.4932,
+       "ES": -0.4327,
+       "FR": -0.093,
+       "HR": 0.0698,
+       "HU": -0.4594,
+       "IS": -0.2129,
+       "IT": -0.3124,
+       "LU": -0.3095,
+       "LV": -0.3674,
+       "NL": -0.206,
+       "PL": -0.4341,
+       "RO": -0.3683,
+       "SI": -0.1545,
+       "SK": -0.5069
+      }
+     },
+     "OCC_MOB_JRNY": {
+      "n": 22,
+      "median": 0.2791,
+      "q1": 0.1518,
+      "q3": 0.3674,
+      "mean": 0.2483,
+      "n_pos": 19,
+      "n_neg": 3,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1896,
+       0.3407
+      ],
+      "wilcoxon": {
+       "n_nonzero": 22,
+       "W_plus": 245.0,
+       "z": 3.8472,
+       "p": 0.000119
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2483,
+       "p": 5e-05
+      },
+      "signflip_perm_median": {
+       "obs": 0.2791,
+       "p": 0.00055
+      },
+      "sign_test_p": 0.000855,
+      "per_country": {
+       "AT": 0.2396,
+       "BE": -0.019,
+       "BG": 0.292,
+       "CY": -0.0386,
+       "CZ": 0.0508,
+       "DE": 0.2684,
+       "DK": 0.2897,
+       "EE": 0.2399,
+       "EL": 0.4932,
+       "ES": 0.4312,
+       "FR": 0.214,
+       "HR": -0.0807,
+       "HU": 0.4606,
+       "IS": 0.0657,
+       "IT": 0.3124,
+       "LU": 0.3133,
+       "LV": 0.3674,
+       "NL": 0.1518,
+       "PL": 0.4341,
+       "RO": 0.3538,
+       "SI": 0.1896,
+       "SK": 0.4334
+      }
+     },
+     "OTH": {
+      "n": 22,
+      "median": 0.0,
+      "q1": -0.0004,
+      "q3": 0.0279,
+      "mean": 0.0222,
+      "n_pos": 9,
+      "n_neg": 7,
+      "n_zero": 6,
+      "boot_ci": [
+       -0.0004,
+       0.0177
+      ],
+      "wilcoxon": {
+       "n_nonzero": 16,
+       "W_plus": 102.0,
+       "z": 1.7581,
+       "p": 0.078731
+      },
+      "signflip_perm_mean": {
+       "obs": 0.0222,
+       "p": 0.031648
+      },
+      "signflip_perm_median": {
+       "obs": 0.0,
+       "p": 1.0
+      },
+      "sign_test_p": 0.803619,
+      "per_country": {
+       "AT": -0.0004,
+       "BE": 0.1101,
+       "BG": 0.0279,
+       "CY": -0.0038,
+       "CZ": 0.0,
+       "DE": 0.0053,
+       "DK": 0.1359,
+       "EE": -0.0004,
+       "EL": 0.0,
+       "ES": 0.0,
+       "FR": 0.0132,
+       "HR": -0.0121,
+       "HU": -0.001,
+       "IS": 0.1472,
+       "IT": 0.0,
+       "LU": -0.0036,
+       "LV": 0.0,
+       "NL": 0.0529,
+       "PL": 0.0,
+       "RO": 0.0177,
+       "SI": -0.0351,
+       "SK": 0.035
+      }
+     }
+    }
+   },
+   "change_D_GE4_share": {
+    "USU_IN": {
+     "n": 19,
+     "median": -0.0044,
+     "q1": -0.0377,
+     "q3": 0.0125,
+     "mean": -0.032,
+     "n_pos": 8,
+     "n_neg": 11,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0269,
+      0.0116
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 70.0,
+      "z": -1.0061,
+      "p": 0.314389
+     },
+     "signflip_perm_mean": {
+      "obs": -0.032,
+      "p": 0.290385
+     },
+     "signflip_perm_median": {
+      "obs": -0.0044,
+      "p": 0.630018
+     },
+     "sign_test_p": 0.647606,
+     "per_country": {
+      "AT": -0.3703,
+      "BE": 0.0029,
+      "BG": -0.0244,
+      "CY": 0.0769,
+      "CZ": -0.0167,
+      "DK": -0.0574,
+      "EE": -0.0377,
+      "EL": -0.0044,
+      "ES": -0.0384,
+      "FR": -0.0008,
+      "HR": 0.0116,
+      "HU": 0.0125,
+      "LU": -0.2742,
+      "LV": 0.0995,
+      "NL": -0.0088,
+      "PL": 0.0156,
+      "RO": 0.0241,
+      "SI": 0.0083,
+      "SK": -0.0269
+     }
+    },
+    "OCC_MOB_JRNY": {
+     "n": 19,
+     "median": -0.0065,
+     "q1": -0.0156,
+     "q3": 0.0373,
+     "mean": 0.0327,
+     "n_pos": 9,
+     "n_neg": 10,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0151,
+      0.03
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 106.0,
+      "z": 0.4427,
+      "p": 0.658009
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0327,
+      "p": 0.273936
+     },
+     "signflip_perm_median": {
+      "obs": -0.0065,
+      "p": 0.813359
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": 0.3705,
+      "BE": -0.0151,
+      "BG": 0.0237,
+      "CY": -0.0751,
+      "CZ": 0.0051,
+      "DK": 0.1221,
+      "EE": 0.0373,
+      "EL": 0.0074,
+      "ES": 0.0392,
+      "FR": -0.0318,
+      "HR": -0.0105,
+      "HU": -0.0065,
+      "LU": 0.2761,
+      "LV": -0.0995,
+      "NL": -0.011,
+      "PL": -0.0156,
+      "RO": -0.0085,
+      "SI": -0.0161,
+      "SK": 0.03
+     }
+    },
+    "OTH": {
+     "n": 19,
+     "median": 0.0,
+     "q1": -0.0005,
+     "q3": 0.0025,
+     "mean": 0.0036,
+     "n_pos": 8,
+     "n_neg": 7,
+     "n_zero": 4,
+     "boot_ci": [
+      -0.0003,
+      0.0007
+     ],
+     "wilcoxon": {
+      "n_nonzero": 15,
+      "W_plus": 73.0,
+      "z": 0.7384,
+      "p": 0.460302
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0036,
+      "p": 0.312434
+     },
+     "signflip_perm_median": {
+      "obs": 0.0,
+      "p": 1.0
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": -0.0002,
+      "BE": -0.0005,
+      "BG": 0.0007,
+      "CY": 0.0007,
+      "CZ": 0.0,
+      "DK": 0.0516,
+      "EE": 0.0004,
+      "EL": -0.0003,
+      "ES": 0.0,
+      "FR": 0.0033,
+      "HR": -0.0079,
+      "HU": -0.0047,
+      "LU": 0.0025,
+      "LV": 0.0,
+      "NL": 0.0212,
+      "PL": 0.0,
+      "RO": -0.006,
+      "SI": 0.0088,
+      "SK": -0.0016
+     }
+    },
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FR",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ]
+   },
+   "change_FAT_share": {
+    "USU_IN": {
+     "n": 19,
+     "median": -0.0596,
+     "q1": -0.3377,
+     "q3": 0.1034,
+     "mean": -0.0627,
+     "n_pos": 9,
+     "n_neg": 10,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.3036,
+      0.0585
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 72.0,
+      "z": -0.9256,
+      "p": 0.354669
+     },
+     "signflip_perm_mean": {
+      "obs": -0.0627,
+      "p": 0.40053
+     },
+     "signflip_perm_median": {
+      "obs": -0.0596,
+      "p": 0.309185
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": -0.6029,
+      "BE": 0.0019,
+      "BG": -0.199,
+      "CY": 0.6,
+      "CZ": 0.1034,
+      "DK": -0.4128,
+      "EE": -0.0625,
+      "EL": -0.3377,
+      "ES": 0.0399,
+      "HR": 0.4551,
+      "HU": 0.0316,
+      "LU": -0.45,
+      "LV": 0.0585,
+      "NL": -0.1607,
+      "NO": -0.3036,
+      "PL": 0.3,
+      "RO": -0.0596,
+      "SI": 0.1723,
+      "SK": -0.365
+     }
+    },
+    "OCC_MOB_JRNY": {
+     "n": 19,
+     "median": 0.0625,
+     "q1": -0.0923,
+     "q3": 0.285,
+     "mean": 0.0924,
+     "n_pos": 12,
+     "n_neg": 7,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0585,
+      0.2516
+     ],
+     "wilcoxon": {
+      "n_nonzero": 19,
+      "W_plus": 127.0,
+      "z": 1.2877,
+      "p": 0.197833
+     },
+     "signflip_perm_mean": {
+      "obs": 0.0924,
+      "p": 0.228389
+     },
+     "signflip_perm_median": {
+      "obs": 0.0625,
+      "p": 0.302485
+     },
+     "sign_test_p": 0.359283,
+     "per_country": {
+      "AT": 0.6029,
+      "BE": -0.125,
+      "BG": 0.1747,
+      "CY": -0.6,
+      "CZ": -0.1034,
+      "DK": 0.2516,
+      "EE": 0.0625,
+      "EL": 0.3377,
+      "ES": -0.0474,
+      "HR": -0.4583,
+      "HU": 0.0175,
+      "LU": 0.45,
+      "LV": -0.0585,
+      "NL": 0.0573,
+      "NO": 0.2236,
+      "PL": 0.7,
+      "RO": 0.078,
+      "SI": -0.0923,
+      "SK": 0.285
+     }
+    },
+    "OTH": {
+     "n": 19,
+     "median": 0.0,
+     "q1": 0.0,
+     "q3": 0.0244,
+     "mean": -0.0333,
+     "n_pos": 5,
+     "n_neg": 4,
+     "n_zero": 10,
+     "boot_ci": [
+      0.0,
+      0.0
+     ],
+     "wilcoxon": {
+      "n_nonzero": 9,
+      "W_plus": 26.0,
+      "z": 0.4146,
+      "p": 0.678402
+     },
+     "signflip_perm_mean": {
+      "obs": -0.0333,
+      "p": 0.879606
+     },
+     "signflip_perm_median": {
+      "obs": 0.0,
+      "p": 1.0
+     },
+     "sign_test_p": 1.0,
+     "per_country": {
+      "AT": 0.0,
+      "BE": 0.175,
+      "BG": 0.0244,
+      "CY": 0.0,
+      "CZ": 0.0,
+      "DK": 0.1875,
+      "EE": 0.0,
+      "EL": 0.0,
+      "ES": 0.0,
+      "HR": 0.0,
+      "HU": -0.0491,
+      "LU": 0.0,
+      "LV": 0.0,
+      "NL": 0.0872,
+      "NO": 0.0,
+      "PL": -1.0,
+      "RO": -0.0171,
+      "SI": -0.08,
+      "SK": 0.04
+     }
+    },
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ]
+   }
+  },
+  "s2_nsp_thresholds": {
+   "nsp10": {
+    "2014": {
+     "D_GE4": {
+      "n_main": 17,
+      "mob_median": 0.2136,
+      "mob_q1": 0.1344,
+      "mob_q3": 0.298,
+      "usu_median": 0.7688,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "FAT": {
+      "n_main": 19,
+      "mob_median": 0.4,
+      "mob_q1": 0.2708,
+      "mob_q3": 0.5714,
+      "usu_median": 0.52,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "NO",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "paired_diff_mob": {
+      "n": 17,
+      "median": 0.1781,
+      "q1": 0.1228,
+      "q3": 0.3559,
+      "mean": 0.2112,
+      "n_pos": 16,
+      "n_neg": 1,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1386,
+       0.3264
+      ],
+      "wilcoxon": {
+       "n_nonzero": 17,
+       "W_plus": 141.0,
+       "z": 3.0533,
+       "p": 0.002263
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2112,
+       "p": 0.001
+      },
+      "signflip_perm_median": {
+       "obs": 0.1781,
+       "p": 0.021399
+      },
+      "sign_test_p": 0.000275,
+      "per_country": {
+       "AT": 0.0073,
+       "BE": 0.107,
+       "BG": 0.141,
+       "CY": 0.4855,
+       "CZ": 0.1593,
+       "EE": 0.2146,
+       "EL": 0.1618,
+       "ES": 0.5167,
+       "HR": 0.3855,
+       "HU": 0.4363,
+       "LU": 0.1386,
+       "LV": 0.3264,
+       "NL": 0.0819,
+       "PL": -0.2816,
+       "RO": 0.2662,
+       "SI": 0.2656,
+       "SK": 0.1781
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "2024": {
+     "D_GE4": {
+      "n_main": 21,
+      "mob_median": 0.2386,
+      "mob_q1": 0.1306,
+      "mob_q3": 0.3138,
+      "usu_median": 0.7394,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DE",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "IS",
+       "IT",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "FAT": {
+      "n_main": 22,
+      "mob_median": 0.5417,
+      "mob_q1": 0.2609,
+      "mob_q3": 0.6505,
+      "usu_median": 0.44,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "FR",
+       "HR",
+       "HU",
+       "IS",
+       "IT",
+       "LU",
+       "LV",
+       "NL",
+       "NO",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "paired_diff_mob": {
+      "n": 20,
+      "median": 0.2877,
+      "q1": 0.1119,
+      "q3": 0.4007,
+      "mean": 0.2502,
+      "n_pos": 17,
+      "n_neg": 3,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1739,
+       0.3612
+      ],
+      "wilcoxon": {
+       "n_nonzero": 20,
+       "W_plus": 202.0,
+       "z": 3.6213,
+       "p": 0.000293
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2502,
+       "p": 0.0001
+      },
+      "signflip_perm_median": {
+       "obs": 0.2877,
+       "p": 0.001
+      },
+      "sign_test_p": 0.002577,
+      "per_country": {
+       "AT": 0.2396,
+       "BE": -0.022,
+       "BG": 0.292,
+       "CY": -0.0386,
+       "CZ": 0.0502,
+       "DK": 0.2834,
+       "EE": 0.2398,
+       "EL": 0.4932,
+       "ES": 0.4347,
+       "HR": -0.0812,
+       "HU": 0.4606,
+       "IS": 0.0657,
+       "IT": 0.3124,
+       "LU": 0.3132,
+       "LV": 0.3674,
+       "NL": 0.1581,
+       "PL": 0.4341,
+       "RO": 0.3551,
+       "SI": 0.1896,
+       "SK": 0.4565
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   },
+   "nsp05": {
+    "2014": {
+     "D_GE4": {
+      "n_main": 17,
+      "mob_median": 0.2136,
+      "mob_q1": 0.1344,
+      "mob_q3": 0.298,
+      "usu_median": 0.7688,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "FAT": {
+      "n_main": 18,
+      "mob_median": 0.4188,
+      "mob_q1": 0.275,
+      "mob_q3": 0.5714,
+      "usu_median": 0.5,
+      "countries": [
+       "AT",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "NO",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "paired_diff_mob": {
+      "n": 16,
+      "median": 0.1964,
+      "q1": 0.1398,
+      "q3": 0.3559,
+      "mean": 0.2177,
+      "n_pos": 15,
+      "n_neg": 1,
+      "n_zero": 0,
+      "boot_ci": [
+       0.141,
+       0.3264
+      ],
+      "wilcoxon": {
+       "n_nonzero": 16,
+       "W_plus": 125.0,
+       "z": 2.9474,
+       "p": 0.003205
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2177,
+       "p": 0.0007
+      },
+      "signflip_perm_median": {
+       "obs": 0.1964,
+       "p": 0.022749
+      },
+      "sign_test_p": 0.000519,
+      "per_country": {
+       "AT": 0.0073,
+       "BG": 0.141,
+       "CY": 0.4855,
+       "CZ": 0.1593,
+       "EE": 0.2146,
+       "EL": 0.1618,
+       "ES": 0.5167,
+       "HR": 0.3855,
+       "HU": 0.4363,
+       "LU": 0.1386,
+       "LV": 0.3264,
+       "NL": 0.0819,
+       "PL": -0.2816,
+       "RO": 0.2662,
+       "SI": 0.2656,
+       "SK": 0.1781
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BG",
+      "CY",
+      "CZ",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "2024": {
+     "D_GE4": {
+      "n_main": 20,
+      "mob_median": 0.2356,
+      "mob_q1": 0.1306,
+      "mob_q3": 0.2882,
+      "usu_median": 0.7485,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "IS",
+       "IT",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "FAT": {
+      "n_main": 20,
+      "mob_median": 0.5885,
+      "mob_q1": 0.2538,
+      "mob_q3": 0.669,
+      "usu_median": 0.3892,
+      "countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "IS",
+       "IT",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "paired_diff_mob": {
+      "n": 20,
+      "median": 0.2877,
+      "q1": 0.1119,
+      "q3": 0.4007,
+      "mean": 0.2502,
+      "n_pos": 17,
+      "n_neg": 3,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1739,
+       0.3674
+      ],
+      "wilcoxon": {
+       "n_nonzero": 20,
+       "W_plus": 202.0,
+       "z": 3.6213,
+       "p": 0.000293
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2502,
+       "p": 0.0001
+      },
+      "signflip_perm_median": {
+       "obs": 0.2877,
+       "p": 0.00115
+      },
+      "sign_test_p": 0.002577,
+      "per_country": {
+       "AT": 0.2396,
+       "BE": -0.022,
+       "BG": 0.292,
+       "CY": -0.0386,
+       "CZ": 0.0502,
+       "DK": 0.2834,
+       "EE": 0.2398,
+       "EL": 0.4932,
+       "ES": 0.4347,
+       "HR": -0.0812,
+       "HU": 0.4606,
+       "IS": 0.0657,
+       "IT": 0.3124,
+       "LU": 0.3132,
+       "LV": 0.3674,
+       "NL": 0.1581,
+       "PL": 0.4341,
+       "RO": 0.3551,
+       "SI": 0.1896,
+       "SK": 0.4565
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   }
+  },
+  "s3_fat_count_thresholds": {
+   "main_fat_ge20": {
+    "2014": {
+     "n_fat": 16,
+     "fat_mob_median": 0.3757,
+     "fat_mob_q1": 0.2371,
+     "fat_mob_q3": 0.5524,
+     "fat_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "paired_diff_mob": {
+      "n": 15,
+      "median": 0.1618,
+      "q1": 0.107,
+      "q3": 0.3264,
+      "mean": 0.1928,
+      "n_pos": 14,
+      "n_neg": 1,
+      "n_zero": 0,
+      "boot_ci": [
+       0.107,
+       0.3264
+      ],
+      "wilcoxon": {
+       "n_nonzero": 15,
+       "W_plus": 109.0,
+       "z": 2.783,
+       "p": 0.005386
+      },
+      "signflip_perm_mean": {
+       "obs": 0.1928,
+       "p": 0.0017
+      },
+      "signflip_perm_median": {
+       "obs": 0.1618,
+       "p": 0.040248
+      },
+      "sign_test_p": 0.000977,
+      "per_country": {
+       "AT": 0.0073,
+       "BE": 0.107,
+       "BG": 0.141,
+       "CZ": 0.1593,
+       "DK": 0.1406,
+       "EL": 0.1618,
+       "ES": 0.5167,
+       "HR": 0.3855,
+       "HU": 0.4363,
+       "LV": 0.3264,
+       "NL": 0.0819,
+       "PL": -0.2816,
+       "RO": 0.2662,
+       "SI": 0.2656,
+       "SK": 0.1781
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "2024": {
+     "n_fat": 18,
+     "fat_mob_median": 0.5969,
+     "fat_mob_q1": 0.36,
+     "fat_mob_q3": 0.6875,
+     "fat_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SK"
+     ],
+     "paired_diff_mob": {
+      "n": 17,
+      "median": 0.3124,
+      "q1": 0.1789,
+      "q3": 0.4344,
+      "mean": 0.2829,
+      "n_pos": 15,
+      "n_neg": 2,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1996,
+       0.4341
+      ],
+      "wilcoxon": {
+       "n_nonzero": 17,
+       "W_plus": 149.0,
+       "z": 3.432,
+       "p": 0.000599
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2829,
+       "p": 0.0002
+      },
+      "signflip_perm_median": {
+       "obs": 0.3124,
+       "p": 0.0036
+      },
+      "sign_test_p": 0.00235,
+      "per_country": {
+       "AT": 0.2396,
+       "BE": -0.022,
+       "BG": 0.292,
+       "CZ": 0.0502,
+       "DE": 0.3757,
+       "DK": 0.2834,
+       "EL": 0.4932,
+       "ES": 0.4347,
+       "FR": 0.1996,
+       "HR": -0.0812,
+       "HU": 0.4606,
+       "IT": 0.3124,
+       "LV": 0.3674,
+       "NL": 0.1581,
+       "PL": 0.4341,
+       "RO": 0.3551,
+       "SK": 0.4565
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    },
+    "change_fat": {
+     "n": 15,
+     "median": 0.0778,
+     "q1": -0.0585,
+     "q3": 0.3083,
+     "mean": 0.1298,
+     "n_pos": 10,
+     "n_neg": 5,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0585,
+      0.2445
+     ],
+     "wilcoxon": {
+      "n_nonzero": 15,
+      "W_plus": 89.0,
+      "z": 1.6471,
+      "p": 0.09954
+     },
+     "signflip_perm_mean": {
+      "obs": 0.1298,
+      "p": 0.110394
+     },
+     "signflip_perm_median": {
+      "obs": 0.0778,
+      "p": 0.229889
+     },
+     "sign_test_p": 0.301758,
+     "per_country": {
+      "AT": 0.6029,
+      "BE": -0.1426,
+      "BG": 0.1747,
+      "CZ": -0.1034,
+      "DK": 0.2424,
+      "EL": 0.3377,
+      "ES": -0.0427,
+      "HR": -0.4765,
+      "HU": 0.0175,
+      "LV": -0.0585,
+      "NL": 0.0645,
+      "NO": 0.2445,
+      "PL": 0.7,
+      "RO": 0.0778,
+      "SK": 0.3083
+     },
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SK"
+     ]
+    }
+   },
+   "main_fat_ge10": {
+    "2014": {
+     "n_fat": 18,
+     "fat_mob_median": 0.3757,
+     "fat_mob_q1": 0.2708,
+     "fat_mob_q3": 0.5333,
+     "fat_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "paired_diff_mob": {
+      "n": 17,
+      "median": 0.1618,
+      "q1": 0.1228,
+      "q3": 0.2963,
+      "mean": 0.1909,
+      "n_pos": 16,
+      "n_neg": 1,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1386,
+       0.2662
+      ],
+      "wilcoxon": {
+       "n_nonzero": 17,
+       "W_plus": 140.0,
+       "z": 3.006,
+       "p": 0.002647
+      },
+      "signflip_perm_mean": {
+       "obs": 0.1909,
+       "p": 0.00115
+      },
+      "signflip_perm_median": {
+       "obs": 0.1618,
+       "p": 0.021349
+      },
+      "sign_test_p": 0.000275,
+      "per_country": {
+       "AT": 0.0073,
+       "BE": 0.107,
+       "BG": 0.141,
+       "CZ": 0.1593,
+       "DK": 0.1406,
+       "EE": 0.2146,
+       "EL": 0.1618,
+       "ES": 0.5167,
+       "HR": 0.3855,
+       "HU": 0.4363,
+       "LU": 0.1386,
+       "LV": 0.3264,
+       "NL": 0.0819,
+       "PL": -0.2816,
+       "RO": 0.2662,
+       "SI": 0.2656,
+       "SK": 0.1781
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "2024": {
+     "n_fat": 20,
+     "fat_mob_median": 0.5885,
+     "fat_mob_q1": 0.3338,
+     "fat_mob_q3": 0.669,
+     "fat_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "paired_diff_mob": {
+      "n": 19,
+      "median": 0.292,
+      "q1": 0.1896,
+      "q3": 0.4341,
+      "mean": 0.2757,
+      "n_pos": 17,
+      "n_neg": 2,
+      "n_zero": 0,
+      "boot_ci": [
+       0.1996,
+       0.3757
+      ],
+      "wilcoxon": {
+       "n_nonzero": 19,
+       "W_plus": 186.0,
+       "z": 3.662,
+       "p": 0.00025
+      },
+      "signflip_perm_mean": {
+       "obs": 0.2757,
+       "p": 5e-05
+      },
+      "signflip_perm_median": {
+       "obs": 0.292,
+       "p": 0.00265
+      },
+      "sign_test_p": 0.000729,
+      "per_country": {
+       "AT": 0.2396,
+       "BE": -0.022,
+       "BG": 0.292,
+       "CZ": 0.0502,
+       "DE": 0.3757,
+       "DK": 0.2834,
+       "EE": 0.2398,
+       "EL": 0.4932,
+       "ES": 0.4347,
+       "FR": 0.1996,
+       "HR": -0.0812,
+       "HU": 0.4606,
+       "IT": 0.3124,
+       "LV": 0.3674,
+       "NL": 0.1581,
+       "PL": 0.4341,
+       "RO": 0.3551,
+       "SI": 0.1896,
+       "SK": 0.4565
+      }
+     },
+     "pair_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IT",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "change_fat": {
+     "n": 17,
+     "median": 0.0645,
+     "q1": -0.0754,
+     "q3": 0.2764,
+     "mean": 0.1127,
+     "n_pos": 11,
+     "n_neg": 6,
+     "n_zero": 0,
+     "boot_ci": [
+      -0.0585,
+      0.2445
+     ],
+     "wilcoxon": {
+      "n_nonzero": 17,
+      "W_plus": 109.0,
+      "z": 1.5385,
+      "p": 0.123929
+     },
+     "signflip_perm_mean": {
+      "obs": 0.1127,
+      "p": 0.125494
+     },
+     "signflip_perm_median": {
+      "obs": 0.0645,
+      "p": 0.263687
+     },
+     "sign_test_p": 0.332306,
+     "per_country": {
+      "AT": 0.6029,
+      "BE": -0.1426,
+      "BG": 0.1747,
+      "CZ": -0.1034,
+      "DK": 0.2424,
+      "EE": 0.0625,
+      "EL": 0.3377,
+      "ES": -0.0427,
+      "HR": -0.4765,
+      "HU": 0.0175,
+      "LV": -0.0585,
+      "NL": 0.0645,
+      "NO": 0.2445,
+      "PL": 0.7,
+      "RO": 0.0778,
+      "SI": -0.0923,
+      "SK": 0.3083
+     },
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   }
+  },
+  "s4_flag_b_exclusion": {
+   "flag_b_pair_country_years": 36,
+   "by_year_2020": 29,
+   "other_than_2020": [
+    {
+     "year": 2017,
+     "geo": "DE"
+    },
+    {
+     "year": 2017,
+     "geo": "FR"
+    },
+    {
+     "year": 2017,
+     "geo": "IT"
+    },
+    {
+     "year": 2019,
+     "geo": "ES"
+    },
+    {
+     "year": 2022,
+     "geo": "FR"
+    },
+    {
+     "year": 2023,
+     "geo": "EL"
+    },
+    {
+     "year": 2023,
+     "geo": "NO"
+    }
+   ],
+   "included_country_years": 190,
+   "pooled_country_mean_tests": {
+    "n": 22,
+    "median": 0.215,
+    "q1": 0.1115,
+    "q3": 0.32,
+    "mean": 0.2197,
+    "n_pos": 21,
+    "n_neg": 1,
+    "n_zero": 0,
+    "boot_ci": [
+     0.1234,
+     0.2962
+    ],
+    "wilcoxon": {
+     "n_nonzero": 22,
+     "W_plus": 251.0,
+     "z": 4.042,
+     "p": 5.3e-05
+    },
+    "signflip_perm_mean": {
+     "obs": 0.2197,
+     "p": 5e-05
+    },
+    "signflip_perm_median": {
+     "obs": 0.215,
+     "p": 0.0004
+    },
+    "sign_test_p": 1.1e-05,
+    "per_country": {
+     "AT": 0.1115,
+     "BE": 0.0919,
+     "BG": 0.2348,
+     "CY": 0.2766,
+     "CZ": 0.0692,
+     "DE": 0.3306,
+     "DK": 0.206,
+     "EE": 0.2039,
+     "EL": 0.32,
+     "ES": 0.4703,
+     "FR": 0.2053,
+     "HR": 0.1234,
+     "HU": 0.4611,
+     "IS": -0.0823,
+     "IT": 0.3157,
+     "LU": 0.0898,
+     "LV": 0.3372,
+     "NL": 0.1092,
+     "PL": 0.3353,
+     "RO": 0.2673,
+     "SI": 0.1321,
+     "SK": 0.2241
+    }
+   },
+   "main_years_flag_b": {
+    "2014": 0,
+    "2024": 0
+   }
+  },
+  "s5_fixed_common_panel": {
+   "common_ge4_countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "HU",
+    "LU",
+    "LV",
+    "NL",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "common_fat_countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "HR",
+    "HU",
+    "LU",
+    "LV",
+    "NL",
+    "NO",
+    "PL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "n_common_ge4": 19,
+   "n_common_fat": 19,
+   "D_GE4": {
+    "2014": {
+     "n": 19,
+     "mob_median": 0.2136,
+     "mob_q1": 0.1345,
+     "mob_q3": 0.2816,
+     "usu_median": 0.7688,
+     "oth_median": 0.0031
+    },
+    "2024": {
+     "n": 19,
+     "mob_median": 0.2386,
+     "mob_q1": 0.1502,
+     "mob_q3": 0.3104,
+     "usu_median": 0.7388,
+     "oth_median": 0.005
+    }
+   },
+   "FAT": {
+    "2014": {
+     "n": 19,
+     "mob_median": 0.4,
+     "mob_q1": 0.2708,
+     "mob_q3": 0.5714,
+     "usu_median": 0.52,
+     "oth_median": 0.0
+    },
+    "2024": {
+     "n": 19,
+     "mob_median": 0.5938,
+     "mob_q1": 0.2609,
+     "mob_q3": 0.6875,
+     "usu_median": 0.3784,
+     "oth_median": 0.0
+    }
+   },
+   "paired_diff_2024_on_common_pair_countries": {
+    "n": 18,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "PL",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "mob": {
+     "n": 18,
+     "median": 0.2877,
+     "q1": 0.1581,
+     "q3": 0.4341,
+     "mean": 0.257,
+     "n_pos": 15,
+     "n_neg": 3,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1739,
+      0.3946
+     ],
+     "wilcoxon": {
+      "n_nonzero": 18,
+      "W_plus": 164.0,
+      "z": 3.4187,
+      "p": 0.000629
+     },
+     "signflip_perm_mean": {
+      "obs": 0.257,
+      "p": 5e-05
+     },
+     "signflip_perm_median": {
+      "obs": 0.2877,
+      "p": 0.00205
+     },
+     "sign_test_p": 0.007538,
+     "per_country": {
+      "AT": 0.2396,
+      "BE": -0.022,
+      "BG": 0.292,
+      "CY": -0.0386,
+      "CZ": 0.0502,
+      "DK": 0.2834,
+      "EE": 0.2398,
+      "EL": 0.4932,
+      "ES": 0.4347,
+      "HR": -0.0812,
+      "HU": 0.4606,
+      "LU": 0.3132,
+      "LV": 0.3674,
+      "NL": 0.1581,
+      "PL": 0.4341,
+      "RO": 0.3551,
+      "SI": 0.1896,
+      "SK": 0.4565
+     }
+    }
+   }
+  },
+  "s6_new_reporting_exclusion": {
+   "excluded_countries": [
+    "DE",
+    "IS",
+    "IT"
+   ],
+   "by_year": {
+    "2014": {
+     "D_GE4": {
+      "n_main": 19,
+      "mob_median": 0.2136,
+      "mob_q1": 0.1345,
+      "mob_q3": 0.2816,
+      "paired_diff_mob": {
+       "n": 18,
+       "median": 0.17,
+       "q1": 0.1386,
+       "q3": 0.3264,
+       "mean": 0.2073,
+       "n_pos": 17,
+       "n_neg": 1,
+       "n_zero": 0,
+       "boot_ci": [
+        0.1398,
+        0.2963
+       ],
+       "wilcoxon": {
+        "n_nonzero": 18,
+        "W_plus": 158.0,
+        "z": 3.1574,
+        "p": 0.001592
+       },
+       "signflip_perm_mean": {
+        "obs": 0.2073,
+        "p": 0.0005
+       },
+       "signflip_perm_median": {
+        "obs": 0.17,
+        "p": 0.011949
+       },
+       "sign_test_p": 0.000145,
+       "per_country": {
+        "AT": 0.0073,
+        "BE": 0.107,
+        "BG": 0.141,
+        "CY": 0.4855,
+        "CZ": 0.1593,
+        "DK": 0.1406,
+        "EE": 0.2146,
+        "EL": 0.1618,
+        "ES": 0.5167,
+        "HR": 0.3855,
+        "HU": 0.4363,
+        "LU": 0.1386,
+        "LV": 0.3264,
+        "NL": 0.0819,
+        "PL": -0.2816,
+        "RO": 0.2662,
+        "SI": 0.2656,
+        "SK": 0.1781
+       }
+      },
+      "pair_countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "FAT": {
+      "n_main": 19,
+      "mob_median": 0.4,
+      "mob_q1": 0.2708,
+      "mob_q3": 0.5714,
+      "paired_diff_mob": {
+       "n": 18,
+       "median": 0.17,
+       "q1": 0.1386,
+       "q3": 0.3264,
+       "mean": 0.2073,
+       "n_pos": 17,
+       "n_neg": 1,
+       "n_zero": 0,
+       "boot_ci": [
+        0.1396,
+        0.2963
+       ],
+       "wilcoxon": {
+        "n_nonzero": 18,
+        "W_plus": 158.0,
+        "z": 3.1574,
+        "p": 0.001592
+       },
+       "signflip_perm_mean": {
+        "obs": 0.2073,
+        "p": 0.00075
+       },
+       "signflip_perm_median": {
+        "obs": 0.17,
+        "p": 0.012249
+       },
+       "sign_test_p": 0.000145,
+       "per_country": {
+        "AT": 0.0073,
+        "BE": 0.107,
+        "BG": 0.141,
+        "CY": 0.4855,
+        "CZ": 0.1593,
+        "DK": 0.1406,
+        "EE": 0.2146,
+        "EL": 0.1618,
+        "ES": 0.5167,
+        "HR": 0.3855,
+        "HU": 0.4363,
+        "LU": 0.1386,
+        "LV": 0.3264,
+        "NL": 0.0819,
+        "PL": -0.2816,
+        "RO": 0.2662,
+        "SI": 0.2656,
+        "SK": 0.1781
+       }
+      },
+      "pair_countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     }
+    },
+    "2024": {
+     "D_GE4": {
+      "n_main": 19,
+      "mob_median": 0.2386,
+      "mob_q1": 0.1502,
+      "mob_q3": 0.3104,
+      "paired_diff_mob": {
+       "n": 19,
+       "median": 0.2834,
+       "q1": 0.1581,
+       "q3": 0.4341,
+       "mean": 0.254,
+       "n_pos": 16,
+       "n_neg": 3,
+       "n_zero": 0,
+       "boot_ci": [
+        0.1896,
+        0.3674
+       ],
+       "wilcoxon": {
+        "n_nonzero": 19,
+        "W_plus": 183.0,
+        "z": 3.5413,
+        "p": 0.000398
+       },
+       "signflip_perm_mean": {
+        "obs": 0.254,
+        "p": 5e-05
+       },
+       "signflip_perm_median": {
+        "obs": 0.2834,
+        "p": 0.00165
+       },
+       "sign_test_p": 0.004425,
+       "per_country": {
+        "AT": 0.2396,
+        "BE": -0.022,
+        "BG": 0.292,
+        "CY": -0.0386,
+        "CZ": 0.0502,
+        "DK": 0.2834,
+        "EE": 0.2398,
+        "EL": 0.4932,
+        "ES": 0.4347,
+        "FR": 0.1996,
+        "HR": -0.0812,
+        "HU": 0.4606,
+        "LU": 0.3132,
+        "LV": 0.3674,
+        "NL": 0.1581,
+        "PL": 0.4341,
+        "RO": 0.3551,
+        "SI": 0.1896,
+        "SK": 0.4565
+       }
+      },
+      "pair_countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "FR",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     },
+     "FAT": {
+      "n_main": 20,
+      "mob_median": 0.5885,
+      "mob_q1": 0.2843,
+      "mob_q3": 0.669,
+      "paired_diff_mob": {
+       "n": 19,
+       "median": 0.2834,
+       "q1": 0.1581,
+       "q3": 0.4341,
+       "mean": 0.254,
+       "n_pos": 16,
+       "n_neg": 3,
+       "n_zero": 0,
+       "boot_ci": [
+        0.1896,
+        0.3674
+       ],
+       "wilcoxon": {
+        "n_nonzero": 19,
+        "W_plus": 183.0,
+        "z": 3.5413,
+        "p": 0.000398
+       },
+       "signflip_perm_mean": {
+        "obs": 0.254,
+        "p": 0.0001
+       },
+       "signflip_perm_median": {
+        "obs": 0.2834,
+        "p": 0.00235
+       },
+       "sign_test_p": 0.004425,
+       "per_country": {
+        "AT": 0.2396,
+        "BE": -0.022,
+        "BG": 0.292,
+        "CY": -0.0386,
+        "CZ": 0.0502,
+        "DK": 0.2834,
+        "EE": 0.2398,
+        "EL": 0.4932,
+        "ES": 0.4347,
+        "FR": 0.1996,
+        "HR": -0.0812,
+        "HU": 0.4606,
+        "LU": 0.3132,
+        "LV": 0.3674,
+        "NL": 0.1581,
+        "PL": 0.4341,
+        "RO": 0.3551,
+        "SI": 0.1896,
+        "SK": 0.4565
+       }
+      },
+      "pair_countries": [
+       "AT",
+       "BE",
+       "BG",
+       "CY",
+       "CZ",
+       "DK",
+       "EE",
+       "EL",
+       "ES",
+       "FR",
+       "HR",
+       "HU",
+       "LU",
+       "LV",
+       "NL",
+       "PL",
+       "RO",
+       "SI",
+       "SK"
+      ]
+     }
+    }
+   }
+  },
+  "s7_rank_correlation_denominators": {
+   "2014_D_GE4": 1.0,
+   "2014_FAT": 1.0,
+   "2024_D_GE4": 1.0,
+   "2024_FAT": 1.0
+  },
+  "s8_year_direction_consistency": {
+   "USU_IN": {
+    "median_diff_2014": -0.193,
+    "median_diff_2024": -0.311,
+    "consistent_direction": true
+   },
+   "OCC_MOB_JRNY": {
+    "median_diff_2014": 0.17,
+    "median_diff_2024": 0.2877,
+    "consistent_direction": true
+   },
+   "OTH": {
+    "median_diff_2014": 0.0,
+    "median_diff_2024": 0.0,
+    "consistent_direction": null
+   },
+   "composition_shift_D_GE4": {
+    "USU_IN": -0.0297,
+    "OCC_MOB_JRNY": 0.022,
+    "OTH": 0.0013
+   },
+   "composition_shift_FAT": {
+    "USU_IN": -0.12,
+    "OCC_MOB_JRNY": 0.1833,
+    "OTH": 0.0
+   }
+  },
+  "s9_pl_zero_exclusion": {
+   "pl_2014_fat_total": 263.0,
+   "pl_2014_fat_mob": 0.0,
+   "paired_diff_2014_excluding_pl": {
+    "n": 17,
+    "median": 0.1781,
+    "q1": 0.1396,
+    "q3": 0.3559,
+    "mean": 0.236,
+    "n_pos": 17,
+    "n_neg": 0,
+    "n_zero": 0,
+    "boot_ci": [
+     0.1406,
+     0.3264
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 153.0,
+     "z": 3.6214,
+     "p": 0.000293
+    },
+    "signflip_perm_mean": {
+     "obs": 0.236,
+     "p": 0.0001
+    },
+    "signflip_perm_median": {
+     "obs": 0.1781,
+     "p": 0.00375
+    },
+    "sign_test_p": 1.5e-05,
+    "per_country": {
+     "AT": 0.0073,
+     "BE": 0.107,
+     "BG": 0.141,
+     "CY": 0.4855,
+     "CZ": 0.1593,
+     "DK": 0.1406,
+     "EE": 0.2146,
+     "EL": 0.1618,
+     "ES": 0.5167,
+     "HR": 0.3855,
+     "HU": 0.4363,
+     "LU": 0.1386,
+     "LV": 0.3264,
+     "NL": 0.0819,
+     "RO": 0.2662,
+     "SI": 0.2656,
+     "SK": 0.1781
+    }
+   },
+   "paired_diff_2014_pair_countries_excluding_pl": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "HR",
+    "HU",
+    "LU",
+    "LV",
+    "NL",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "change_fat_2014_2024_excluding_pl": {
+    "n": 18,
+    "median": 0.0635,
+    "q1": -0.0923,
+    "q3": 0.2445,
+    "mean": 0.0593,
+    "n_pos": 11,
+    "n_neg": 7,
+    "n_zero": 0,
+    "boot_ci": [
+     -0.0677,
+     0.2424
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 109.0,
+     "z": 1.0234,
+     "p": 0.306103
+    },
+    "signflip_perm_mean": {
+     "obs": 0.0593,
+     "p": 0.412779
+    },
+    "signflip_perm_median": {
+     "obs": 0.0635,
+     "p": 0.327084
+    },
+    "sign_test_p": 0.480682,
+    "per_country": {
+     "AT": 0.6029,
+     "BE": -0.1426,
+     "BG": 0.1747,
+     "CY": -0.6,
+     "CZ": -0.1034,
+     "DK": 0.2424,
+     "EE": 0.0625,
+     "EL": 0.3377,
+     "ES": -0.0427,
+     "HR": -0.4765,
+     "HU": 0.0175,
+     "LU": 0.45,
+     "LV": -0.0585,
+     "NL": 0.0645,
+     "NO": 0.2445,
+     "RO": 0.0778,
+     "SI": -0.0923,
+     "SK": 0.3083
+    },
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CY",
+     "CZ",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "HR",
+     "HU",
+     "LU",
+     "LV",
+     "NL",
+     "NO",
+     "RO",
+     "SI",
+     "SK"
+    ]
+   }
+  },
+  "s10_include_nsp_excluded": {
+   "2014": {
+    "D_GE4": {
+     "n_main": 19,
+     "mob_median_main": 0.2136,
+     "n_valid": 20,
+     "mob_median_valid": 0.2122,
+     "mob_q1_valid": 0.1344,
+     "mob_q3_valid": 0.2743,
+     "excluded_included": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_main": 19,
+     "mob_median_main": 0.4,
+     "n_valid": 20,
+     "mob_median_valid": 0.4188,
+     "mob_q1_valid": 0.2729,
+     "mob_q3_valid": 0.5524,
+     "excluded_included": [
+      "FR"
+     ]
+    },
+    "paired_valid": {
+     "n": 20,
+     "median": 0.17,
+     "q1": 0.1228,
+     "q3": 0.2963,
+     "mean": 0.1983,
+     "n_pos": 19,
+     "n_neg": 1,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1386,
+      0.2659
+     ],
+     "wilcoxon": {
+      "n_nonzero": 20,
+      "W_plus": 195.0,
+      "z": 3.3599,
+      "p": 0.00078
+     },
+     "signflip_perm_mean": {
+      "obs": 0.1983,
+      "p": 0.00035
+     },
+     "signflip_perm_median": {
+      "obs": 0.17,
+      "p": 0.0066
+     },
+     "sign_test_p": 4e-05,
+     "per_country": {
+      "AT": 0.0073,
+      "BE": 0.107,
+      "BG": 0.141,
+      "CY": 0.4855,
+      "CZ": 0.1593,
+      "DK": 0.1406,
+      "EE": 0.2146,
+      "EL": 0.1618,
+      "ES": 0.5167,
+      "FR": 0.2191,
+      "HR": 0.3855,
+      "HU": 0.4363,
+      "LU": 0.1386,
+      "LV": 0.3264,
+      "NL": 0.0819,
+      "NO": 0.0164,
+      "PL": -0.2816,
+      "RO": 0.2662,
+      "SI": 0.2656,
+      "SK": 0.1781
+     },
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "paired_main": {
+     "n": 18,
+     "median": 0.17,
+     "q1": 0.1386,
+     "q3": 0.3264,
+     "mean": 0.2073,
+     "n_pos": 17,
+     "n_neg": 1,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1398,
+      0.296
+     ],
+     "wilcoxon": {
+      "n_nonzero": 18,
+      "W_plus": 158.0,
+      "z": 3.1574,
+      "p": 0.001592
+     },
+     "signflip_perm_mean": {
+      "obs": 0.2073,
+      "p": 0.00065
+     },
+     "signflip_perm_median": {
+      "obs": 0.17,
+      "p": 0.012899
+     },
+     "sign_test_p": 0.000145,
+     "per_country": {
+      "AT": 0.0073,
+      "BE": 0.107,
+      "BG": 0.141,
+      "CY": 0.4855,
+      "CZ": 0.1593,
+      "DK": 0.1406,
+      "EE": 0.2146,
+      "EL": 0.1618,
+      "ES": 0.5167,
+      "HR": 0.3855,
+      "HU": 0.4363,
+      "LU": 0.1386,
+      "LV": 0.3264,
+      "NL": 0.0819,
+      "PL": -0.2816,
+      "RO": 0.2662,
+      "SI": 0.2656,
+      "SK": 0.1781
+     },
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "HR",
+      "HU",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   },
+   "2024": {
+    "D_GE4": {
+     "n_main": 22,
+     "mob_median_main": 0.2356,
+     "n_valid": 23,
+     "mob_median_valid": 0.2326,
+     "mob_q1_valid": 0.1268,
+     "mob_q3_valid": 0.3104,
+     "excluded_included": [
+      "NO"
+     ]
+    },
+    "FAT": {
+     "n_main": 23,
+     "mob_median_main": 0.5833,
+     "n_valid": 23,
+     "mob_median_valid": 0.5833,
+     "mob_q1_valid": 0.2609,
+     "mob_q3_valid": 0.6875,
+     "excluded_included": []
+    },
+    "paired_valid": {
+     "n": 23,
+     "median": 0.2834,
+     "q1": 0.1581,
+     "q3": 0.3757,
+     "mean": 0.2539,
+     "n_pos": 20,
+     "n_neg": 3,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1896,
+      0.3674
+     ],
+     "wilcoxon": {
+      "n_nonzero": 23,
+      "W_plus": 268.0,
+      "z": 3.9539,
+      "p": 7.7e-05
+     },
+     "signflip_perm_mean": {
+      "obs": 0.2539,
+      "p": 5e-05
+     },
+     "signflip_perm_median": {
+      "obs": 0.2834,
+      "p": 0.0006
+     },
+     "sign_test_p": 0.000488,
+     "per_country": {
+      "AT": 0.2396,
+      "BE": -0.022,
+      "BG": 0.292,
+      "CY": -0.0386,
+      "CZ": 0.0502,
+      "DE": 0.3757,
+      "DK": 0.2834,
+      "EE": 0.2398,
+      "EL": 0.4932,
+      "ES": 0.4347,
+      "FR": 0.1996,
+      "HR": -0.0812,
+      "HU": 0.4606,
+      "IS": 0.0657,
+      "IT": 0.3124,
+      "LU": 0.3132,
+      "LV": 0.3674,
+      "NL": 0.1581,
+      "NO": 0.2609,
+      "PL": 0.4341,
+      "RO": 0.3551,
+      "SI": 0.1896,
+      "SK": 0.4565
+     },
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    },
+    "paired_main": {
+     "n": 22,
+     "median": 0.2877,
+     "q1": 0.1581,
+     "q3": 0.3757,
+     "mean": 0.2536,
+     "n_pos": 19,
+     "n_neg": 3,
+     "n_zero": 0,
+     "boot_ci": [
+      0.1946,
+      0.3674
+     ],
+     "wilcoxon": {
+      "n_nonzero": 22,
+      "W_plus": 245.0,
+      "z": 3.8472,
+      "p": 0.000119
+     },
+     "signflip_perm_mean": {
+      "obs": 0.2536,
+      "p": 5e-05
+     },
+     "signflip_perm_median": {
+      "obs": 0.2877,
+      "p": 0.00035
+     },
+     "sign_test_p": 0.000855,
+     "per_country": {
+      "AT": 0.2396,
+      "BE": -0.022,
+      "BG": 0.292,
+      "CY": -0.0386,
+      "CZ": 0.0502,
+      "DE": 0.3757,
+      "DK": 0.2834,
+      "EE": 0.2398,
+      "EL": 0.4932,
+      "ES": 0.4347,
+      "FR": 0.1996,
+      "HR": -0.0812,
+      "HU": 0.4606,
+      "IS": 0.0657,
+      "IT": 0.3124,
+      "LU": 0.3132,
+      "LV": 0.3674,
+      "NL": 0.1581,
+      "PL": 0.4341,
+      "RO": 0.3551,
+      "SI": 0.1896,
+      "SK": 0.4565
+     },
+     "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LU",
+      "LV",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+     ]
+    }
+   }
+  },
+  "s11_subgroup_stability": {
+   "D_GE4": {
+    "sex": {
+     "nsp20": {
+      "M": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.3008,
+       "mob_q1": 0.1714,
+       "mob_q3": 0.3683,
+       "mob_min": 0.0562,
+       "mob_max": 0.5426,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "F": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.1115,
+       "mob_q1": 0.0654,
+       "mob_q3": 0.1683,
+       "mob_min": 0.0294,
+       "mob_max": 0.2576,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      }
+     },
+     "nsp10": {
+      "M": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.3011,
+       "mob_q1": 0.1697,
+       "mob_q3": 0.3881,
+       "mob_min": 0.0562,
+       "mob_max": 0.5426,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "F": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.1117,
+       "mob_q1": 0.0644,
+       "mob_q3": 0.1743,
+       "mob_min": 0.0294,
+       "mob_max": 0.2576,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      }
+     }
+    },
+    "age": {
+     "nsp20": {
+      "Y_LT25": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.1855,
+       "mob_q1": 0.1157,
+       "mob_q3": 0.2747,
+       "mob_min": 0.0362,
+       "mob_max": 0.3977,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "Y25-54": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.2457,
+       "mob_q1": 0.1364,
+       "mob_q3": 0.3202,
+       "mob_min": 0.0517,
+       "mob_max": 0.4369,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "Y_GE55": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.2348,
+       "mob_q1": 0.1314,
+       "mob_q3": 0.2927,
+       "mob_min": 0.043,
+       "mob_max": 0.4653,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      }
+     },
+     "nsp10": {
+      "Y_LT25": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.1855,
+       "mob_q1": 0.1157,
+       "mob_q3": 0.2747,
+       "mob_min": 0.0362,
+       "mob_max": 0.3977,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "Y25-54": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.2469,
+       "mob_q1": 0.1342,
+       "mob_q3": 0.3205,
+       "mob_min": 0.0517,
+       "mob_max": 0.4369,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "Y_GE55": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.2459,
+       "mob_q1": 0.1304,
+       "mob_q3": 0.2994,
+       "mob_min": 0.043,
+       "mob_max": 0.4653,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      }
+     }
+    }
+   },
+   "FAT": {
+    "sex": {
+     "nsp20": {
+      "M": {
+       "n_valid": 23,
+       "n_main": 23,
+       "mob_median": 0.5455,
+       "mob_q1": 0.2,
+       "mob_q3": 0.7011,
+       "mob_min": 0.0465,
+       "mob_max": 0.9245,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "F": {
+       "n_valid": 18,
+       "n_main": 18,
+       "mob_median": 0.5,
+       "mob_q1": 0.2524,
+       "mob_q3": 0.6667,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "LV",
+        "NO",
+        "PL",
+        "RO",
+        "SK"
+       ]
+      }
+     },
+     "nsp10": {
+      "M": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.5346,
+       "mob_q1": 0.2,
+       "mob_q3": 0.6535,
+       "mob_min": 0.0465,
+       "mob_max": 0.9245,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "F": {
+       "n_valid": 18,
+       "n_main": 17,
+       "mob_median": 0.5,
+       "mob_q1": 0.2512,
+       "mob_q3": 0.6667,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "LV",
+        "NO",
+        "PL",
+        "RO",
+        "SK"
+       ]
+      }
+     },
+     "fat_ge20": {
+      "M": {
+       "n_valid": 23,
+       "n_main": 18,
+       "mob_median": 0.5955,
+       "mob_q1": 0.3472,
+       "mob_q3": 0.7011,
+       "mob_min": 0.0465,
+       "mob_max": 0.9245,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DE",
+        "DK",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SK"
+       ]
+      },
+      "F": {
+       "n_valid": 18,
+       "n_main": 3,
+       "mob_median": 0.5909,
+       "mob_q1": null,
+       "mob_q3": null,
+       "mob_min": 0.2524,
+       "mob_max": 0.6667,
+       "countries": [
+        "DE",
+        "FR",
+        "IT"
+       ]
+      }
+     }
+    },
+    "age": {
+     "nsp20": {
+      "Y_LT25": {
+       "n_valid": 18,
+       "n_main": 18,
+       "mob_median": 0.6458,
+       "mob_q1": 0.3913,
+       "mob_q3": 1.0,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SK"
+       ]
+      },
+      "Y25-54": {
+       "n_valid": 23,
+       "n_main": 23,
+       "mob_median": 0.5,
+       "mob_q1": 0.2857,
+       "mob_q3": 0.7095,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "Y_GE55": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.5,
+       "mob_q1": 0.2727,
+       "mob_q3": 0.6493,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      }
+     },
+     "nsp10": {
+      "Y_LT25": {
+       "n_valid": 18,
+       "n_main": 17,
+       "mob_median": 0.625,
+       "mob_q1": 0.3623,
+       "mob_q3": 1.0,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SK"
+       ]
+      },
+      "Y25-54": {
+       "n_valid": 23,
+       "n_main": 22,
+       "mob_median": 0.4572,
+       "mob_q1": 0.2857,
+       "mob_q3": 0.7095,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      },
+      "Y_GE55": {
+       "n_valid": 23,
+       "n_main": 21,
+       "mob_median": 0.5,
+       "mob_q1": 0.2917,
+       "mob_q3": 0.6629,
+       "mob_min": 0.0,
+       "mob_max": 1.0,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IS",
+        "IT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SI",
+        "SK"
+       ]
+      }
+     },
+     "fat_ge20": {
+      "Y_LT25": {
+       "n_valid": 18,
+       "n_main": 3,
+       "mob_median": 0.4615,
+       "mob_q1": null,
+       "mob_q3": null,
+       "mob_min": 0.3913,
+       "mob_max": 0.6842,
+       "countries": [
+        "DE",
+        "FR",
+        "IT"
+       ]
+      },
+      "Y25-54": {
+       "n_valid": 23,
+       "n_main": 13,
+       "mob_median": 0.6364,
+       "mob_q1": 0.2703,
+       "mob_q3": 0.7152,
+       "mob_min": 0.0,
+       "mob_max": 0.8611,
+       "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DE",
+        "EL",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "PL",
+        "RO"
+       ]
+      },
+      "Y_GE55": {
+       "n_valid": 23,
+       "n_main": 10,
+       "mob_median": 0.5584,
+       "mob_q1": 0.3426,
+       "mob_q3": 0.6493,
+       "mob_min": 0.0,
+       "mob_max": 0.6915,
+       "countries": [
+        "AT",
+        "BG",
+        "CZ",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IT",
+        "PL",
+        "RO"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "s12_count_weighted_paired_diff": {
+   "2014": {
+    "n": 18,
+    "weighted_mean": 0.2694,
+    "weighted_boot_ci": [
+     -0.0168,
+     0.4309
+    ],
+    "unweighted_mean": 0.2073,
+    "unweighted_median": 0.17,
+    "weight_definition": "w_i = total_ge4 + total_fat（该配对国年的两个严重度官方上报 TOTAL 之和）",
+    "weighted_mean_weights_fat_only": 0.1757
+   },
+   "2024": {
+    "n": 22,
+    "weighted_mean": 0.3118,
+    "weighted_boot_ci": [
+     0.2117,
+     0.3805
+    ],
+    "unweighted_mean": 0.2536,
+    "unweighted_median": 0.2877,
+    "weight_definition": "w_i = total_ge4 + total_fat（该配对国年的两个严重度官方上报 TOTAL 之和）",
+    "weighted_mean_weights_fat_only": 0.3034
+   }
+  }
+ },
+ "checks": {
+  "total": 1083,
+  "failed": 0,
+  "items": []
+ }
+}
