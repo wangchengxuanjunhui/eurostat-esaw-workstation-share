@@ -1,0 +1,576 @@
+{
+ "dataset": "hsw_ph3_01",
+ "fetched_at": "2026-12-25 17:53:30",
+ "files": {
+  "nace_2014": {
+   "file": "hsw_ph3_01_NR_nace_2014.json",
+   "bytes": 92735,
+   "sha256": "4dddd820fde62113df845a973d71464f63cea810753f0aae909bc282b9a69570",
+   "source": "fetched",
+   "updated": "2026-10-21T23:00:00+0200",
+   "label": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+   "dims": {
+    "freq": 1,
+    "wrkstat": 5,
+    "severity": 2,
+    "nace_r2": 22,
+    "sex": 1,
+    "age": 1,
+    "unit": 1,
+    "geo": 34,
+    "time": 1
+   },
+   "values": 7480,
+   "status_cells": 3,
+   "geo_codes": 34,
+   "country_codes": 31,
+   "params": {
+    "unit": "NR",
+    "sex": [
+     "T"
+    ],
+    "age": [
+     "TOTAL"
+    ],
+    "nace_r2": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H",
+     "I",
+     "J",
+     "K",
+     "L",
+     "M",
+     "N",
+     "O",
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T",
+     "U",
+     "UNK"
+    ],
+    "severity": [
+     "D_GE4",
+     "FAT"
+    ],
+    "time": [
+     "2014"
+    ]
+   }
+  },
+  "sex_2014": {
+   "file": "hsw_ph3_01_NR_sex_2014.json",
+   "bytes": 12946,
+   "sha256": "34c379d1423de9b8c8c85dac27bb860f19d2f4026b9f9c5fb94f634585a5f67b",
+   "source": "fetched",
+   "updated": "2026-10-21T23:00:00+0200",
+   "label": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+   "dims": {
+    "freq": 1,
+    "wrkstat": 5,
+    "severity": 2,
+    "nace_r2": 1,
+    "sex": 2,
+    "age": 1,
+    "unit": 1,
+    "geo": 34,
+    "time": 1
+   },
+   "values": 680,
+   "status_cells": 1,
+   "geo_codes": 34,
+   "country_codes": 31,
+   "params": {
+    "unit": "NR",
+    "sex": [
+     "M",
+     "F"
+    ],
+    "age": [
+     "TOTAL"
+    ],
+    "nace_r2": [
+     "TOTAL"
+    ],
+    "severity": [
+     "D_GE4",
+     "FAT"
+    ],
+    "time": [
+     "2014"
+    ]
+   }
+  },
+  "age_2014": {
+   "file": "hsw_ph3_01_NR_age_2014.json",
+   "bytes": 16788,
+   "sha256": "12f1a71f3bb50c47d033e7596dcfc334fb0de3bd7fe432ea415f799376cbaf8b",
+   "source": "fetched",
+   "updated": "2026-10-21T23:00:00+0200",
+   "label": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+   "dims": {
+    "freq": 1,
+    "wrkstat": 5,
+    "severity": 2,
+    "nace_r2": 1,
+    "sex": 1,
+    "age": 3,
+    "unit": 1,
+    "geo": 34,
+    "time": 1
+   },
+   "values": 1020,
+   "status_cells": 1,
+   "geo_codes": 34,
+   "country_codes": 31,
+   "params": {
+    "unit": "NR",
+    "sex": [
+     "T"
+    ],
+    "age": [
+     "Y_LT25",
+     "Y25-54",
+     "Y_GE55"
+    ],
+    "nace_r2": [
+     "TOTAL"
+    ],
+    "severity": [
+     "D_GE4",
+     "FAT"
+    ],
+    "time": [
+     "2014"
+    ]
+   }
+  },
+  "nace_2024": {
+   "file": "hsw_ph3_01_NR_nace_2024.json",
+   "bytes": 84626,
+   "sha256": "2e33c808287c626e2b8f4dcce9191af9c6a6897d4181097a464a796bed4847d6",
+   "source": "fetched",
+   "updated": "2026-10-21T23:00:00+0200",
+   "label": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+   "dims": {
+    "freq": 1,
+    "wrkstat": 5,
+    "severity": 2,
+    "nace_r2": 22,
+    "sex": 1,
+    "age": 1,
+    "unit": 1,
+    "geo": 34,
+    "time": 1
+   },
+   "values": 6820,
+   "status_cells": 0,
+   "geo_codes": 34,
+   "country_codes": 31,
+   "params": {
+    "unit": "NR",
+    "sex": [
+     "T"
+    ],
+    "age": [
+     "TOTAL"
+    ],
+    "nace_r2": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H",
+     "I",
+     "J",
+     "K",
+     "L",
+     "M",
+     "N",
+     "O",
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T",
+     "U",
+     "UNK"
+    ],
+    "severity": [
+     "D_GE4",
+     "FAT"
+    ],
+    "time": [
+     "2024"
+    ]
+   }
+  },
+  "sex_2024": {
+   "file": "hsw_ph3_01_NR_sex_2024.json",
+   "bytes": 12170,
+   "sha256": "73a19ce9c053066319cbd86e9e439bd3ca94d5a9525f39c15b4d8e53929a09b7",
+   "source": "fetched",
+   "updated": "2026-10-21T23:00:00+0200",
+   "label": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+   "dims": {
+    "freq": 1,
+    "wrkstat": 5,
+    "severity": 2,
+    "nace_r2": 1,
+    "sex": 2,
+    "age": 1,
+    "unit": 1,
+    "geo": 34,
+    "time": 1
+   },
+   "values": 620,
+   "status_cells": 0,
+   "geo_codes": 34,
+   "country_codes": 31,
+   "params": {
+    "unit": "NR",
+    "sex": [
+     "M",
+     "F"
+    ],
+    "age": [
+     "TOTAL"
+    ],
+    "nace_r2": [
+     "TOTAL"
+    ],
+    "severity": [
+     "D_GE4",
+     "FAT"
+    ],
+    "time": [
+     "2024"
+    ]
+   }
+  },
+  "age_2024": {
+   "file": "hsw_ph3_01_NR_age_2024.json",
+   "bytes": 15664,
+   "sha256": "fcd0d860f2c0149bd566a60ecc6d41de052611d5647418723c7a9d25570c64a4",
+   "source": "fetched",
+   "updated": "2026-10-21T23:00:00+0200",
+   "label": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+   "dims": {
+    "freq": 1,
+    "wrkstat": 5,
+    "severity": 2,
+    "nace_r2": 1,
+    "sex": 1,
+    "age": 3,
+    "unit": 1,
+    "geo": 34,
+    "time": 1
+   },
+   "values": 930,
+   "status_cells": 0,
+   "geo_codes": 34,
+   "country_codes": 31,
+   "params": {
+    "unit": "NR",
+    "sex": [
+     "T"
+    ],
+    "age": [
+     "Y_LT25",
+     "Y25-54",
+     "Y_GE55"
+    ],
+    "nace_r2": [
+     "TOTAL"
+    ],
+    "severity": [
+     "D_GE4",
+     "FAT"
+    ],
+    "time": [
+     "2024"
+    ]
+   }
+  }
+ },
+ "checks": {
+  "total": 66,
+  "failed": 0,
+  "items": [
+   {
+    "ok": true,
+    "msg": "nace_2014 geo 34 codes (got 34)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 31 country codes (got 31)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 unit dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 freq dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 severity dimension size 2"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 wrkstat dimension size 5"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 time dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 nace_r2 dimension size 22 (got 22)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 sex dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 age dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2014 has values (7480)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 geo 34 codes (got 34)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 31 country codes (got 31)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 unit dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 freq dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 severity dimension size 2"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 wrkstat dimension size 5"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 time dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 nace_r2 dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 sex dimension size 2 (got 2)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 age dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2014 has values (680)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 geo 34 codes (got 34)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 31 country codes (got 31)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 unit dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 freq dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 severity dimension size 2"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 wrkstat dimension size 5"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 time dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 nace_r2 dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 sex dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 age dimension size 3 (got 3)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2014 has values (1020)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 geo 34 codes (got 34)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 31 country codes (got 31)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 unit dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 freq dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 severity dimension size 2"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 wrkstat dimension size 5"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 time dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 nace_r2 dimension size 22 (got 22)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 sex dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 age dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "nace_2024 has values (6820)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 geo 34 codes (got 34)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 31 country codes (got 31)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 unit dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 freq dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 severity dimension size 2"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 wrkstat dimension size 5"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 time dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 nace_r2 dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 sex dimension size 2 (got 2)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 age dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "sex_2024 has values (620)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 geo 34 codes (got 34)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 31 country codes (got 31)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 unit dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 freq dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 severity dimension size 2"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 wrkstat dimension size 5"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 time dimension size 1"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 nace_r2 dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 sex dimension size 1 (got 1)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 age dimension size 3 (got 3)"
+   },
+   {
+    "ok": true,
+    "msg": "age_2024 has values (930)"
+   }
+  ]
+ }
+}
