@@ -1,0 +1,14 @@
+{
+ "field": "table7_sensitivity.s7_rank_correlation_denominators",
+ "original_values": {"2014_D_GE4": 1.0, "2014_FAT": 1.0, "2024_D_GE4": 1.0, "2024_FAT": 1.0},
+ "original_definition": "Spearman rank correlation across the three category medians (USU_IN, OCC_MOB_JRNY, OTH), analysis.py L864-L872; not a country-level rank correlation",
+ "corrected_country_level": {
+  "2014_D_GE4": {"n": 19, "spearman_rho": 0.994737},
+  "2014_FAT": {"n": 19, "spearman_rho": 0.998246},
+  "2024_D_GE4": {"n": 22, "spearman_rho": 0.997741},
+  "2024_FAT": {"n": 23, "spearman_rho": 0.979239}
+ },
+ "recomputed_by": "阶段3-Eurostat工位类型/revise_v02_stats.py",
+ "addendum_file": "阶段3-Eurostat工位类型/results_v02_addendum.json",
+ "date": "2026-12-25"
+}
