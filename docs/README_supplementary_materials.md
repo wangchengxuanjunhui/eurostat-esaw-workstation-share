@@ -1,6 +1,6 @@
 # Supplementary materials: Tables S1 to S4 and their manuscript sections
 
-This index maps each supplementary table to its file in this repository and to the sections of `manuscript/Manuscript_draft_v0.2.md` that cite or describe it. Table numbering follows the manuscript. All shares use the three classified workstation categories (`USU_IN` + `OCC_MOB_JRNY` + `OTH`) as the denominator unless the table note states otherwise.
+This index maps each supplementary table to its file in this repository and to the sections of `manuscript/Manuscript_draft_v0.3.md` that cite or describe it. Table numbering follows the manuscript. All shares use the three classified workstation categories (`USU_IN` + `OCC_MOB_JRNY` + `OTH`) as the denominator unless the table note states otherwise.
 
 | Table | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -16,5 +16,8 @@ This index maps each supplementary table to its file in this repository and to t
 - `docs/results_stage2.md` - stage-2 results summary (Tables 1 to 7 of the working results document).
 - `docs/data_dictionary.md` - variable definitions and panel layout.
 - `docs/STROBE_checklist_v0.2.md` - STROBE checklist for the v0.2 manuscript.
+- `docs/STROBE_checklist_v0.3.md` - STROBE checklist for the v0.3 manuscript.
 - `docs/gate_checks_v0.2.md` - gate verification record for v0.2.
+- `docs/gate_checks_v0.3.md` - gate verification record for v0.3.
+- `docs/adversarial_review_v02.md` - Gate B re-review of v0.2 (minor revision, four wording items addressed in v0.3).
 - `docs/Numbers_traceability.md` - mapping of manuscript numbers to results files.
