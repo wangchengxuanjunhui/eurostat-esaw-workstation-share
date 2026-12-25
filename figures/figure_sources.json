@@ -1,0 +1,14 @@
+{
+  "generated_by": "阶段2-Eurostat工位类型/make_figures.py (copied to this directory)",
+  "source": "阶段2-Eurostat工位类型/results_stage2.json and wrkstat_panel.csv",
+  "copied_to_stage3": "2026-12-25",
+  "figures": [
+    {"label": "Figure 1", "files": ["Figure1_sample_flow.png", "Figure1_sample_flow.tif"], "source_data": "Figure1_source.csv", "content": "Sample flow and reporting completeness, 2014-2024"},
+    {"label": "Figure 2", "files": ["Figure2_composition_2024_2014.png", "Figure2_composition_2024_2014.tif"], "source_data": "Figure2_source.csv", "content": "Workstation type composition in 2024 and 2014"},
+    {"label": "Figure 3", "files": ["Figure3_paired_diff.png", "Figure3_paired_diff.tif"], "source_data": "Figure3_source.csv", "content": "Within-country-year FAT minus D_GE4 difference, 2024 and 2014"},
+    {"label": "Figure 4 Panel A", "files": ["Figure4_paired_change.png", "Figure4_paired_change.tif"], "source_data": "Figure4_source.csv", "content": "Within-country paired change 2014 to 2024"},
+    {"label": "Figure 4 Panel B", "files": ["Figure4_trajectory.png", "Figure4_trajectory.tif"], "source_data": "Figure4_trajectory_source.csv", "content": "Annual median OCC_MOB_JRNY share, 2014-2024"},
+    {"label": "Figure 5", "files": ["Figure5_subgroups.png", "Figure5_subgroups.tif"], "source_data": "Figure5_source.csv", "content": "2024 OCC_MOB_JRNY shares by NACE sector, sex and age group"}
+  ],
+  "verification": "verify_figures.json (27/27 assertions passed in stage 2; all six PNG/TIF files inspected by eye in stage 2)"
+}
