@@ -1,0 +1,988 @@
+{
+ "dataset": "hsw_ph3_01",
+ "title": "Accidents at work by sex, age, severity, NACE Rev. 2 activity and workstation",
+ "api_updated": "2026-10-21T23:00:00+0200",
+ "source_cache": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-Eurostat工位类型\\_cache\\hsw_ph3_01_NR_all.json",
+ "dimensions": [
+  "freq",
+  "wrkstat",
+  "severity",
+  "nace_r2",
+  "sex",
+  "age",
+  "unit",
+  "geo",
+  "time"
+ ],
+ "dimension_sizes": {
+  "freq": 1,
+  "wrkstat": 5,
+  "severity": 2,
+  "nace_r2": 1,
+  "sex": 1,
+  "age": 1,
+  "unit": 1,
+  "geo": 34,
+  "time": 11
+ },
+ "wrkstat_labels": {
+  "TOTAL": "Total",
+  "NSP": "Not specified",
+  "USU_IN": "Usual workstation or within the usual local unit of work",
+  "OCC_MOB_JRNY": "Occasional or mobile workstation or in a journey on behalf of the employer",
+  "OTH": "Other"
+ },
+ "wrkstat_main_denominator": [
+  "USU_IN",
+  "OCC_MOB_JRNY",
+  "OTH"
+ ],
+ "severity_labels": {
+  "D_GE4": "4 days or over",
+  "FAT": "Fatal"
+ },
+ "severity_codes": [
+  "D_GE4",
+  "FAT"
+ ],
+ "nace_r2_values_in_cache": [
+  "TOTAL"
+ ],
+ "sex_values_in_cache": [
+  "T"
+ ],
+ "age_values_in_cache": [
+  "TOTAL"
+ ],
+ "unit_values_in_cache": [
+  "NR"
+ ],
+ "countries": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EL",
+  "ES",
+  "FI",
+  "FR",
+  "HR",
+  "HU",
+  "IE",
+  "IS",
+  "IT",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK",
+  "UK"
+ ],
+ "eu_aggregates": [
+  "EU27_2007",
+  "EU27_2020",
+  "EU28"
+ ],
+ "years": [
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "flag_codes": {
+  "b": 365,
+  "e": 8
+ },
+ "flag_definitions": {
+  "b": "break in time series",
+  "e": "estimated"
+ },
+ "panel_rows": 341,
+ "panel_columns": [
+  "geo",
+  "year",
+  "has_data",
+  "flag_b_ge4",
+  "flag_e_ge4",
+  "flag_b_fat",
+  "flag_e_fat",
+  "flag_b_pair",
+  "total_ge4",
+  "sum3_ge4",
+  "nsp_ge4",
+  "resid_ge4",
+  "n_usu_ge4",
+  "n_mob_ge4",
+  "n_oth_ge4",
+  "nsp_share_ge4",
+  "cov_ge4",
+  "valid_ge4",
+  "main_ge4",
+  "nsp10_ge4",
+  "nsp05_ge4",
+  "src_usu_ge4",
+  "src_mob_ge4",
+  "src_oth_ge4",
+  "share_usu_ge4",
+  "share_mob_ge4",
+  "share_oth_ge4",
+  "total_fat",
+  "sum3_fat",
+  "nsp_fat",
+  "resid_fat",
+  "n_usu_fat",
+  "n_mob_fat",
+  "n_oth_fat",
+  "nsp_share_fat",
+  "cov_fat",
+  "valid_fat",
+  "main_fat",
+  "nsp10_fat",
+  "nsp05_fat",
+  "src_usu_fat",
+  "src_mob_fat",
+  "src_oth_fat",
+  "share_usu_fat",
+  "share_mob_fat",
+  "share_oth_fat",
+  "main_pair",
+  "nsp10_pair",
+  "nsp05_pair",
+  "fat_ge20",
+  "fat_ge10",
+  "main_fat_ge20",
+  "main_fat_ge10"
+ ],
+ "counts_by_year": {
+  "2014": {
+   "valid_ge4": 20,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 19,
+   "nsp10_ge4": 17,
+   "nsp10_fat": 19,
+   "nsp05_ge4": 17,
+   "nsp05_fat": 18,
+   "main_pair": 18,
+   "nsp10_pair": 17,
+   "nsp05_pair": 16,
+   "fat_ge20": 17,
+   "fat_ge10": 19,
+   "main_fat_ge20": 16,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2015": {
+   "valid_ge4": 20,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 18,
+   "nsp10_ge4": 18,
+   "nsp10_fat": 18,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 17,
+   "main_pair": 18,
+   "nsp10_pair": 18,
+   "nsp05_pair": 17,
+   "fat_ge20": 17,
+   "fat_ge10": 19,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 17,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2016": {
+   "valid_ge4": 20,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 19,
+   "nsp10_ge4": 18,
+   "nsp10_fat": 19,
+   "nsp05_ge4": 17,
+   "nsp05_fat": 18,
+   "main_pair": 18,
+   "nsp10_pair": 18,
+   "nsp05_pair": 17,
+   "fat_ge20": 18,
+   "fat_ge10": 19,
+   "main_fat_ge20": 17,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2017": {
+   "valid_ge4": 21,
+   "valid_fat": 20,
+   "main_ge4": 19,
+   "main_fat": 17,
+   "nsp10_ge4": 18,
+   "nsp10_fat": 16,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 15,
+   "main_pair": 17,
+   "nsp10_pair": 16,
+   "nsp05_pair": 15,
+   "fat_ge20": 16,
+   "fat_ge10": 18,
+   "main_fat_ge20": 14,
+   "main_fat_ge10": 16,
+   "flag_b_ge4": 3,
+   "flag_b_fat": 3,
+   "flag_b_pair": 3,
+   "no_data": 0
+  },
+  "2018": {
+   "valid_ge4": 21,
+   "valid_fat": 21,
+   "main_ge4": 20,
+   "main_fat": 19,
+   "nsp10_ge4": 19,
+   "nsp10_fat": 18,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 18,
+   "main_pair": 19,
+   "nsp10_pair": 18,
+   "nsp05_pair": 18,
+   "fat_ge20": 17,
+   "fat_ge10": 20,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 0
+  },
+  "2019": {
+   "valid_ge4": 22,
+   "valid_fat": 22,
+   "main_ge4": 20,
+   "main_fat": 19,
+   "nsp10_ge4": 19,
+   "nsp10_fat": 18,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 17,
+   "main_pair": 19,
+   "nsp10_pair": 18,
+   "nsp05_pair": 17,
+   "fat_ge20": 18,
+   "fat_ge10": 22,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 19,
+   "flag_b_ge4": 1,
+   "flag_b_fat": 1,
+   "flag_b_pair": 1,
+   "no_data": 1
+  },
+  "2020": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 21,
+   "main_fat": 20,
+   "nsp10_ge4": 20,
+   "nsp10_fat": 20,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 18,
+   "main_pair": 20,
+   "nsp10_pair": 19,
+   "nsp05_pair": 18,
+   "fat_ge20": 18,
+   "fat_ge10": 21,
+   "main_fat_ge20": 15,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 29,
+   "flag_b_fat": 29,
+   "flag_b_pair": 29,
+   "no_data": 1
+  },
+  "2021": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 21,
+   "main_fat": 21,
+   "nsp10_ge4": 20,
+   "nsp10_fat": 20,
+   "nsp05_ge4": 18,
+   "nsp05_fat": 18,
+   "main_pair": 21,
+   "nsp10_pair": 19,
+   "nsp05_pair": 18,
+   "fat_ge20": 18,
+   "fat_ge10": 20,
+   "main_fat_ge20": 16,
+   "main_fat_ge10": 18,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 1
+  },
+  "2022": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 20,
+   "main_fat": 21,
+   "nsp10_ge4": 20,
+   "nsp10_fat": 20,
+   "nsp05_ge4": 19,
+   "nsp05_fat": 17,
+   "main_pair": 20,
+   "nsp10_pair": 19,
+   "nsp05_pair": 17,
+   "fat_ge20": 18,
+   "fat_ge10": 21,
+   "main_fat_ge20": 16,
+   "main_fat_ge10": 19,
+   "flag_b_ge4": 1,
+   "flag_b_fat": 1,
+   "flag_b_pair": 1,
+   "no_data": 1
+  },
+  "2023": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 22,
+   "main_fat": 21,
+   "nsp10_ge4": 22,
+   "nsp10_fat": 21,
+   "nsp05_ge4": 20,
+   "nsp05_fat": 19,
+   "main_pair": 21,
+   "nsp10_pair": 21,
+   "nsp05_pair": 19,
+   "fat_ge20": 19,
+   "fat_ge10": 22,
+   "main_fat_ge20": 17,
+   "main_fat_ge10": 20,
+   "flag_b_ge4": 1,
+   "flag_b_fat": 2,
+   "flag_b_pair": 2,
+   "no_data": 1
+  },
+  "2024": {
+   "valid_ge4": 23,
+   "valid_fat": 23,
+   "main_ge4": 22,
+   "main_fat": 23,
+   "nsp10_ge4": 21,
+   "nsp10_fat": 22,
+   "nsp05_ge4": 20,
+   "nsp05_fat": 20,
+   "main_pair": 22,
+   "nsp10_pair": 20,
+   "nsp05_pair": 20,
+   "fat_ge20": 18,
+   "fat_ge10": 20,
+   "main_fat_ge20": 18,
+   "main_fat_ge10": 20,
+   "flag_b_ge4": 0,
+   "flag_b_fat": 0,
+   "flag_b_pair": 0,
+   "no_data": 1
+  }
+ },
+ "eu_aggregates_detail": {
+  "EU27_2007": {
+   "2014": {
+    "D_GE4": {
+     "NSP": 1771932,
+     "OCC_MOB_JRNY": 270431,
+     "OTH": 50968,
+     "TOTAL": 3209405,
+     "USU_IN": 1116074,
+     "_share_mob_spec": 0.1881,
+     "_share_usu_spec": 0.7764,
+     "_share_oth_spec": 0.0355,
+     "_nsp_share_total": 0.5521,
+     "_spec_sum": 1437473
+    },
+    "FAT": {
+     "NSP": 1857,
+     "OCC_MOB_JRNY": 911,
+     "OTH": 75,
+     "TOTAL": 3748,
+     "USU_IN": 905,
+     "_share_mob_spec": 0.4818,
+     "_share_usu_spec": 0.4786,
+     "_share_oth_spec": 0.0397,
+     "_nsp_share_total": 0.4955,
+     "_spec_sum": 1891
+    }
+   },
+   "2015": {
+    "D_GE4": {
+     "NSP": 1717843,
+     "OCC_MOB_JRNY": 276744,
+     "OTH": 55131,
+     "TOTAL": 3198561,
+     "USU_IN": 1148843,
+     "_share_mob_spec": 0.1869,
+     "_share_usu_spec": 0.7759,
+     "_share_oth_spec": 0.0372,
+     "_nsp_share_total": 0.5371,
+     "_spec_sum": 1480718
+    },
+    "FAT": {
+     "NSP": 1787,
+     "OCC_MOB_JRNY": 973,
+     "OTH": 111,
+     "TOTAL": 3846,
+     "USU_IN": 975,
+     "_share_mob_spec": 0.4726,
+     "_share_usu_spec": 0.4735,
+     "_share_oth_spec": 0.0539,
+     "_nsp_share_total": 0.4646,
+     "_spec_sum": 2059
+    }
+   },
+   "2016": {
+    "D_GE4": {
+     "NSP": 1759245,
+     "OCC_MOB_JRNY": 279633,
+     "OTH": 57990,
+     "TOTAL": 3271769,
+     "USU_IN": 1174901,
+     "_share_mob_spec": 0.1849,
+     "_share_usu_spec": 0.7768,
+     "_share_oth_spec": 0.0383,
+     "_nsp_share_total": 0.5377,
+     "_spec_sum": 1512524
+    },
+    "FAT": {
+     "NSP": 1660,
+     "OCC_MOB_JRNY": 903,
+     "OTH": 114,
+     "TOTAL": 3517,
+     "USU_IN": 841,
+     "_share_mob_spec": 0.486,
+     "_share_usu_spec": 0.4526,
+     "_share_oth_spec": 0.0614,
+     "_nsp_share_total": 0.472,
+     "_spec_sum": 1858
+    }
+   },
+   "2018": {
+    "D_GE4": {
+     "NSP": 959226,
+     "OCC_MOB_JRNY": 563281,
+     "OTH": 55080,
+     "TOTAL": 3333765,
+     "USU_IN": 1756179,
+     "_share_mob_spec": 0.2372,
+     "_share_usu_spec": 0.7396,
+     "_share_oth_spec": 0.0232,
+     "_nsp_share_total": 0.2877,
+     "_spec_sum": 2374540
+    },
+    "FAT": {
+     "NSP": 1206,
+     "OCC_MOB_JRNY": 1141,
+     "OTH": 113,
+     "TOTAL": 3537,
+     "USU_IN": 1077,
+     "_share_mob_spec": 0.4895,
+     "_share_usu_spec": 0.462,
+     "_share_oth_spec": 0.0485,
+     "_nsp_share_total": 0.341,
+     "_spec_sum": 2331
+    }
+   },
+   "2019": {
+    "D_GE4": {
+     "NSP": 708613,
+     "OCC_MOB_JRNY": 591854,
+     "OTH": 58258,
+     "TOTAL": 3130577,
+     "USU_IN": 1771851,
+     "_share_mob_spec": 0.2444,
+     "_share_usu_spec": 0.7316,
+     "_share_oth_spec": 0.0241,
+     "_nsp_share_total": 0.2264,
+     "_spec_sum": 2421963
+    },
+    "FAT": {
+     "NSP": 745,
+     "OCC_MOB_JRNY": 1412,
+     "OTH": 106,
+     "TOTAL": 3365,
+     "USU_IN": 1102,
+     "_share_mob_spec": 0.5389,
+     "_share_usu_spec": 0.4206,
+     "_share_oth_spec": 0.0405,
+     "_nsp_share_total": 0.2214,
+     "_spec_sum": 2620
+    }
+   }
+  },
+  "EU27_2020": {
+   "2014": {
+    "D_GE4": {
+     "NSP": 1582644,
+     "OCC_MOB_JRNY": 271982,
+     "OTH": 51202,
+     "TOTAL": 3031648,
+     "USU_IN": 1125821,
+     "_share_mob_spec": 0.1877,
+     "_share_usu_spec": 0.777,
+     "_share_oth_spec": 0.0353,
+     "_nsp_share_total": 0.522,
+     "_spec_sum": 1449005
+    },
+    "FAT": {
+     "NSP": 1646,
+     "OCC_MOB_JRNY": 757,
+     "OTH": 338,
+     "TOTAL": 3562,
+     "USU_IN": 821,
+     "_share_mob_spec": 0.3951,
+     "_share_usu_spec": 0.4285,
+     "_share_oth_spec": 0.1764,
+     "_nsp_share_total": 0.4621,
+     "_spec_sum": 1916
+    }
+   },
+   "2015": {
+    "D_GE4": {
+     "NSP": 1536422,
+     "OCC_MOB_JRNY": 278278,
+     "OTH": 55420,
+     "TOTAL": 3030072,
+     "USU_IN": 1159952,
+     "_share_mob_spec": 0.1863,
+     "_share_usu_spec": 0.7766,
+     "_share_oth_spec": 0.0371,
+     "_nsp_share_total": 0.5071,
+     "_spec_sum": 1493650
+    },
+    "FAT": {
+     "NSP": 1556,
+     "OCC_MOB_JRNY": 982,
+     "OTH": 111,
+     "TOTAL": 3643,
+     "USU_IN": 994,
+     "_share_mob_spec": 0.4705,
+     "_share_usu_spec": 0.4763,
+     "_share_oth_spec": 0.0532,
+     "_nsp_share_total": 0.4271,
+     "_spec_sum": 2087
+    }
+   },
+   "2016": {
+    "D_GE4": {
+     "NSP": 1587163,
+     "OCC_MOB_JRNY": 281146,
+     "OTH": 58253,
+     "TOTAL": 3112736,
+     "USU_IN": 1186173,
+     "_share_mob_spec": 0.1843,
+     "_share_usu_spec": 0.7775,
+     "_share_oth_spec": 0.0382,
+     "_nsp_share_total": 0.5099,
+     "_spec_sum": 1525572
+    },
+    "FAT": {
+     "NSP": 1448,
+     "OCC_MOB_JRNY": 914,
+     "OTH": 114,
+     "TOTAL": 3337,
+     "USU_IN": 862,
+     "_share_mob_spec": 0.4836,
+     "_share_usu_spec": 0.4561,
+     "_share_oth_spec": 0.0603,
+     "_nsp_share_total": 0.4339,
+     "_spec_sum": 1890
+    }
+   },
+   "2017": {
+    "D_GE4": {
+     "NSP": 1549792,
+     "OCC_MOB_JRNY": 295495,
+     "OTH": 53907,
+     "TOTAL": 3116691,
+     "USU_IN": 1217497,
+     "_share_mob_spec": 0.1886,
+     "_share_usu_spec": 0.777,
+     "_share_oth_spec": 0.0344,
+     "_nsp_share_total": 0.4973,
+     "_spec_sum": 1566899
+    },
+    "FAT": {
+     "NSP": 1299,
+     "OCC_MOB_JRNY": 969,
+     "OTH": 116,
+     "TOTAL": 3274,
+     "USU_IN": 890,
+     "_share_mob_spec": 0.4906,
+     "_share_usu_spec": 0.4506,
+     "_share_oth_spec": 0.0587,
+     "_nsp_share_total": 0.3968,
+     "_spec_sum": 1975
+    }
+   },
+   "2018": {
+    "D_GE4": {
+     "NSP": 738412,
+     "OCC_MOB_JRNY": 564531,
+     "OTH": 55320,
+     "TOTAL": 3124828,
+     "USU_IN": 1766565,
+     "_share_mob_spec": 0.2366,
+     "_share_usu_spec": 0.7403,
+     "_share_oth_spec": 0.0232,
+     "_nsp_share_total": 0.2363,
+     "_spec_sum": 2386416
+    },
+    "FAT": {
+     "NSP": 959,
+     "OCC_MOB_JRNY": 1152,
+     "OTH": 114,
+     "TOTAL": 3332,
+     "USU_IN": 1107,
+     "_share_mob_spec": 0.4855,
+     "_share_usu_spec": 0.4665,
+     "_share_oth_spec": 0.048,
+     "_nsp_share_total": 0.2878,
+     "_spec_sum": 2373
+    }
+   },
+   "2019": {
+    "D_GE4": {
+     "NSP": 708735,
+     "OCC_MOB_JRNY": 592967,
+     "OTH": 58418,
+     "TOTAL": 3140952,
+     "USU_IN": 1780831,
+     "_share_mob_spec": 0.2438,
+     "_share_usu_spec": 0.7322,
+     "_share_oth_spec": 0.024,
+     "_nsp_share_total": 0.2256,
+     "_spec_sum": 2432216
+    },
+    "FAT": {
+     "NSP": 745,
+     "OCC_MOB_JRNY": 1419,
+     "OTH": 106,
+     "TOTAL": 3408,
+     "USU_IN": 1138,
+     "_share_mob_spec": 0.5329,
+     "_share_usu_spec": 0.4273,
+     "_share_oth_spec": 0.0398,
+     "_nsp_share_total": 0.2186,
+     "_spec_sum": 2663
+    }
+   },
+   "2020": {
+    "D_GE4": {
+     "NSP": 697264,
+     "OCC_MOB_JRNY": 518124,
+     "OTH": 19952,
+     "TOTAL": 2741574,
+     "USU_IN": 1506234,
+     "_share_mob_spec": 0.2534,
+     "_share_usu_spec": 0.7368,
+     "_share_oth_spec": 0.0098,
+     "_nsp_share_total": 0.2543,
+     "_spec_sum": 2044310
+    },
+    "FAT": {
+     "NSP": 1004,
+     "OCC_MOB_JRNY": 1254,
+     "OTH": 36,
+     "TOTAL": 3358,
+     "USU_IN": 1063,
+     "_share_mob_spec": 0.5329,
+     "_share_usu_spec": 0.4518,
+     "_share_oth_spec": 0.0153,
+     "_nsp_share_total": 0.299,
+     "_spec_sum": 2353
+    }
+   },
+   "2021": {
+    "D_GE4": {
+     "NSP": 675709,
+     "OCC_MOB_JRNY": 556757,
+     "OTH": 54902,
+     "TOTAL": 2892329,
+     "USU_IN": 1604961,
+     "_share_mob_spec": 0.2512,
+     "_share_usu_spec": 0.7241,
+     "_share_oth_spec": 0.0248,
+     "_nsp_share_total": 0.2336,
+     "_spec_sum": 2216620
+    },
+    "FAT": {
+     "NSP": 836,
+     "OCC_MOB_JRNY": 1398,
+     "OTH": 91,
+     "TOTAL": 3389,
+     "USU_IN": 1064,
+     "_share_mob_spec": 0.5476,
+     "_share_usu_spec": 0.4168,
+     "_share_oth_spec": 0.0356,
+     "_nsp_share_total": 0.2467,
+     "_spec_sum": 2553
+    }
+   },
+   "2022": {
+    "D_GE4": {
+     "NSP": 758250,
+     "OCC_MOB_JRNY": 544306,
+     "OTH": 53942,
+     "TOTAL": 2973646,
+     "USU_IN": 1617147,
+     "_share_mob_spec": 0.2457,
+     "_share_usu_spec": 0.73,
+     "_share_oth_spec": 0.0243,
+     "_nsp_share_total": 0.255,
+     "_spec_sum": 2215395
+    },
+    "FAT": {
+     "NSP": 674,
+     "OCC_MOB_JRNY": 1417,
+     "OTH": 98,
+     "TOTAL": 3286,
+     "USU_IN": 1097,
+     "_share_mob_spec": 0.5425,
+     "_share_usu_spec": 0.42,
+     "_share_oth_spec": 0.0375,
+     "_nsp_share_total": 0.2051,
+     "_spec_sum": 2612
+    }
+   },
+   "2023": {
+    "D_GE4": {
+     "NSP": 363003,
+     "OCC_MOB_JRNY": 559954,
+     "OTH": 55798,
+     "TOTAL": 2824711,
+     "USU_IN": 1845956,
+     "_share_mob_spec": 0.2275,
+     "_share_usu_spec": 0.7499,
+     "_share_oth_spec": 0.0227,
+     "_nsp_share_total": 0.1285,
+     "_spec_sum": 2461708
+    },
+    "FAT": {
+     "NSP": 446,
+     "OCC_MOB_JRNY": 1429,
+     "OTH": 91,
+     "TOTAL": 3322,
+     "USU_IN": 1356,
+     "_share_mob_spec": 0.4969,
+     "_share_usu_spec": 0.4715,
+     "_share_oth_spec": 0.0316,
+     "_nsp_share_total": 0.1343,
+     "_spec_sum": 2876
+    }
+   },
+   "2024": {
+    "D_GE4": {
+     "NSP": 418356,
+     "OCC_MOB_JRNY": 522155,
+     "OTH": 53060,
+     "TOTAL": 2780969,
+     "USU_IN": 1787398,
+     "_share_mob_spec": 0.221,
+     "_share_usu_spec": 0.7565,
+     "_share_oth_spec": 0.0225,
+     "_nsp_share_total": 0.1504,
+     "_spec_sum": 2362613
+    },
+    "FAT": {
+     "NSP": 383,
+     "OCC_MOB_JRNY": 1520,
+     "OTH": 92,
+     "TOTAL": 3367,
+     "USU_IN": 1371,
+     "_share_mob_spec": 0.5096,
+     "_share_usu_spec": 0.4596,
+     "_share_oth_spec": 0.0308,
+     "_nsp_share_total": 0.1138,
+     "_spec_sum": 2983
+    }
+   }
+  },
+  "EU28": {
+   "2014": {
+    "D_GE4": {
+     "NSP": 1827591,
+     "OCC_MOB_JRNY": 271982,
+     "OTH": 51202,
+     "TOTAL": 3276596,
+     "USU_IN": 1125821,
+     "_share_mob_spec": 0.1877,
+     "_share_usu_spec": 0.777,
+     "_share_oth_spec": 0.0353,
+     "_nsp_share_total": 0.5578,
+     "_spec_sum": 1449005
+    },
+    "FAT": {
+     "NSP": 1885,
+     "OCC_MOB_JRNY": 757,
+     "OTH": 338,
+     "TOTAL": 3801,
+     "USU_IN": 821,
+     "_share_mob_spec": 0.3951,
+     "_share_usu_spec": 0.4285,
+     "_share_oth_spec": 0.1764,
+     "_nsp_share_total": 0.4959,
+     "_spec_sum": 1916
+    }
+   },
+   "2015": {
+    "D_GE4": {
+     "NSP": 1773429,
+     "OCC_MOB_JRNY": 278278,
+     "OTH": 55420,
+     "TOTAL": 3267079,
+     "USU_IN": 1159952,
+     "_share_mob_spec": 0.1863,
+     "_share_usu_spec": 0.7766,
+     "_share_oth_spec": 0.0371,
+     "_nsp_share_total": 0.5428,
+     "_spec_sum": 1493650
+    },
+    "FAT": {
+     "NSP": 1816,
+     "OCC_MOB_JRNY": 982,
+     "OTH": 111,
+     "TOTAL": 3903,
+     "USU_IN": 994,
+     "_share_mob_spec": 0.4705,
+     "_share_usu_spec": 0.4763,
+     "_share_oth_spec": 0.0532,
+     "_nsp_share_total": 0.4653,
+     "_spec_sum": 2087
+    }
+   },
+   "2016": {
+    "D_GE4": {
+     "NSP": 1814328,
+     "OCC_MOB_JRNY": 281146,
+     "OTH": 58253,
+     "TOTAL": 3339900,
+     "USU_IN": 1186173,
+     "_share_mob_spec": 0.1843,
+     "_share_usu_spec": 0.7775,
+     "_share_oth_spec": 0.0382,
+     "_nsp_share_total": 0.5432,
+     "_spec_sum": 1525572
+    },
+    "FAT": {
+     "NSP": 1700,
+     "OCC_MOB_JRNY": 914,
+     "OTH": 114,
+     "TOTAL": 3589,
+     "USU_IN": 862,
+     "_share_mob_spec": 0.4836,
+     "_share_usu_spec": 0.4561,
+     "_share_oth_spec": 0.0603,
+     "_nsp_share_total": 0.4737,
+     "_spec_sum": 1890
+    }
+   },
+   "2017": {
+    "D_GE4": {
+     "NSP": 1775450,
+     "OCC_MOB_JRNY": 295495,
+     "OTH": 53907,
+     "TOTAL": 3342349,
+     "USU_IN": 1217497,
+     "_share_mob_spec": 0.1886,
+     "_share_usu_spec": 0.777,
+     "_share_oth_spec": 0.0344,
+     "_nsp_share_total": 0.5312,
+     "_spec_sum": 1566899
+    },
+    "FAT": {
+     "NSP": 1579,
+     "OCC_MOB_JRNY": 969,
+     "OTH": 116,
+     "TOTAL": 3554,
+     "USU_IN": 890,
+     "_share_mob_spec": 0.4906,
+     "_share_usu_spec": 0.4506,
+     "_share_oth_spec": 0.0587,
+     "_nsp_share_total": 0.4443,
+     "_spec_sum": 1975
+    }
+   },
+   "2018": {
+    "D_GE4": {
+     "NSP": 959397,
+     "OCC_MOB_JRNY": 564531,
+     "OTH": 55320,
+     "TOTAL": 3345812,
+     "USU_IN": 1766565,
+     "_share_mob_spec": 0.2366,
+     "_share_usu_spec": 0.7403,
+     "_share_oth_spec": 0.0232,
+     "_nsp_share_total": 0.2867,
+     "_spec_sum": 2386416
+    },
+    "FAT": {
+     "NSP": 1208,
+     "OCC_MOB_JRNY": 1152,
+     "OTH": 114,
+     "TOTAL": 3581,
+     "USU_IN": 1107,
+     "_share_mob_spec": 0.4855,
+     "_share_usu_spec": 0.4665,
+     "_share_oth_spec": 0.048,
+     "_nsp_share_total": 0.3373,
+     "_spec_sum": 2373
+    }
+   },
+   "2019": {
+    "D_GE4": {
+     "NSP": 708735,
+     "OCC_MOB_JRNY": 592967,
+     "OTH": 58418,
+     "TOTAL": 3140950,
+     "USU_IN": 1780829,
+     "_share_mob_spec": 0.2438,
+     "_share_usu_spec": 0.7322,
+     "_share_oth_spec": 0.024,
+     "_nsp_share_total": 0.2256,
+     "_spec_sum": 2432214
+    },
+    "FAT": {
+     "NSP": 745,
+     "OCC_MOB_JRNY": 1419,
+     "OTH": 106,
+     "TOTAL": 3408,
+     "USU_IN": 1138,
+     "_share_mob_spec": 0.5329,
+     "_share_usu_spec": 0.4273,
+     "_share_oth_spec": 0.0398,
+     "_nsp_share_total": 0.2186,
+     "_spec_sum": 2663
+    }
+   }
+  }
+ }
+}
