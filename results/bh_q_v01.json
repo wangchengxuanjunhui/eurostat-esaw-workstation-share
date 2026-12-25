@@ -1,0 +1,52 @@
+{
+  "families": {
+    "paired_diff_2024": {
+      "wilcoxon_p": {
+        "USU_IN": 8e-05,
+        "OCC_MOB_JRNY": 0.000119,
+        "OTH": 0.078731
+      },
+      "bh_q": {
+        "OTH": 0.078731,
+        "OCC_MOB_JRNY": 0.0001785,
+        "USU_IN": 0.0001785
+      }
+    },
+    "paired_diff_2014": {
+      "wilcoxon_p": {
+        "USU_IN": 0.000196,
+        "OCC_MOB_JRNY": 0.001592,
+        "OTH": 0.861304
+      },
+      "bh_q": {
+        "OTH": 0.861304,
+        "OCC_MOB_JRNY": 0.0023880000000000004,
+        "USU_IN": 0.000588
+      }
+    },
+    "paired_change_D_GE4": {
+      "wilcoxon_p": {
+        "USU_IN": 0.546088,
+        "OCC_MOB_JRNY": 0.687374,
+        "OTH": 0.306624
+      },
+      "bh_q": {
+        "OCC_MOB_JRNY": 0.687374,
+        "USU_IN": 0.687374,
+        "OTH": 0.687374
+      }
+    },
+    "paired_change_FAT": {
+      "wilcoxon_p": {
+        "USU_IN": 0.334138,
+        "OCC_MOB_JRNY": 0.184181,
+        "OTH": 0.678402
+      },
+      "bh_q": {
+        "OTH": 0.6784019999999998,
+        "USU_IN": 0.501207,
+        "OCC_MOB_JRNY": 0.501207
+      }
+    }
+  }
+}
